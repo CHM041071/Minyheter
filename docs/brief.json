@@ -1,29 +1,29 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Stortinget forsøker å løse budsjettfloken, og det er planlagt samtaler mellom Arbeiderpartiet og MDG.",
+      "tekst": "Flyselskapet Norse Atlantic slår seg konkurs etter kraftig økning i drivstoffpriser utløst av krigen i Iran.",
+      "kilder": [
+        {
+          "navn": "DW",
+          "lenke": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-eu-2092-rdf"
+        }
+      ]
+    },
+    {
+      "tekst": "Politiet slår alarm om kriminelle nettverk som kynisk rekrutterer og utnytter sårbare tenåringer.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/nyheter/kilder-til-nrk_-brenna-og-liland-skal-motes-1.18089667"
+          "lenke": "https://www.nrk.no/rogaland/sor-vest-politidistrikt-far-flere-henvendelser-om-foxtrot-og-unge-kriminelle-1.18073473"
         }
       ]
     },
     {
-      "tekst": "Frankrike og Tyskland presser på for en EU-budsjettavtale for å sikre finansiell støtte til Ukraina.",
+      "tekst": "EUs forsvarskommissær advarer om at foreslåtte budsjettkutt truer store felleseuropeiske forsvars- og romprosjekter.",
       "kilder": [
         {
           "navn": "France 24",
-          "lenke": "https://www.france24.com/en/europe/20261127-france-and-germany-push-for-eu-budget-deal-by-year-end-as-far-right-rise-threatens-ukraine-aid"
-        }
-      ]
-    },
-    {
-      "tekst": "Spania holder et risikofylt valg søndag som kan avslutte statsminister Pedro Sánchez' åtte lange år ved makt.",
-      "kilder": [
-        {
-          "navn": "France 24",
-          "lenke": "https://www.france24.com/en/what-are-the-main-issues-driving-spain-s-national-election"
+          "lenke": "https://www.france24.com/en/tv-shows/talking-europe/20261127-big-eu-defence-projects-under-threat-from-proposed-budget-cuts-commissioner-andrius-kubilius"
         }
       ]
     }
@@ -31,41 +31,67 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Budsjettsamtaler på Stortinget",
-        "tekst": "Arbeiderpartiet og MDG legger opp til direkte samtaler for å løse floken rundt statsbudsjettet.",
-        "utdypning": "For å prøve å løse budsjettfloken på Stortinget er det kontakt mellom de parlamentariske lederne i Ap, MDG, SV, Rødt og Senterpartiet. Det er planlagt direkte samtale mellom Arbeiderpartiets Tonje Brenna og MDGs Ingrid Liland. Kilder sier lite tyder på en snarlig løsning som kan få MDG om bord, og det er uklart hva MDG forlanger av konkrete gjennomslag. De fire andre partiene har så langt avvist å endre budsjettavtalen som ble inngått onsdag.",
+        "tittel": "Politiet advarer mot kynisk rekruttering av tenåringer",
+        "tekst": "Kriminelle nettverk lokker sårbare tenåringer med penger og status, advarer politiet etter flere alvorlige rettssaker.",
+        "utdypning": "Politiet opplyser at ungdommene blir behandlet som ren forbruksvare av bakmennene. Det advares kraftig om at det er svært vanskelig å komme seg ut når man først er involvert.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/kilder-til-nrk_-brenna-og-liland-skal-motes-1.18089667"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 5
-      }
-    ],
-    "Skandinavia": [
-      {
-        "tittel": "Frykter tomme drivstoffpumper i Sverige",
-        "tekst": "Svenske avgifter på bensin og diesel øker kraftig på tirsdag, noe som skaper frykt for tomme stasjoner.",
-        "utdypning": "På tirsdag skrus drivstoffavgiftene opp igjen i Sverige, og bensin og diesel blir flere kroner dyrere. Bransjen frykter at stasjoner skal gå tomme i innspurten før prisøkningen trer i kraft.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/ostfold/snart-hopper-drivstoffprisen-i-sverige-_-frykter-tomme-pumper-1.18089594"
+            "lenke": "https://www.nrk.no/rogaland/sor-vest-politidistrikt-far-flere-henvendelser-om-foxtrot-og-unge-kriminelle-1.18073473"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
       },
       {
-        "tittel": "Datalæk hos svensk sms-leverandør rammer kunder i Danmark",
-        "tekst": "Omkring 30 000 kunder hos et dansk elnetselskap kan være rammet av et sikkerhetsbrudd.",
-        "utdypning": "Datalækket i Danmark er en del av et større sikkerhetsbrudd hos en sms-leverandør. Flere organisasjoner ventes å bli rammet av hendelsen som følges av styrelsen.",
+        "tittel": "Politikere vil stanse pendlerfritak i Finnmark",
+        "tekst": "Stortingspolitikere fra Frp, Høyre og Arbeiderpartiet ønsker at pendlere bosetter seg fast i Finnmark.",
+        "utdypning": "De tre politikerne er samstemte om at flere bør bli bofaste i nord framfor å flys fram og tilbake fra Sør-Norge. Regjeringen har imidlertid ingen planer om å endre på dagens skatte- og pendlerregler.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/sapmi/ap-profil-gar-mot-egen-regjering-om-millionfritak-_-ville-stemt-med-frp-1.18073087"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      },
+      {
+        "tittel": "Høyesterett må vurdere frifinnelse for nakenbilder av barn",
+        "tekst": "En mann ble frifunnet for besittelse av 96 nakenbilder av barn fordi retten ikke anså bildene som seksualiserende.",
+        "utdypning": "Bildene viste barns kjønnsorganer og ble lastet ned for seksuell tilfredsstillelse. Påtalemyndigheten anker nå saken til Høyesterett for å få trukket en tydelig rettslig grense.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/tromsogfinnmark/frikjent-for-96-nakenbilder-av-barn_-_ikke-seksualiserende_-1.18063751"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      }
+    ],
+    "Skandinavia": [
+      {
+        "tittel": "Ukraina trapper opp angrep for å isolere Krim",
+        "tekst": "Ukraina forsøker å kvele russiske militære forsyninger til Krim-halvøya gjennom økte droneangrep.",
+        "utdypning": "Etter at bilbroen mellom Russland og den okkuperte halvøya ble sprengt, har russiske styrker store logistikkproblemer. Angrepene rettes nå langs den eneste gjenværende landforbindelsen for å isolere de russiske styrkene helt.",
+        "kilder": [
+          {
+            "navn": "SVT",
+            "lenke": "https://www.svt.se/nyheter/utrikes/ukraina-forsoker-strypa-rysslands-vag-till-krym"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      },
+      {
+        "tittel": "Saab sikrer milliardordre fra Ukraina",
+        "tekst": "Den svenske forsvarsbedriften Saab har mottatt en bestilling verdt flere milliarder kroner fra Ukraina.",
+        "utdypning": "",
         "kilder": [
           {
             "navn": "DR",
-            "lenke": "https://www.dr.dk/nyheder/seneste/30-000-kunder-hos-elnetselskab-kan-vaere-ramt-af-datalaek"
+            "lenke": "https://www.dr.dk/nyheder/seneste/saab-faar-milliardordre-fra-ukraine"
           }
         ],
         "antall_kilder": 1,
@@ -74,22 +100,9 @@
     ],
     "Norden": [
       {
-        "tittel": "Orpo krever kutt i EU-budsjettet",
-        "tekst": "Finlands statsminister Petteri Orpo mener EUs foreslåtte langtidsbudsjett fortsatt er for stort.",
-        "utdypning": "Statsminister Petteri Orpo sier at EUs foreslåtte langtidsbudsjett er for stort under forhandlinger i Brussel. Uenigheter om utgiftsprioriteringer har komplisert samtalene.",
-        "kilder": [
-          {
-            "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20259445?origin=rss"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Utelukker ikke statlig russisk eller fremmed innblanding i cyberangrep",
-        "tekst": "Islands utenriksminister advarer mot at fremmede nasjoner kan stå bak nylige cyberangrep.",
-        "utdypning": "Þorgerður Katrín Gunnarsdóttir, minister for utenrikssaker, sier det ikke kan utelukkes at en nasjon stod bak cyberangrepene mot islandske selskaper. Hun oppfordrer virksomheter og institusjoner til å styrke sine forsvar.",
+        "tittel": "Island frykter statlige aktører bak dataangrep",
+        "tekst": "Islands utenriksminister kan ikke utelukke at fremmede stater står bak nylige cyberangrep mot landets bedrifter.",
+        "utdypning": "Utenriksminister Þorgerður Katrín Gunnarsdóttir oppfordrer islandske bedrifter og institusjoner til å styrke sine digitale forsvarsverk.",
         "kilder": [
           {
             "navn": "RÚV English",
@@ -102,35 +115,22 @@
     ],
     "Europa": [
       {
-        "tittel": "Frankrike og Tyskland presser på for EU-budsjett",
-        "tekst": "Paris og Berlin ønsker en avtale innen nyttår for å sikre Ukraina-støtte før krevende valg.",
-        "utdypning": "Mens Europa rigger seg for tøffe valg i 2027, presser Paris og Berlin på for at EU skal inngå en budsjettavtale innen 31. desember for å låse fast finansiell støtte til Ukraina. Torsdagens samtaler i Brussel har imidlertid gjort lite for å bygge konsensus rundt blokkens neste budsjett. Ytre høyre-fremgang truer også støtten.",
+        "tittel": "Norse Atlantic begjærer seg konkurs etter drivstoffsjokk",
+        "tekst": "Det norske lavprisselskapet Norse Atlantic er slått konkurs etter en voldsom økning i drivstoffprisene utløst av Iran-krigen.",
+        "utdypning": "Flyselskapet ble etablert for få år siden og har slitt med å oppnå lønnsomhet. Prishoppet på flydrivstoff ble den utløsende årsaken til konkursen.",
         "kilder": [
           {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261127-france-and-germany-push-for-eu-budget-deal-by-year-end-as-far-right-rise-threatens-ukraine-aid"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 5
-      },
-      {
-        "tittel": "Skjebnevalg i Spania",
-        "tekst": "Spania avholder søndag et knapt valg som kan felle statsminister Pedro Sánchez.",
-        "utdypning": "Spania velger en ny regjering i et knapt valg som kan kaste statsminister Pedro Sánchez. Den progressive lederen har styrt i åtte år gjennom kriser og økonomisk vekst, men dyre boliger har rammet spanjolene hardt. Et høirskifte i Madrid kan endre EUs tilnærming til migrasjon, forsvar og Gaza-krigen.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/what-are-the-main-issues-driving-spain-s-national-election"
+            "navn": "DW",
+            "lenke": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-eu-2092-rdf"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
       },
       {
-        "tittel": "Advarer mot kutt i EUs forsvarsprosjekter",
-        "tekst": "EUs forsvarss commissioner advarer om at budsjettkutt kan true store forsvars- og romfartsprosjekter.",
-        "utdypning": "EUs kommissær for forsvar og romfart, Andrius Kubilius, advarer om at foreslåtte kutt i EUs fremtidige budsjett kan sette store europeiske prosjekter i fare. Han advarer samtidig mot konfrontasjonen mellom Europa og Russland, og skryter av låneprogrammet SAFE.",
+        "tittel": "EU-kommissær frykter budsjettkutt for europeisk forsvar",
+        "tekst": "EUs forsvars- og romkommissær Andrius Kubilius advarer mot kuttforslag i unionens framtidige budsjett.",
+        "utdypning": "Den tidligere litauiske statsministeren peker på den pågående konfrontasjonen mellom Europa og Russland. Han frykter at kuttene vil ramme store felleseuropeiske forsvarsprosjekter, men roser EUs låneordning SAFE som svært vellykket.",
         "kilder": [
           {
             "navn": "France 24",
@@ -139,26 +139,25 @@
         ],
         "antall_kilder": 1,
         "vekt": 4
-      }
-    ],
-    "Verden": [
+      },
       {
-        "tittel": "Tyske lovgivere godkjenner gigantbudsjett",
-        "tekst": "Tysklands parlament har vedtatt et føderalt budsjett med utgifter på 556 milliarder euro.",
-        "utdypning": "Tyske lovgivere har stemt gjennom et gjeldsbelastet føderalt budsjett for 2027 som legger opp til en pengebruk på 556 milliarder euro. Samtidig avholdes det politiske konferanser og toppmøter i landet.",
+        "tittel": "Ukraina sensurerer detaljer om infrastrukturangrep",
+        "tekst": "Ukraina innfører restriksjoner mot at medier rapporterer om skadeomfanget etter russiske angrep mot kritisk infrastruktur.",
+        "utdypning": "Myndighetene innfører tiltaket idet Russland intensiverer luftangrepene før vinteren. Hensikten er å hindre russiske styrker i å få informasjon om hvor vellykkede angrepene har vært.",
         "kilder": [
           {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/germany-news-lawmakers-approve-debt-laden-2027-budget/live-80071074?maca=en-rss-en-all-1573-rdf"
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes"
           }
         ],
         "antall_kilder": 1,
         "vekt": 3
       }
-    ]
+    ],
+    "Verden": []
   },
   "folg_med": [],
   "senere": [],
   "modus": "ai",
-  "modell": "gemini-3.5-flash-lite"
+  "modell": "gemini-3.8-flash"
 }

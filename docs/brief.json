@@ -1,29 +1,29 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Spania avholder et skjebnevalg søndag der statsminister Pedro Sanchez kjemper mot et potensielt høyrekonservativt flertall.",
+      "tekst": "Høyrepartiene i Spania sikret flertall i nasjonalforsamlingen etter et valg preget av boligpriser og rekordhøy valgdeltakelse.",
       "kilder": [
         {
           "navn": "France 24",
-          "lenke": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers"
+          "lenke": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
         }
       ]
     },
     {
-      "tekst": "Sveitsiske velgere stemmer over om landets nøytrale eksportregler for våpen skal mykes opp.",
+      "tekst": "Sveriges avtroppende statsminister nærmer seg en ny regjering etter støtte fra Centerpartiet.",
       "kilder": [
         {
-          "navn": "France 24",
-          "lenke": "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports"
+          "navn": "SVT",
+          "lenke": "https://www.svt.se/nyheter/inrikes/centerpartiet-sager-ja-till-ulf-kristersson-m"
         }
       ]
     },
     {
-      "tekst": "En ny undersøkelse viser at én av tre kvinner i den norske advokatbransjen har opplevd uønsket seksuell oppmerksomhet.",
+      "tekst": "Sveits stemte for å lempe på reglene for våpeneksport til vestlige land til tross for nøytralitetsdebatt.",
       "kilder": [
         {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/dokumentar/xl/advokater-i-ny-undersokelse_-_blitt-holdt-fast-i-heis_-uonsket-kyssing_-uonsket-sex_-1.18049426"
+          "navn": "BBC",
+          "lenke": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
@@ -31,80 +31,85 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Varsler om seksuell trakassering i advokatbransjen",
-        "tekst": "Ti år etter metoo viser en ny NRK-undersøkelse at én av tre kvinner i advokatbransjen har opplevd uønsket seksuell oppmerksomhet.",
-        "utdypning": "Undersøkelsen avdekker alvorlige tilfeller av trakassering og overgrep i bransjen. Blant annet opplyser kvinner om å ha blitt holdt fast i heis, samt utsatt for uønsket kyssing og uønsket sex.",
+        "tittel": "Valgseier for høyresiden i Spania",
+        "tekst": "Høyrepartiene sikret flertall i det spanske valget, og ytre høyre kan for første gang få plass i regjering.",
+        "utdypning": "Valget i Spania resulterte i et klart flertall for høyresiden, noe som åpner for at ytre høyre kan delta i regjering for første gang siden landets demokrati ble etablert. Avtroppende statsminister Pedro Sánchez erkjente valresultatet uten konspirasjonsteorier. Valget ble preget av stor interesse og historiske endringer i landets politiske landskap.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/dokumentar/xl/advokater-i-ny-undersokelse_-_blitt-holdt-fast-i-heis_-uonsket-kyssing_-uonsket-sex_-1.18049426"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      },
-      {
-        "tittel": "Politiet advarer mot kriminelle nettverks bruk av ungdom",
-        "tekst": "Politiet slår alarm etter flere alvorlige rettssaker og advarer om at sårbare tenåringer brukes som «bruk og kast» av kriminelle nettverk.",
-        "utdypning": "Kriminelle nettverk lokker til seg tenåringer med løfter om raske penger og status. Politiet advarer om at det er svært vanskelig å komme seg ut igjen når man først er involvert.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/rogaland/sor-vest-politidistrikt-far-flere-henvendelser-om-foxtrot-og-unge-kriminelle-1.18073473"
+            "lenke": "https://www.nrk.no/urix/valet-i-spania_-klart-fleirtal-for-hogresida-1.18090489"
           }
         ],
         "antall_kilder": 1,
         "vekt": 3
       }
     ],
-    "Skandinavia": [],
-    "Norden": [],
-    "Europa": [
+    "Skandinavia": [
       {
-        "tittel": "Spansk parlamentsvalg kan bringe høyrevridd blokk til makt",
-        "tekst": "Spanjoler går til stemmeurnene i et skjebnevalg der statsminister Pedro Sanchez kjemper for å holde den fremvoksende høyresiden unna makt.",
-        "utdypning": "Valget kommer etter at boligprotester og jernbaneulykker har satt den fjerde største økonomien i EU under press. Målinger tyder på at en koalisjon av konservative og ytre høyre kan vinne frem, selv om sosialistiske Sanchez fastholder at hans parti har en mulighet til å danne regjering. Saken følges nøye i EU.",
+        "tittel": "Sverige nærmer seg ny regjering",
+        "tekst": "Centerpartiets förtroenderåd har stemt ja til å inngå i en borgerlig regjering med Ulf Kristersson som statsminister.",
+        "utdypning": "Sveriges avtroppende konservative statsminister tok et stort skritt mot å danne en ny firepartis mindretallsregjering. Centerpartiet besluttet å støtte Ulf Kristersson for å unngå nyvalg og at Sverigedemokraterna skulle få en regjeringsrolle. Lovgiverne skal stemme over landets statsminister på mandag, nesten tre måneder etter parlamentsvalget.",
         "kilder": [
           {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/spain-goes-to-the-polls-as-right-wing-bloc-eyes-victory/live-80088854?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 4
-      },
-      {
-        "tittel": "Sveitsere stemmer over endringer i våpeneksport",
-        "tekst": "Sveitsiske velgere avgjør søndag i en folkeavstemning om landet skal myke opp sine strenge regler for våpeneksport.",
-        "utdypning": "Avstemningen regnes som en test på landets tradisjonelle nøytralitet. Dagens regelverk forhindrer Sveits i å selge våpen til land som er aktivt involvert i væpnede konflikter, noe kritikere frykter vil bli endret. Et tidlig exit-poll tyder på at lovendringen har blitt godkjent.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports"
+            "navn": "SVT",
+            "lenke": "https://www.svt.se/nyheter/inrikes/centerpartiet-sager-ja-till-ulf-kristersson-m"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
-      },
+      }
+    ],
+    "Norden": [],
+    "Europa": [
       {
-        "tittel": "Ukraina strammer inn pressemedier om russiske angrep",
-        "tekst": "Ukrainske myndigheter begrenser medienes adgang til å publisere detaljer om konsekvensene av russiske angrep på kritisk infrastruktur.",
-        "utdypning": "Restriksjonene innføres for å vanskeliggjøre Russlands vurdering av hvor vellykkede angrepene har vært i forkant av vinteren. Moskva har trappet opp bombardementene mot ukrainsk energi- og samfunnskritiske installasjoner.",
+        "tittel": "Flertall for høyrepartiene i Spania",
+        "tekst": "Spanske velgere ga høyrepartiene flertall i nasjonalforsamlingen, og ytre høyre kan gå inn i regjering for første gang siden Franco.",
+        "utdypning": "Valgdeltakelsen i Spania nådde 79 prosent, som er en 40-årstruffet rekord og overgikk forrige valg. Statsminister Pedro Sánchez innrømmet nederlag idet konservative og høyreorienterte partier sikret flertall i et valg sterkt preget av bekymringer rundt boligpriser og levekostnader. Utviklingen bane vei for at ytre høyre får sin første regjeringsrolle siden diktaturet.",
         "kilder": [
           {
             "navn": "France 24",
-            "lenke": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes"
+            "lenke": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
+          },
+          {
+            "navn": "BBC",
+            "lenke": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
           },
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/spain-s-conservatives-right-wing-on-course-to-win-snap-election/live-80088854?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 3,
+        "vekt": 4
+      },
+      {
+        "tittel": "Sveits letter på våpeneksport",
+        "tekst": "Sveitsiske velgere har stemt for å myke opp strenge regler for våpeneksport til 36 vestlige land.",
+        "utdypning": "Folkeavstemningen i Sveits tillater nå salg av våpen til 36 vestlige land selv om de er i krig. Motstandere advarer mot at beslutningen truer landets tradisjonelle nøytralitet og åpner for at sveitsisk-produserte våpen kan havne i konfliktsoner. Avstemningen ble sett på som en stor test for landets nøytralitetslinje.",
+        "kilder": [
+          {
+            "navn": "BBC",
+            "lenke": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/switzerland-votes-on-easing-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 2,
+        "vekt": 4
+      },
+      {
+        "tittel": "Fortsatte angrep mellom Russland og Ukraina",
+        "tekst": "Minst fire personer ble drepte i helgen som følge av russiske missilangrep og ukrainske droneangrep.",
+        "utdypning": "Myndighetene meldte om dødsfall på begge sider av grensen gjennom helgen. Russland fortsatte sine angrep mot ukrainske mål, mens Kyiv opprettholder sin strategi med droneangrep. Samtidig har ukrainske myndigheter innstrammet restriksjoner for mediedekning av skader på kritisk infrastruktur.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks"
+          }
+        ],
+        "antall_kilder": 1,
         "vekt": 3
       }
     ],

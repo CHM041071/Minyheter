@@ -1,29 +1,29 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Flyselskapet Norse Atlantic slår seg konkurs etter kraftig økning i drivstoffpriser utløst av krigen i Iran.",
-      "kilder": [
-        {
-          "navn": "DW",
-          "lenke": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-eu-2092-rdf"
-        }
-      ]
-    },
-    {
-      "tekst": "Politiet slår alarm om kriminelle nettverk som kynisk rekrutterer og utnytter sårbare tenåringer.",
-      "kilder": [
-        {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/rogaland/sor-vest-politidistrikt-far-flere-henvendelser-om-foxtrot-og-unge-kriminelle-1.18073473"
-        }
-      ]
-    },
-    {
-      "tekst": "EUs forsvarskommissær advarer om at foreslåtte budsjettkutt truer store felleseuropeiske forsvars- og romprosjekter.",
+      "tekst": "Spania avholder et skjebnevalg søndag der statsminister Pedro Sanchez kjemper mot et potensielt høyrekonservativt flertall.",
       "kilder": [
         {
           "navn": "France 24",
-          "lenke": "https://www.france24.com/en/tv-shows/talking-europe/20261127-big-eu-defence-projects-under-threat-from-proposed-budget-cuts-commissioner-andrius-kubilius"
+          "lenke": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers"
+        }
+      ]
+    },
+    {
+      "tekst": "Sveitsiske velgere stemmer over om landets nøytrale eksportregler for våpen skal mykes opp.",
+      "kilder": [
+        {
+          "navn": "France 24",
+          "lenke": "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports"
+        }
+      ]
+    },
+    {
+      "tekst": "En ny undersøkelse viser at én av tre kvinner i den norske advokatbransjen har opplevd uønsket seksuell oppmerksomhet.",
+      "kilder": [
+        {
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/dokumentar/xl/advokater-i-ny-undersokelse_-_blitt-holdt-fast-i-heis_-uonsket-kyssing_-uonsket-sex_-1.18049426"
         }
       ]
     }
@@ -31,9 +31,22 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Politiet advarer mot kynisk rekruttering av tenåringer",
-        "tekst": "Kriminelle nettverk lokker sårbare tenåringer med penger og status, advarer politiet etter flere alvorlige rettssaker.",
-        "utdypning": "Politiet opplyser at ungdommene blir behandlet som ren forbruksvare av bakmennene. Det advares kraftig om at det er svært vanskelig å komme seg ut når man først er involvert.",
+        "tittel": "Varsler om seksuell trakassering i advokatbransjen",
+        "tekst": "Ti år etter metoo viser en ny NRK-undersøkelse at én av tre kvinner i advokatbransjen har opplevd uønsket seksuell oppmerksomhet.",
+        "utdypning": "Undersøkelsen avdekker alvorlige tilfeller av trakassering og overgrep i bransjen. Blant annet opplyser kvinner om å ha blitt holdt fast i heis, samt utsatt for uønsket kyssing og uønsket sex.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/dokumentar/xl/advokater-i-ny-undersokelse_-_blitt-holdt-fast-i-heis_-uonsket-kyssing_-uonsket-sex_-1.18049426"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      },
+      {
+        "tittel": "Politiet advarer mot kriminelle nettverks bruk av ungdom",
+        "tekst": "Politiet slår alarm etter flere alvorlige rettssaker og advarer om at sårbare tenåringer brukes som «bruk og kast» av kriminelle nettverk.",
+        "utdypning": "Kriminelle nettverk lokker til seg tenåringer med løfter om raske penger og status. Politiet advarer om at det er svært vanskelig å komme seg ut igjen når man først er involvert.",
         "kilder": [
           {
             "navn": "NRK",
@@ -41,116 +54,57 @@
           }
         ],
         "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Politikere vil stanse pendlerfritak i Finnmark",
-        "tekst": "Stortingspolitikere fra Frp, Høyre og Arbeiderpartiet ønsker at pendlere bosetter seg fast i Finnmark.",
-        "utdypning": "De tre politikerne er samstemte om at flere bør bli bofaste i nord framfor å flys fram og tilbake fra Sør-Norge. Regjeringen har imidlertid ingen planer om å endre på dagens skatte- og pendlerregler.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/sapmi/ap-profil-gar-mot-egen-regjering-om-millionfritak-_-ville-stemt-med-frp-1.18073087"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      },
-      {
-        "tittel": "Høyesterett må vurdere frifinnelse for nakenbilder av barn",
-        "tekst": "En mann ble frifunnet for besittelse av 96 nakenbilder av barn fordi retten ikke anså bildene som seksualiserende.",
-        "utdypning": "Bildene viste barns kjønnsorganer og ble lastet ned for seksuell tilfredsstillelse. Påtalemyndigheten anker nå saken til Høyesterett for å få trukket en tydelig rettslig grense.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/tromsogfinnmark/frikjent-for-96-nakenbilder-av-barn_-_ikke-seksualiserende_-1.18063751"
-          }
-        ],
-        "antall_kilder": 1,
         "vekt": 3
       }
     ],
-    "Skandinavia": [
-      {
-        "tittel": "Ukraina trapper opp angrep for å isolere Krim",
-        "tekst": "Ukraina forsøker å kvele russiske militære forsyninger til Krim-halvøya gjennom økte droneangrep.",
-        "utdypning": "Etter at bilbroen mellom Russland og den okkuperte halvøya ble sprengt, har russiske styrker store logistikkproblemer. Angrepene rettes nå langs den eneste gjenværende landforbindelsen for å isolere de russiske styrkene helt.",
-        "kilder": [
-          {
-            "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/utrikes/ukraina-forsoker-strypa-rysslands-vag-till-krym"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      },
-      {
-        "tittel": "Saab sikrer milliardordre fra Ukraina",
-        "tekst": "Den svenske forsvarsbedriften Saab har mottatt en bestilling verdt flere milliarder kroner fra Ukraina.",
-        "utdypning": "",
-        "kilder": [
-          {
-            "navn": "DR",
-            "lenke": "https://www.dr.dk/nyheder/seneste/saab-faar-milliardordre-fra-ukraine"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      }
-    ],
-    "Norden": [
-      {
-        "tittel": "Island frykter statlige aktører bak dataangrep",
-        "tekst": "Islands utenriksminister kan ikke utelukke at fremmede stater står bak nylige cyberangrep mot landets bedrifter.",
-        "utdypning": "Utenriksminister Þorgerður Katrín Gunnarsdóttir oppfordrer islandske bedrifter og institusjoner til å styrke sine digitale forsvarsverk.",
-        "kilder": [
-          {
-            "navn": "RÚV English",
-            "lenke": "https://www.ruv.is/english/2026-11-27-foreign-nation-state-involvement-in-cyberattack-cannot-be-ruled-out-494263/"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      }
-    ],
+    "Skandinavia": [],
+    "Norden": [],
     "Europa": [
       {
-        "tittel": "Norse Atlantic begjærer seg konkurs etter drivstoffsjokk",
-        "tekst": "Det norske lavprisselskapet Norse Atlantic er slått konkurs etter en voldsom økning i drivstoffprisene utløst av Iran-krigen.",
-        "utdypning": "Flyselskapet ble etablert for få år siden og har slitt med å oppnå lønnsomhet. Prishoppet på flydrivstoff ble den utløsende årsaken til konkursen.",
-        "kilder": [
-          {
-            "navn": "DW",
-            "lenke": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-eu-2092-rdf"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "EU-kommissær frykter budsjettkutt for europeisk forsvar",
-        "tekst": "EUs forsvars- og romkommissær Andrius Kubilius advarer mot kuttforslag i unionens framtidige budsjett.",
-        "utdypning": "Den tidligere litauiske statsministeren peker på den pågående konfrontasjonen mellom Europa og Russland. Han frykter at kuttene vil ramme store felleseuropeiske forsvarsprosjekter, men roser EUs låneordning SAFE som svært vellykket.",
+        "tittel": "Spansk parlamentsvalg kan bringe høyrevridd blokk til makt",
+        "tekst": "Spanjoler går til stemmeurnene i et skjebnevalg der statsminister Pedro Sanchez kjemper for å holde den fremvoksende høyresiden unna makt.",
+        "utdypning": "Valget kommer etter at boligprotester og jernbaneulykker har satt den fjerde største økonomien i EU under press. Målinger tyder på at en koalisjon av konservative og ytre høyre kan vinne frem, selv om sosialistiske Sanchez fastholder at hans parti har en mulighet til å danne regjering. Saken følges nøye i EU.",
         "kilder": [
           {
             "navn": "France 24",
-            "lenke": "https://www.france24.com/en/tv-shows/talking-europe/20261127-big-eu-defence-projects-under-threat-from-proposed-budget-cuts-commissioner-andrius-kubilius"
+            "lenke": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/spain-goes-to-the-polls-as-right-wing-bloc-eyes-victory/live-80088854?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 2,
+        "vekt": 4
+      },
+      {
+        "tittel": "Sveitsere stemmer over endringer i våpeneksport",
+        "tekst": "Sveitsiske velgere avgjør søndag i en folkeavstemning om landet skal myke opp sine strenge regler for våpeneksport.",
+        "utdypning": "Avstemningen regnes som en test på landets tradisjonelle nøytralitet. Dagens regelverk forhindrer Sveits i å selge våpen til land som er aktivt involvert i væpnede konflikter, noe kritikere frykter vil bli endret. Et tidlig exit-poll tyder på at lovendringen har blitt godkjent.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
       },
       {
-        "tittel": "Ukraina sensurerer detaljer om infrastrukturangrep",
-        "tekst": "Ukraina innfører restriksjoner mot at medier rapporterer om skadeomfanget etter russiske angrep mot kritisk infrastruktur.",
-        "utdypning": "Myndighetene innfører tiltaket idet Russland intensiverer luftangrepene før vinteren. Hensikten er å hindre russiske styrker i å få informasjon om hvor vellykkede angrepene har vært.",
+        "tittel": "Ukraina strammer inn pressemedier om russiske angrep",
+        "tekst": "Ukrainske myndigheter begrenser medienes adgang til å publisere detaljer om konsekvensene av russiske angrep på kritisk infrastruktur.",
+        "utdypning": "Restriksjonene innføres for å vanskeliggjøre Russlands vurdering av hvor vellykkede angrepene har vært i forkant av vinteren. Moskva har trappet opp bombardementene mot ukrainsk energi- og samfunnskritiske installasjoner.",
         "kilder": [
           {
             "navn": "France 24",
             "lenke": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 1,
+        "antall_kilder": 2,
         "vekt": 3
       }
     ],
@@ -159,5 +113,5 @@
   "folg_med": [],
   "senere": [],
   "modus": "ai",
-  "modell": "gemini-3.8-flash"
+  "modell": "gemini-3.5-flash-lite"
 }

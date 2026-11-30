@@ -1,29 +1,29 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Høyrepartiene i Spania sikret flertall i nasjonalforsamlingen etter et valg preget av boligpriser og rekordhøy valgdeltakelse.",
+      "tekst": "Sverige har fått en ny samarbeidsregjering ledet av Ulf Kristersson etter tre måneder med politisk dødvann.",
+      "kilder": [
+        {
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/nyheter/sverige-far-en-samarbeidsregjering-1.18090843"
+        }
+      ]
+    },
+    {
+      "tekst": "Svenske bensinstasjoner melder om tomme pumper og hamstring foran en varslet avgiftsøkning på tre kroner tirsdag.",
+      "kilder": [
+        {
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/ostfold/svenske-bensinstasjoner-tomme-for-drivstoff-1.18090907"
+        }
+      ]
+    },
+    {
+      "tekst": "Høyrepartiene sikret flertall i et spansk valg preget av boligkrise og et rekordhøyt valgdeltakelse på 79 prosent.",
       "kilder": [
         {
           "navn": "France 24",
           "lenke": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
-        }
-      ]
-    },
-    {
-      "tekst": "Sveriges avtroppende statsminister nærmer seg en ny regjering etter støtte fra Centerpartiet.",
-      "kilder": [
-        {
-          "navn": "SVT",
-          "lenke": "https://www.svt.se/nyheter/inrikes/centerpartiet-sager-ja-till-ulf-kristersson-m"
-        }
-      ]
-    },
-    {
-      "tekst": "Sveits stemte for å lempe på reglene for våpeneksport til vestlige land til tross for nøytralitetsdebatt.",
-      "kilder": [
-        {
-          "navn": "BBC",
-          "lenke": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
@@ -31,61 +31,84 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Valgseier for høyresiden i Spania",
-        "tekst": "Høyrepartiene sikret flertall i det spanske valget, og ytre høyre kan for første gang få plass i regjering.",
-        "utdypning": "Valget i Spania resulterte i et klart flertall for høyresiden, noe som åpner for at ytre høyre kan delta i regjering for første gang siden landets demokrati ble etablert. Avtroppende statsminister Pedro Sánchez erkjente valresultatet uten konspirasjonsteorier. Valget ble preget av stor interesse og historiske endringer i landets politiske landskap.",
+        "tittel": "Sverige har fått ny regjering",
+        "tekst": "Etter 78 dager har Sverige omsider fått på plass en ny samarbeidsregjering bestående av Moderaterna, Kristdemokraterna, Liberalerna og Centerpartiet.",
+        "utdypning": "Sittende statsminister Ulf Kristersson kunngjorde nyheten på en pressekonferanse i forkant av den tredje statsministeravstemningen i Riksdagen. Regjeringen vil styre som en mindretallsregjering med Sverigedemokraterne som støtteparti. Centerpartiet landet på å støtte regjeringsdannelsen til tross for at de opprinnelig ønsket en sentrum-venstre-regjering.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/urix/valet-i-spania_-klart-fleirtal-for-hogresida-1.18090489"
+            "lenke": "https://www.nrk.no/nyheter/sverige-far-en-samarbeidsregjering-1.18090843"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      },
+      {
+        "tittel": "Hamstrer drivstoff i Sverige",
+        "tekst": "Både svensker og nordmenn hamstrer drivstoff og tømmer svenske bensinstasjoner før en avgiftsøkning på tre kroner trer i kraft tirsdag.",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/ostfold/svenske-bensinstasjoner-tomme-for-drivstoff-1.18090907"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      }
+    ],
+    "Skandinavia": [
+      {
+        "tittel": "Estland stenger grensen mot Russland",
+        "tekst": "Estland stenger sin grense mot Russland mandag som følge av en mistenkt russisk angrep mot en estisk drönartillverkare.",
+        "utdypning": "Den første desember stenger Estland grensen mot Russland. Beslutningen kommer etter det som beskrives som en russisk aksjon mot en estisk drønneprodusent. Russiske myndigheter anklager på sin side estiske myndigheter for å provosere frem en krig, mens Estlands utenriksminister Margus Tsahkna påpeker at Russland står bak en rekke ulike typer hendelser i Europa.",
+        "kilder": [
+          {
+            "navn": "SVT",
+            "lenke": "https://www.svt.se/nyheter/utrikes/efter-attacker-nu-stangs-estniska-gransen-mot-ryssland"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      }
+    ],
+    "Norden": [
+      {
+        "tittel": "Droner skutt ned nær Finland",
+        "tekst": "Det er meldt om nedskutte droner i nærheten av Finland etter en helg med omfattende ukrainske angrep mot Russland.",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "Yle News",
+            "lenke": "https://yle.fi/a/74-20259646?origin=rss"
           }
         ],
         "antall_kilder": 1,
         "vekt": 3
       }
     ],
-    "Skandinavia": [
-      {
-        "tittel": "Sverige nærmer seg ny regjering",
-        "tekst": "Centerpartiets förtroenderåd har stemt ja til å inngå i en borgerlig regjering med Ulf Kristersson som statsminister.",
-        "utdypning": "Sveriges avtroppende konservative statsminister tok et stort skritt mot å danne en ny firepartis mindretallsregjering. Centerpartiet besluttet å støtte Ulf Kristersson for å unngå nyvalg og at Sverigedemokraterna skulle få en regjeringsrolle. Lovgiverne skal stemme over landets statsminister på mandag, nesten tre måneder etter parlamentsvalget.",
-        "kilder": [
-          {
-            "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/inrikes/centerpartiet-sager-ja-till-ulf-kristersson-m"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      }
-    ],
-    "Norden": [],
     "Europa": [
       {
-        "tittel": "Flertall for høyrepartiene i Spania",
-        "tekst": "Spanske velgere ga høyrepartiene flertall i nasjonalforsamlingen, og ytre høyre kan gå inn i regjering for første gang siden Franco.",
-        "utdypning": "Valgdeltakelsen i Spania nådde 79 prosent, som er en 40-årstruffet rekord og overgikk forrige valg. Statsminister Pedro Sánchez innrømmet nederlag idet konservative og høyreorienterte partier sikret flertall i et valg sterkt preget av bekymringer rundt boligpriser og levekostnader. Utviklingen bane vei for at ytre høyre får sin første regjeringsrolle siden diktaturet.",
+        "tittel": "Høyrepartiene vant flertall i Spania",
+        "tekst": "Spanske velgere ga et flertall av setene til høyrepartiene, og statsminister Pedro Sánchez har erkjent nederlag i et valg preget av boligkrisen.",
+        "utdypning": "Valgdeltakelsen spratt opp til 79 prosent, som er ny rekord på førti år. Resultatet åpner opp for at det ytre høyre-partiet Vox kan få sin første rolle i regjering siden Francos diktatur. Avstemningen fungerte som et folkeavstemning om sentrum-venstre-leder Pedro Sánchez, som har ledet landet gjennom åtte år preget av kriser og økonomisk vekst som ble overskygget av levekostnadsproblemer.",
         "kilder": [
           {
             "navn": "France 24",
             "lenke": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
           },
           {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "navn": "DW World",
             "lenke": "https://www.dw.com/en/spain-s-conservatives-right-wing-on-course-to-win-snap-election/live-80088854?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 3,
-        "vekt": 4
+        "antall_kilder": 2,
+        "vekt": 3
       },
       {
-        "tittel": "Sveits letter på våpeneksport",
-        "tekst": "Sveitsiske velgere har stemt for å myke opp strenge regler for våpeneksport til 36 vestlige land.",
-        "utdypning": "Folkeavstemningen i Sveits tillater nå salg av våpen til 36 vestlige land selv om de er i krig. Motstandere advarer mot at beslutningen truer landets tradisjonelle nøytralitet og åpner for at sveitsisk-produserte våpen kan havne i konfliktsoner. Avstemningen ble sett på som en stor test for landets nøytralitetslinje.",
+        "tittel": "Sveits myker opp våpeneksport",
+        "tekst": "Sveitsiske velgere har i en folkeavstemning stemt for å lette på de strenge reglene for våpeneksport til 36 vestlige land.",
+        "utdypning": "Endringene i våpeneksportlovgivningen ble vedtatt med 54 prosent av stemmene. Lovendringen tillater våpensalg til vestlige land selv om de befinner seg i krig, noe som har vakt sterke reaksjoner fra motstandere som frykter at det truer landets tradisjonelle nøytralitet og at sveitsiskproduserte våpen kan havne i konfliktsoner.",
         "kilder": [
           {
             "navn": "BBC",
@@ -93,27 +116,28 @@
           },
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/switzerland-votes-on-easing-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 2,
-        "vekt": 4
-      },
+        "vekt": 3
+      }
+    ],
+    "Verden": [
       {
-        "tittel": "Fortsatte angrep mellom Russland og Ukraina",
-        "tekst": "Minst fire personer ble drepte i helgen som følge av russiske missilangrep og ukrainske droneangrep.",
-        "utdypning": "Myndighetene meldte om dødsfall på begge sider av grensen gjennom helgen. Russland fortsatte sine angrep mot ukrainske mål, mens Kyiv opprettholder sin strategi med droneangrep. Samtidig har ukrainske myndigheter innstrammet restriksjoner for mediedekning av skader på kritisk infrastruktur.",
+        "tittel": "Sarkozy tapte ankesak i Frankrike",
+        "tekst": "En fransk ankeinstans har opprettholdt dommen på fem års fengsel mot tidligere president Nicolas Sarkozy i saken om ulovlig valgkampfinansiering.",
+        "utdypning": "Sarkozy mistet anken mot dommen fra 2025 som gjelder midler til valgkampen i 2007, hvor noe av finansieringen ble søkt ulovlig fra Libyas daværende leder Moammar Gaddafi. Samtidig ble han frikjent for korrupsjon ettersom han dekkes av immunitet fra sin tid som statssjef. Han ble i fjor den første tidligere franske presidenten i moderne tid som ble fengslet.",
         "kilder": [
           {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks"
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 1,
         "vekt": 3
       }
-    ],
-    "Verden": []
+    ]
   },
   "folg_med": [],
   "senere": [],

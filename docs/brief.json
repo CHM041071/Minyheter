@@ -1,7 +1,7 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Sverige har fått en ny samarbeidsregjering ledet av Ulf Kristersson etter tre måneder med politisk dødvann.",
+      "tekst": "Etter 78 dagers politisk dødvann har Sverige omsider fått på plass en ny samarbeidsregjering.",
       "kilder": [
         {
           "navn": "NRK",
@@ -10,20 +10,20 @@
       ]
     },
     {
-      "tekst": "Svenske bensinstasjoner melder om tomme pumper og hamstring foran en varslet avgiftsøkning på tre kroner tirsdag.",
+      "tekst": "Den norske forsvarsindustrien opplever en eksplosiv vekst og er nå landets raskest voksende industri.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/ostfold/svenske-bensinstasjoner-tomme-for-drivstoff-1.18090907"
+          "lenke": "https://www.nrk.no/buskerud/eksplosiv-vekst_-forsvarsindustrien-til-himmels-1.18087954"
         }
       ]
     },
     {
-      "tekst": "Høyrepartiene sikret flertall i et spansk valg preget av boligkrise og et rekordhøyt valgdeltakelse på 79 prosent.",
+      "tekst": "To menn er tiltalt for å ha dumpet store mengder olje og kjemikalier i fjorden i Stavanger.",
       "kilder": [
         {
-          "navn": "France 24",
-          "lenke": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/rogaland/to-menn-tiltalt-for-a-dumpe-olje-og-kjemikalier-rett-i-fjorden-1.18090482"
         }
       ]
     }
@@ -32,8 +32,8 @@
     "Norge": [
       {
         "tittel": "Sverige har fått ny regjering",
-        "tekst": "Etter 78 dager har Sverige omsider fått på plass en ny samarbeidsregjering bestående av Moderaterna, Kristdemokraterna, Liberalerna og Centerpartiet.",
-        "utdypning": "Sittende statsminister Ulf Kristersson kunngjorde nyheten på en pressekonferanse i forkant av den tredje statsministeravstemningen i Riksdagen. Regjeringen vil styre som en mindretallsregjering med Sverigedemokraterne som støtteparti. Centerpartiet landet på å støtte regjeringsdannelsen til tross for at de opprinnelig ønsket en sentrum-venstre-regjering.",
+        "tekst": "Etter 78 dager har den svenske Riksdagen valgt Ulf Kristersson til statsminister for en ny mindretallsregjering.",
+        "utdypning": "Sittende statsminister Ulf Kristersson (M) kunngjorde på en pressekonferanse at Sverige endelig får en ny samarbeidsregjering etter 78 dager med forhandlinger. Den tredje statsministeravstemningen i Riksdagen sikret nok stemmer til at han kan danne en mindretallsregjering. Regjeringen består av Moderaterna, Kristdemokraterna, Liberalerna og Centerpartiet, med Sverigedemokraterne som støtteparti.",
         "kilder": [
           {
             "navn": "NRK",
@@ -44,24 +44,37 @@
         "vekt": 4
       },
       {
-        "tittel": "Hamstrer drivstoff i Sverige",
-        "tekst": "Både svensker og nordmenn hamstrer drivstoff og tømmer svenske bensinstasjoner før en avgiftsøkning på tre kroner trer i kraft tirsdag.",
-        "utdypning": "",
+        "tittel": "Eksplosiv vekst i norsk forsvarsindustri",
+        "tekst": "Forsvarssektoren er nå den raskest voksende industrien i Norge.",
+        "utdypning": "Utviklingen markerer en historisk omstilling i norsk industri, der forsvarssektoren nå seiler opp som den desidert raskest voksende bransjen. Veksten drives av den geopolitiske situasjonen og et økende behov for militært materiell og beredskap.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/ostfold/svenske-bensinstasjoner-tomme-for-drivstoff-1.18090907"
+            "lenke": "https://www.nrk.no/buskerud/eksplosiv-vekst_-forsvarsindustrien-til-himmels-1.18087954"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
+      },
+      {
+        "tittel": "Tiltalt for ulovlig miljødumping i Stavanger",
+        "tekst": "To menn er tiltalt for å ha dumpet olje og kjemikalier rett i fjorden for å spare millioner.",
+        "utdypning": "Politiet etterforsker saken der et avfallsselskap i oljebyen Stavanger anklages for miljøkriminalitet i stor skala. Ifølge politiet skal selskapet ha spart millioner av kroner på å dumpe miljøskadelige stoffer direkte i sjøen i stedet for å bruke godkjente mottak.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/rogaland/to-menn-tiltalt-for-a-dumpe-olje-og-kjemikalier-rett-i-fjorden-1.18090482"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
       }
     ],
     "Skandinavia": [
       {
         "tittel": "Estland stenger grensen mot Russland",
-        "tekst": "Estland stenger sin grense mot Russland mandag som følge av en mistenkt russisk angrep mot en estisk drönartillverkare.",
-        "utdypning": "Den første desember stenger Estland grensen mot Russland. Beslutningen kommer etter det som beskrives som en russisk aksjon mot en estisk drønneprodusent. Russiske myndigheter anklager på sin side estiske myndigheter for å provosere frem en krig, mens Estlands utenriksminister Margus Tsahkna påpeker at Russland står bak en rekke ulike typer hendelser i Europa.",
+        "tekst": "Estland stenger sine grenseoverganger mot Russland som følge av nasjonale sikkerhetsbekymringer og sabotasjehandlinger.",
+        "utdypning": "Den første desember stenger Estland grensen mot Russland for minst seks måneder. Beslutningen kommer etter en rekke mistenkte russiske sabotasjehandlinger i Europa, inkludert et angrep på en estisk drönartillverkare. Fra russisk hold blir stengningen karakterisert som en ny jernteppe-retorikk, og Moskva truer med mottiltak.",
         "kilder": [
           {
             "navn": "SVT",
@@ -72,72 +85,31 @@
         "vekt": 4
       }
     ],
-    "Norden": [
-      {
-        "tittel": "Droner skutt ned nær Finland",
-        "tekst": "Det er meldt om nedskutte droner i nærheten av Finland etter en helg med omfattende ukrainske angrep mot Russland.",
-        "utdypning": "",
-        "kilder": [
-          {
-            "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20259646?origin=rss"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      }
-    ],
+    "Norden": [],
     "Europa": [
       {
-        "tittel": "Høyrepartiene vant flertall i Spania",
-        "tekst": "Spanske velgere ga et flertall av setene til høyrepartiene, og statsminister Pedro Sánchez har erkjent nederlag i et valg preget av boligkrisen.",
-        "utdypning": "Valgdeltakelsen spratt opp til 79 prosent, som er ny rekord på førti år. Resultatet åpner opp for at det ytre høyre-partiet Vox kan få sin første rolle i regjering siden Francos diktatur. Avstemningen fungerte som et folkeavstemning om sentrum-venstre-leder Pedro Sánchez, som har ledet landet gjennom åtte år preget av kriser og økonomisk vekst som ble overskygget av levekostnadsproblemer.",
+        "tittel": "Høyrepartier seiret i spansk valg",
+        "tekst": "Spanias konservative Folkeparti vant valget og må trolig danne regjering med det ytre høyre-partiet Vox.",
+        "utdypning": "Spanias konservative Folkeparti (PP) under ledelse av Alberto Nuñez Feijoo gikk seirende ut av søndagens valg, men mangler flertall alene. PP er nå ventet å innlede samtaler om en koalisjon med det høyrepopulistiske Vox-partiet. Valget vekker oppsikt i hele Europa ettersom det kan bane vei for ytterligere høyrevridning i kontinentets politiske landskap.",
         "kilder": [
           {
             "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
+            "lenke": "https://www.france24.com/en/video/20261130-spain-s-election-winner-feijoo-moderate-conservative-or-far-right-ally"
           },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/spain-s-conservatives-right-wing-on-course-to-win-snap-election/live-80088854?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 3
-      },
-      {
-        "tittel": "Sveits myker opp våpeneksport",
-        "tekst": "Sveitsiske velgere har i en folkeavstemning stemt for å lette på de strenge reglene for våpeneksport til 36 vestlige land.",
-        "utdypning": "Endringene i våpeneksportlovgivningen ble vedtatt med 54 prosent av stemmene. Lovendringen tillater våpensalg til vestlige land selv om de befinner seg i krig, noe som har vakt sterke reaksjoner fra motstandere som frykter at det truer landets tradisjonelle nøytralitet og at sveitsiskproduserte våpen kan havne i konfliktsoner.",
-        "kilder": [
           {
             "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+            "lenke": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
           },
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/spain-s-new-pm-feijoo-a-steady-hand-with-a-balancing-act/a-80099067?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 2,
+        "antall_kilder": 3,
         "vekt": 3
       }
     ],
-    "Verden": [
-      {
-        "tittel": "Sarkozy tapte ankesak i Frankrike",
-        "tekst": "En fransk ankeinstans har opprettholdt dommen på fem års fengsel mot tidligere president Nicolas Sarkozy i saken om ulovlig valgkampfinansiering.",
-        "utdypning": "Sarkozy mistet anken mot dommen fra 2025 som gjelder midler til valgkampen i 2007, hvor noe av finansieringen ble søkt ulovlig fra Libyas daværende leder Moammar Gaddafi. Samtidig ble han frikjent for korrupsjon ettersom han dekkes av immunitet fra sin tid som statssjef. Han ble i fjor den første tidligere franske presidenten i moderne tid som ble fengslet.",
-        "kilder": [
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      }
-    ]
+    "Verden": []
   },
   "folg_med": [],
   "senere": [],

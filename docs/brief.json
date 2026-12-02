@@ -1,29 +1,29 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Etter 78 dagers politisk dødvann har Sverige omsider fått på plass en ny samarbeidsregjering.",
+      "tekst": "Politiet i Finnmark ruster seg for økt trafikk ved Storskog etter at Estland har stengt sin grense mot Russland.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/nyheter/sverige-far-en-samarbeidsregjering-1.18090843"
+          "lenke": "https://www.nrk.no/tromsogfinnmark/politiet-forbereder-seg-pa-okt-trafikk-fra-russland-1.18091348"
         }
       ]
     },
     {
-      "tekst": "Den norske forsvarsindustrien opplever en eksplosiv vekst og er nå landets raskest voksende industri.",
+      "tekst": "Stortinget har vedtatt å halvere bomtakstene på E39 mellom Kristiansand og Mandal fra og med nyttår.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/buskerud/eksplosiv-vekst_-forsvarsindustrien-til-himmels-1.18087954"
+          "lenke": "https://www.nrk.no/sorlandet/stortinget-vedtok-halv-takst-pa-e39-1.18091436"
         }
       ]
     },
     {
-      "tekst": "To menn er tiltalt for å ha dumpet store mengder olje og kjemikalier i fjorden i Stavanger.",
+      "tekst": "NATO-utenriksministrene samles i Brussel for å diskutere situasjonen rundt Ukraina og forholdet til Moskva.",
       "kilder": [
         {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/rogaland/to-menn-tiltalt-for-a-dumpe-olje-og-kjemikalier-rett-i-fjorden-1.18090482"
+          "navn": "DW World",
+          "lenke": "https://www.dw.com/en/nato-russian-provocations-ukraine-funding-and-us-troop-levels-on-agenda-as-ministers-gather-for-summit/live-80113178?maca=en-rss-en-all-1573-rdf"
         }
       ]
     }
@@ -31,85 +31,130 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Sverige har fått ny regjering",
-        "tekst": "Etter 78 dager har den svenske Riksdagen valgt Ulf Kristersson til statsminister for en ny mindretallsregjering.",
-        "utdypning": "Sittende statsminister Ulf Kristersson (M) kunngjorde på en pressekonferanse at Sverige endelig får en ny samarbeidsregjering etter 78 dager med forhandlinger. Den tredje statsministeravstemningen i Riksdagen sikret nok stemmer til at han kan danne en mindretallsregjering. Regjeringen består av Moderaterna, Kristdemokraterna, Liberalerna og Centerpartiet, med Sverigedemokraterne som støtteparti.",
+        "tittel": "Forbereder seg på økt trafikk fra Russland",
+        "tekst": "Politiet i Finnmark ruster seg for økt trafikk ved Storskog etter at Estland stengte grensen mot Russland.",
+        "utdypning": "Politiet i Finnmark ruster seg for økt trafikk ved Storskog etter at Estland stengte grensen mot Russland. En forsker mener imidlertid at en omvei via Kirkenes er lite sannsynlig.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/sverige-far-en-samarbeidsregjering-1.18090843"
+            "lenke": "https://www.nrk.no/tromsogfinnmark/politiet-forbereder-seg-pa-okt-trafikk-fra-russland-1.18091348"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
       },
       {
-        "tittel": "Eksplosiv vekst i norsk forsvarsindustri",
-        "tekst": "Forsvarssektoren er nå den raskest voksende industrien i Norge.",
-        "utdypning": "Utviklingen markerer en historisk omstilling i norsk industri, der forsvarssektoren nå seiler opp som den desidert raskest voksende bransjen. Veksten drives av den geopolitiske situasjonen og et økende behov for militært materiell og beredskap.",
+        "tittel": "Vedtok å halvere bomsatser på motorvei",
+        "tekst": "Stortinget vedtok tirsdag å halvere takstene på E39 mellom Kristiansand og Mandal.",
+        "utdypning": "Stortinget vedtok tirsdag å halvere takstene på E39 mellom Kristiansand og Mandal. Flertallet vil at de nye prisene skal være på plass fra nyttår.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/buskerud/eksplosiv-vekst_-forsvarsindustrien-til-himmels-1.18087954"
+            "lenke": "https://www.nrk.no/sorlandet/stortinget-vedtok-halv-takst-pa-e39-1.18091436"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
       },
       {
-        "tittel": "Tiltalt for ulovlig miljødumping i Stavanger",
-        "tekst": "To menn er tiltalt for å ha dumpet olje og kjemikalier rett i fjorden for å spare millioner.",
-        "utdypning": "Politiet etterforsker saken der et avfallsselskap i oljebyen Stavanger anklages for miljøkriminalitet i stor skala. Ifølge politiet skal selskapet ha spart millioner av kroner på å dumpe miljøskadelige stoffer direkte i sjøen i stedet for å bruke godkjente mottak.",
+        "tittel": "Kritiserer prosess rundt gruvesalg",
+        "tekst": "Den rotete prosessen rundt salget av Nussir-gruva kan ha skadet Norges renommé, frykter ordfører.",
+        "utdypning": "Den rotete prosessen rundt salget av Nussir-gruva kan ha skadet Norges renommé, frykter en ordfører. Særlig Miljøpartiet De Grønne (MDG) får kritikk i saken.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/rogaland/to-menn-tiltalt-for-a-dumpe-olje-og-kjemikalier-rett-i-fjorden-1.18090482"
+            "lenke": "https://www.nrk.no/tromsogfinnmark/langer-ut-etter-nussir-prosessen_-_-fremstar-som-en-ansamling-bygdetullinger-1.18091271"
           }
         ],
         "antall_kilder": 1,
         "vekt": 3
       }
     ],
-    "Skandinavia": [
+    "Skandinavia": [],
+    "Norden": [
       {
-        "tittel": "Estland stenger grensen mot Russland",
-        "tekst": "Estland stenger sine grenseoverganger mot Russland som følge av nasjonale sikkerhetsbekymringer og sabotasjehandlinger.",
-        "utdypning": "Den første desember stenger Estland grensen mot Russland for minst seks måneder. Beslutningen kommer etter en rekke mistenkte russiske sabotasjehandlinger i Europa, inkludert et angrep på en estisk drönartillverkare. Fra russisk hold blir stengningen karakterisert som en ny jernteppe-retorikk, og Moskva truer med mottiltak.",
+        "tittel": "Finske skoler rådes til å planlegge for dronetrusler",
+        "tekst": "Flere krigshodebærende droner har kommet på avveie inn på finsk territorium i løpet av året.",
+        "utdypning": "Finske skoler er blitt rådet til å planlegge for dronetrusler etter at flere krigshodebærende droner har kommet på avveie inn på finsk territorium i løpet av året.",
         "kilder": [
           {
-            "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/utrikes/efter-attacker-nu-stangs-estniska-gransen-mot-ryssland"
+            "navn": "Yle News",
+            "lenke": "https://yle.fi/a/74-20259982?origin=rss"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
+      },
+      {
+        "tittel": "Telia varsler over 300 kutt i Finland",
+        "tekst": "Det svenske teleselskapet Telia annonserer over 300 nedbemanninger i Finland.",
+        "utdypning": "Det svenske selskapet Telia har annonsert over 300 nedbemanninger i Finland. Selskapet sysselsetter om lag 2 450 personer i landet, av totalt om lag 14 100 ansatte på tvers av de nordiske og baltiske landene.",
+        "kilder": [
+          {
+            "navn": "Yle News",
+            "lenke": "https://yle.fi/a/74-20260024?origin=rss"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
       }
     ],
-    "Norden": [],
     "Europa": [
       {
-        "tittel": "Høyrepartier seiret i spansk valg",
-        "tekst": "Spanias konservative Folkeparti vant valget og må trolig danne regjering med det ytre høyre-partiet Vox.",
-        "utdypning": "Spanias konservative Folkeparti (PP) under ledelse av Alberto Nuñez Feijoo gikk seirende ut av søndagens valg, men mangler flertall alene. PP er nå ventet å innlede samtaler om en koalisjon med det høyrepopulistiske Vox-partiet. Valget vekker oppsikt i hele Europa ettersom det kan bane vei for ytterligere høyrevridning i kontinentets politiske landskap.",
+        "tittel": "Estland stenger grensen mot Russland",
+        "tekst": "Estland har stengt sine grenseoverganger mot Russland for minst seks måneder av nasjonale sikkerhetsgrunner.",
+        "utdypning": "Estland stengte mandag grenseovergangene mot Russland for minst seks måneder med henvisning til nasjonale sikkerhetsgrunner. Dette stenger en av de få gjenstående landforbindelsene mellom EU og Russland under Ukraina-krigen. Det NATO- og EU-alierte landet er en sterk kritiker av Russlands offensiv og anklager ofte Kreml for å føre en hybridkrig mot Europa.",
         "kilder": [
           {
             "navn": "France 24",
-            "lenke": "https://www.france24.com/en/video/20261130-spain-s-election-winner-feijoo-moderate-conservative-or-far-right-ally"
-          },
-          {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/spain-s-new-pm-feijoo-a-steady-hand-with-a-balancing-act/a-80099067?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.france24.com/en/estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage"
           }
         ],
-        "antall_kilder": 3,
-        "vekt": 3
+        "antall_kilder": 1,
+        "vekt": 5
+      },
+      {
+        "tittel": "Rapporterer om fremgang i fredssamtaler",
+        "tekst": "USAs utsending Jared Kushner melder om svært positiv fremgang i samtalene om å avslutte krigen i Ukraina.",
+        "utdypning": "USAs utsending Jared Kushner sa tirsdag at samtalene med europeiske og ukrainske embetsfolk har gjort svært positiv fremgang mot å avslutte Russlands krig i Ukraina. Utspillet kom i kjølvannet av et besøk i Kyiv der den senior militærkommandøren Alexus Grynkewich diskuterte sikkerhetsgarantier med Ukrainas president Volodymyr Zelensky.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 5
+      },
+      {
+        "tittel": "Russisk angrep mot nøkkelbro i Ukraina",
+        "tekst": "Fem personer ble drept og over 50 såret da Russland avfyrte ballistiske missiler og kryssmissiler mot Ukraina.",
+        "utdypning": "Fem personer ble drept og over 50 såret da Moskva gjennomførte et omfattende dagtidsangrep med ballistiske missiler og kryssmissiler mot Ukraina, som blant annet rammet en nøkkelbro i Kyiv.",
+        "kilder": [
+          {
+            "navn": "BBC",
+            "lenke": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 5
       }
     ],
-    "Verden": []
+    "Verden": [
+      {
+        "tittel": "NATO-ministre samles til toppmøte i Brussel",
+        "tekst": "Utenriksministre fra NATO samles i Brussel for å diskutere hvordan de skal møte trusselen fra Moskva.",
+        "utdypning": "NATO-utenriksministre samles i Brussel for å diskutere hvordan de skal konfrontere Moskva mens krigen i Ukraina drar ut i tid, og USA samtidig utfordrer alliansen innenfra. På agendaen står russiske provokasjoner, Ukraina-finansiering og nivået på amerikanske tropper.",
+        "kilder": [
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/nato-russian-provocations-ukraine-funding-and-us-troop-levels-on-agenda-as-ministers-gather-for-summit/live-80113178?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 5
+      }
+    ]
   },
   "folg_med": [],
   "senere": [],

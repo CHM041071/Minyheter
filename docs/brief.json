@@ -1,29 +1,29 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Tidligere sikkerhetsrådgiver John Bolton er dømt til seks måneders fengsel for feilaktig håndtering av hemmeligstemplede opplysninger.",
+      "tekst": "Olje- og gassnæringen frykter store konsekvenser etter at iskantsonen er satt i spill i de rødgrønne budsjettforhandlingene.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/nyheter/john-bolton-domt-til-seks-maneder-i-fengsel-1.18093383"
+          "lenke": "https://www.nrk.no/tromsogfinnmark/budsjettkrisen_-_-lei-av-at-det-alltid-er-vi-i-nord-som-er-forhandlingskortet-1.18093549"
         }
       ]
     },
     {
-      "tekst": "Kongsberg Gruppen opplever en tydelig økning i sikkerhetshendelser og cyberangrep, og styrker nå vaktholdet rundt sine anlegg.",
+      "tekst": "Fem tankskip er rammet av eksplosjoner i det strategisk viktige Hormuzstredet, som holdes nesten stengt av Iran.",
       "kilder": [
         {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/buskerud/okning-i-cyberangrep-og-fremmede-rundt-anleggene_-_-pakker-sakene-fort-og-forsvinner-1.18093270"
+          "navn": "DW World",
+          "lenke": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf"
         }
       ]
     },
     {
-      "tekst": "USAs høyesterett vil ikke stoppe henrettelsen av Nidal Hasan, som er dømt for drapene ved Fort Hood.",
+      "tekst": "Frankrike halverer antall turistvisum til russiske statsborgere etter bekymring for utenlandsk innblanding i Schengen-området.",
       "kilder": [
         {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/nyheter/nidal-hasan-skal-skytes-i-morgen-1.18093406"
+          "navn": "France 24",
+          "lenke": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference"
         }
       ]
     }
@@ -31,101 +31,24 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "John Bolton dømt til fengsel",
-        "tekst": "Den tidligere amerikanske sikkerhetsrådgiveren John Bolton er dømt til seks måneders fengsel for oppbevaring av hemmeligstemplede dokumenter.",
-        "utdypning": "Den 78 år gamle amerikaneren ble dømt for å ha oppbevart hemmeligstemplede dokumenter og ulovlig ha sendt informasjon til familiemedlemmer. Bolton var nasjonal sikkerhetsrådgiver i Donald Trumps første periode, men falt i unåde etter å ha utgitt en kritisk bok. Han har i årene siden vært en frittalende kritiker av Trump, og straffeforfølgelsen skjer etter at Trump returnerte til Det hvite hus.",
+        "tittel": "Uro rundt iskantsonen i budsjettkrisen",
+        "tekst": "Olje- og gassnæringen i nord advarer mot dramatiske følger dersom iskantsonen strammes inn.",
+        "utdypning": "Spørsmålet om iskanten har kommet i spill under budsjettforhandlingene mellom de rødgrønne partiene. Forhandlingene pågår for å unngå en regjeringskrise, men møter sterk motstand fra næringen i nord.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/john-bolton-domt-til-seks-maneder-i-fengsel-1.18093383"
+            "lenke": "https://www.nrk.no/tromsogfinnmark/budsjettkrisen_-_-lei-av-at-det-alltid-er-vi-i-nord-som-er-forhandlingskortet-1.18093549"
           }
         ],
         "antall_kilder": 1,
         "vekt": 5
-      },
-      {
-        "tittel": "Høyesterett stanser ikke henrettelse",
-        "tekst": "USAs høyesterett vil ikke stoppe henrettelsen av Nidal Hasan, som etter planen skal skytes med eksekusjonspelotong.",
-        "utdypning": "En føderal ankaellstol omgjorde en tidligere midlertidig stans av henrettelsen av eks-hærmajoren som ble dømt for å ha drept 13 mennesker på Fort Hood i Texas i 2009. Forsvarsminister Pete Hegseth opplyste tidligere i høst at den planlagte henrettelsen skulle direktesendes, men planene ble skrinlagt etter store protester. Dette blir den første militære henrettelsen i USA siden 1961.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/nidal-hasan-skal-skytes-i-morgen-1.18093406"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 5
-      },
-      {
-        "tittel": "Kongsberg Gruppen merker flere sikkerhetshendelser",
-        "tekst": "Kongsberg Gruppen opplever en økning i cyberangrep og uønsket aktivitet rundt sine anlegg, og svarer med skjerpet vakthold.",
-        "utdypning": "Forsvarsbedriften melder om en tydelig økning i sikkerhetshendelser i løpet av 2026. Som følge av situasjonen styrker bedriften nå vaktholdet og trener sine ansatte i å oppdage unormal aktivitet.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/buskerud/okning-i-cyberangrep-og-fremmede-rundt-anleggene_-_-pakker-sakene-fort-og-forsvinner-1.18093270"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Mike Waltz blir ny pressesekretær",
-        "tekst": "USAs president Donald Trump har utpekt FN-ambassadør Mike Waltz til ny pressesekretær i Det hvite hus.",
-        "utdypning": "Waltz tar over jobben 1. januar etter at rollen har stått ledig. Han ble i fjor flyttet fra jobben som sikkerhetsrådgiver til FN, etter at han ved en feil la en journalist inn i en lukket meldingsgruppe som diskuterte et amerikansk angrep mot Houthi-militsen i Jemen.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/mike-waltz-blir-ny-pressesekretaer-i-det-kvite-hus-1.18093480"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "antall_kilder": 3,
-        "vekt": 4
-      },
-      {
-        "tittel": "Kommuner kan innføre cruiseavgift",
-        "tekst": "Kommuner med stor cruisetrafikk kan fra neste år kreve inn en avgift på 50 kroner per cruisepassasjer.",
-        "utdypning": "Beløpet som nå innføres, er på halvparten av det regjeringens opprinnelige forslag lød på.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/tromsogfinnmark/kommunene-kan-innfore-cruiseavgift-1.18093151"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
       }
     ],
     "Skandinavia": [
       {
-        "tittel": "Svensk enighet om overgangsbudget",
-        "tekst": "Moderaterna, Liberalerna, Kristdemokraterna og Sverigedemokraterna er blitt enige om en overgangsbudsjett.",
-        "utdypning": "Enigheten kom i stand etter samtaler som gjorde Sverigedemokraterna tilstrekkelig fornøyde med produktet, ifølge partiets økonomiskpolitiske talsmann Henrik Vinge.",
-        "kilder": [
-          {
-            "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/inrikes/m-l-kd-och-sd-overens-om-overgangsbudgeten"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Avstyrker gruvesøknad av hensyn til forsvaret",
-        "tekst": "Länsstyrelsen avstyrker LKABs søknad om gruvedrift i Per Geijer-gruvan på grunn av konflikter med svenske forsvarsinteresser.",
-        "utdypning": "Försvarsmakten peker på risikoer for både totalforsvaret og Sveriges Nato-forpliktelser knyttet til forekomsten. Pressesjef Jonas Beltrame-Linné uttaler at de forstår at mange samfunnsviktige intresser havner i konflikt.",
+        "tittel": "Gruvesøknad i Sverige avvist av forsvarshensyn",
+        "tekst": "Länsstyrelsen har avvist LKABs søknad om gruvedrift i Per Geijer-feltet etter innsigelser fra det svenske forsvaret.",
+        "utdypning": "Försvarsmakten peker på at gruvedriften kan kollidere med nasjonale riksinteresser og skape risiko for totalforsvaret og Sveriges Nato-forpliktelser. Forsvarets pressesjef Jonas Beltrame-Linné uttaler at de forstår at viktige samfunnsinteresser havner i konflikt.",
         "kilder": [
           {
             "navn": "SVT",
@@ -133,68 +56,41 @@
           }
         ],
         "antall_kilder": 1,
-        "vekt": 4
+        "vekt": 3
       },
       {
-        "tittel": "SD posisjonerer seg som svensk vågmester",
-        "tekst": "Sverigedemokraterna får ingen ministerposter, men sikrer seg en avgjørende makt som vågmester i svensk politikk.",
-        "utdypning": "Ifølge SVTs inrikespolitiske kommentator Mats Knutson vil partiet kunne presse både regjeringen og opposisjonen og skaffe seg et rejält inflytande om de spiller sine kort riktig.",
+        "tittel": "Sveriges regjering melder om budsjettenighet",
+        "tekst": "Den svenske regjeringen opplyser at den er blitt enig om et budsjett etter motstridende meldinger fra opposisjonen.",
+        "utdypning": "Centerpartiet har hevdet at regjeringen forhandlet med alle opposisjonspartiene, noe opposisjonspartiene avviser. Det er foreløpig uklart om det dreier seg om et nytt budsjettforslag, eller om det er samme avtale som Sverigedemokraterna godtok fredag.",
         "kilder": [
           {
             "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/inrikes/nya-vagmastarna-sa-mycket-makt-far-sd-nu"
+            "lenke": "https://www.svt.se/nyheter/inrikes/regeringen-overens-om-ny-budget"
           }
         ],
         "antall_kilder": 1,
         "vekt": 3
       }
     ],
-    "Norden": [
+    "Norden": [],
+    "Europa": [
       {
-        "tittel": "Flertallet av finnene bekymret for situasjonen i Russland",
-        "tekst": "En ny undersøkelse viser at over 60 prosent av finnene forventer at den militære situasjonen nær Finland vil bli mer truende.",
-        "utdypning": "Målingen viser en utbredt bekymring i befolkningen for den geopolitiske utviklingen i nærområdet det kommende tiåret.",
+        "tittel": "Frankrike kutter russiske turistvisum",
+        "tekst": "Frankrike vil halvere antallet turistvisum til russiske statsborgere på grunn av fare for utenlandsk påvirkning.",
+        "utdypning": "Beslutningen ble kunngjort av Frankrikes utenriksminister Jean-Noël Barrot lørdag. Europeiske partnerland har advart mot risikoen for russisk innblanding innenfor Schengen-området.",
         "kilder": [
           {
-            "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20260650?origin=rss"
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
       },
       {
-        "tittel": "Nytt parti skaper ikke regjeringskrise på Island",
-        "tekst": "Jón Gnarrs nye parti påvirker ikke støtten til regjeringen, ifølge finansminister Daði Már Kristófersson.",
-        "utdypning": "Den politiske utviklingen kom ikke som en overraskelse på regjeringspartiet Viðreisn, og Gnarr opprettholder sin støtte til regjeringen.",
-        "kilder": [
-          {
-            "navn": "RÚV English",
-            "lenke": "https://www.ruv.is/english/2026-12-04-support-for-government-unaffected-by-new-jon-gnarr-party-495052/"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      }
-    ],
-    "Europa": [
-      {
-        "tittel": "Polen truer med intervensjon i ukrainsk luftrom",
-        "tekst": "Polen forsvarer under en Nato-toppris en kontroversiell plan om å skyte ned russiske droner og missiler i ukrainsk luftrom.",
-        "utdypning": "Planen gjelder innkommende droner og missiler som ser ut til å bevege seg mot land i forsvarssalliansen. Russland har betegnet en slik eventuell handling som «høyt konfrontasjonsfylt».",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261204-shooting-down-russian-drones-and-missiles-poland-threatens-intervention-in-ukrainian-airspace"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 5
-      },
-      {
-        "tittel": "Nato øver på tenkt russisk angrep i Estland",
-        "tekst": "Nato gjennomfører militærøvelser i Estland som simulerer et russisk angrep, etter at landet har stengt sine tre grenseoverganger mot Russland.",
-        "utdypning": "Estland stengte grenseovergangene etter et forsøkt angrep på en dronenasjonsprodusent i hovedstaden og flere andre hendelser. Lokale myndigheter anser et slikt russisk angrep som svært plausibelt.",
+        "tittel": "Nato øver på russisk angrep i Estland",
+        "tekst": "Nato gjennomfører militærøvelser i Estland for å simulere et russisk angrep, etter tiltakende spenninger på grensen.",
+        "utdypning": "Estiske myndigheter vurderer et russisk angrep som høyst plausibelt. Tidligere denne uken stengte Estland sine tre grenseoverganger mot Russland, og landet anklager Moskva for et forsøk på angrep mot en droneprodusent i hovedstaden.",
         "kilder": [
           {
             "navn": "France 24",
@@ -202,61 +98,48 @@
           }
         ],
         "antall_kilder": 1,
-        "vekt": 5
-      },
-      {
-        "tittel": "Strammer grepet om Russlands skyggeflåte",
-        "tekst": "Frankrike og Storbritannia samlet europeiske diplomater for å styrke innsatsen mot skipene Russland bruker for å omgå oljesanksjoner.",
-        "utdypning": "På et felles møte fredag ble europeiske diplomater enige om å innføre ytterligere restriksjoner mot den såkalte skyggeflåten som Moscow benytter til å opprettholde oljetransporten på tvers av sanksjonene.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/eu-and-uk-double-down-their-efforts-to-curb-russia-s-shadow-fleet-used-to-dodge-oil-sanctions"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      }
-    ],
-    "Verden": [
-      {
-        "tittel": "EU: Russiske angrep kan være krigsforbrytelser",
-        "tekst": "EUs øverste diplomat mener Russlands angrep på ukrainske sivile mål kan utgjøre krigsforbrytelser.",
-        "utdypning": "Uttalelsen kommer samtidig som britiske etterretningsanslag viser at Russland har hatt 1,6 millioner drepte eller sårede soldater siden invasjonen av Ukraina startet.",
-        "kilder": [
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 1,
         "vekt": 4
       },
       {
-        "tittel": "Amerikansk jagerfly styrtet ved Hormuzstredet",
-        "tekst": "Et amerikansk F-16-fly har gått ned nær Hormuzstredet, og piloten er reddet opp i god behold.",
-        "utdypning": "Det er fortsatt uavklarelat om flyet ble skutt ned eller om det dreide seg om mekaniske problemer. Hendelsen skjer mens konflikten med Iran går inn i sin tiende måned, og president Donald Trump opplyser at piloten er i fin form.",
+        "tittel": "MI6-sjef advarer mot cybertrusler og kunstig intelligens",
+        "tekst": "Sjefen for britiske MI6 advarer om omfattende cyberforstyrrelser og katastrofale trusler fra KI-aktiverte våpen.",
+        "utdypning": "Etterretningssjef Blaise Metreweli etterlyser felles internasjonal handling i en sjelden offentlig tale under et sikkerhetsforum i Doha. Han anklager samtidig Russland for å eskalere spredningen av desinformasjon over hele Europa.",
         "kilder": [
           {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf"
+            "navn": "DW",
+            "lenke": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-eu-2092-rdf"
           },
           {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril"
           }
         ],
         "antall_kilder": 2,
         "vekt": 3
-      },
+      }
+    ],
+    "Verden": [
       {
-        "tittel": "Barrow anslås å vinne valg i Gambia",
-        "tekst": "Meningsmålinger viser at sittende president Adama Barrow går mot en tredje valgseier til tross for utfordringer med inflasjon og strømforsyning.",
-        "utdypning": "Velgerne har uttrykt økende bekymring for landets ustabile elektrisitetsforsyning og den økonomiske situasjonen, men Barrow ligger likevel an til å sikre seg gjenvalg.",
+        "tittel": "Tankskip rammet av eksplosjoner i Hormuzstredet",
+        "tekst": "Iran opplyser at fem tankskip er rammet av eksplosjoner i det strategisk viktige Hormuzstredet.",
+        "utdypning": "Iranske myndigheter har holdt stredet stort sett stengt i rundt ti måneder etter at krigen mellom USA og Israel startet. Selv om enkelte tankskip har passert, er skipstrafikken kraftig redusert sammenlignet med nivået før krigen.",
         "kilder": [
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 5
+      },
+      {
+        "tittel": "EU advarer om mulige krigsforbrytelser i Ukraina",
+        "tekst": "EUs utenrikssjef uttaler at Russlands nylige angrep på ukrainske sivile mål kan utgjøre krigsforbrytelser.",
+        "utdypning": "Samtidig anslår britisk etterretning at 1,6 millioner russiske soldater har blitt drept eller såret siden invasjonen av Ukraina ble innledet.",
+        "kilder": [
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 1,
@@ -267,5 +150,5 @@
   "folg_med": [],
   "senere": [],
   "modus": "ai",
-  "modell": "gemini-3.5-flash-lite"
+  "modell": "gemini-3.8-flash"
 }

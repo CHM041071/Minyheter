@@ -1,7 +1,16 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Kongsberg Gruppen opplever en tydelig økning i sikkerhetshendelser og styrker nå vaktholdet rundt sine anlegg.",
+      "tekst": "Tidligere sikkerhetsrådgiver John Bolton er dømt til seks måneders fengsel for feilaktig håndtering av hemmeligstemplede opplysninger.",
+      "kilder": [
+        {
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/nyheter/john-bolton-domt-til-seks-maneder-i-fengsel-1.18093383"
+        }
+      ]
+    },
+    {
+      "tekst": "Kongsberg Gruppen opplever en tydelig økning i sikkerhetshendelser og cyberangrep, og styrker nå vaktholdet rundt sine anlegg.",
       "kilder": [
         {
           "navn": "NRK",
@@ -10,20 +19,11 @@
       ]
     },
     {
-      "tekst": "Mattilsynet snur etter klage og lar en gård i Rogaland slippe å avlive 225 000 unghøner.",
+      "tekst": "USAs høyesterett vil ikke stoppe henrettelsen av Nidal Hasan, som er dømt for drapene ved Fort Hood.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/rogaland/endrer-vedtak-om-avliving-av-fjorfe-til-palegg-om-risikoreduserende-tiltak-1.18093075"
-        }
-      ]
-    },
-    {
-      "tekst": "Kommuner med stor cruisetrafikk kan fra neste år innføre en avgift på 50 kroner per passasjer.",
-      "kilder": [
-        {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/tromsogfinnmark/kommunene-kan-innfore-cruiseavgift-1.18093151"
+          "lenke": "https://www.nrk.no/nyheter/nidal-hasan-skal-skytes-i-morgen-1.18093406"
         }
       ]
     }
@@ -31,9 +31,39 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Kongsberg Gruppen skjerper sikkerheten",
-        "tekst": "Forsvarsbedriften opplever en økning i cyberangrep og fremmede rundt anleggene, og styrker nå vaktholdet.",
-        "utdypning": "Kongsberg Gruppen merker en markant økning i sikkerhetshendelser gjennom 2026. Bedriften svarer med å styrke vaktholdet og trene opp ansatte til å oppdage unormal aktivitet.",
+        "tittel": "John Bolton dømt til fengsel",
+        "tekst": "Den tidligere amerikanske sikkerhetsrådgiveren John Bolton er dømt til seks måneders fengsel for oppbevaring av hemmeligstemplede dokumenter.",
+        "utdypning": "Den 78 år gamle amerikaneren ble dømt for å ha oppbevart hemmeligstemplede dokumenter og ulovlig ha sendt informasjon til familiemedlemmer. Bolton var nasjonal sikkerhetsrådgiver i Donald Trumps første periode, men falt i unåde etter å ha utgitt en kritisk bok. Han har i årene siden vært en frittalende kritiker av Trump, og straffeforfølgelsen skjer etter at Trump returnerte til Det hvite hus.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/nyheter/john-bolton-domt-til-seks-maneder-i-fengsel-1.18093383"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 5
+      },
+      {
+        "tittel": "Høyesterett stanser ikke henrettelse",
+        "tekst": "USAs høyesterett vil ikke stoppe henrettelsen av Nidal Hasan, som etter planen skal skytes med eksekusjonspelotong.",
+        "utdypning": "En føderal ankaellstol omgjorde en tidligere midlertidig stans av henrettelsen av eks-hærmajoren som ble dømt for å ha drept 13 mennesker på Fort Hood i Texas i 2009. Forsvarsminister Pete Hegseth opplyste tidligere i høst at den planlagte henrettelsen skulle direktesendes, men planene ble skrinlagt etter store protester. Dette blir den første militære henrettelsen i USA siden 1961.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/nyheter/nidal-hasan-skal-skytes-i-morgen-1.18093406"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 2,
+        "vekt": 5
+      },
+      {
+        "tittel": "Kongsberg Gruppen merker flere sikkerhetshendelser",
+        "tekst": "Kongsberg Gruppen opplever en økning i cyberangrep og uønsket aktivitet rundt sine anlegg, og svarer med skjerpet vakthold.",
+        "utdypning": "Forsvarsbedriften melder om en tydelig økning i sikkerhetshendelser i løpet av 2026. Som følge av situasjonen styrker bedriften nå vaktholdet og trener sine ansatte i å oppdage unormal aktivitet.",
         "kilder": [
           {
             "navn": "NRK",
@@ -41,55 +71,37 @@
           }
         ],
         "antall_kilder": 1,
-        "vekt": 5
-      },
-      {
-        "tittel": "Slipper å avlive 225 000 høns",
-        "tekst": "Mattilsynet snur etter klage og gir unntak fra avlivning i Rogaland etter fugleinfluensautbrudd.",
-        "utdypning": "Etter klage fra A & A Salte i Rogaland har Mattilsynet snudd i saken om fugleinfluensa. Gården slipper å avlive 225 000 unghøner, men må i steden gjennomføre svært strenge smitteverntiltak.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/rogaland/endrer-vedtak-om-avliving-av-fjorfe-til-palegg-om-risikoreduserende-tiltak-1.18093075"
-          }
-        ],
-        "antall_kilder": 1,
         "vekt": 4
       },
       {
-        "tittel": "Åpner for cruiseavgift i kommunene",
-        "tekst": "Kommuner med mye cruisetrafikk kan fra neste år kreve inn 50 kroner per passasjer.",
-        "utdypning": "Kommuner som opplever stor cruisetrafikk får fra neste år mulighet til å kreve inn en avgift på 50 kroner per cruisepassasjer. Dette beløpet er halvparten av det regjeringen opprinnelig foreslo.",
+        "tittel": "Mike Waltz blir ny pressesekretær",
+        "tekst": "USAs president Donald Trump har utpekt FN-ambassadør Mike Waltz til ny pressesekretær i Det hvite hus.",
+        "utdypning": "Waltz tar over jobben 1. januar etter at rollen har stått ledig. Han ble i fjor flyttet fra jobben som sikkerhetsrådgiver til FN, etter at han ved en feil la en journalist inn i en lukket meldingsgruppe som diskuterte et amerikansk angrep mot Houthi-militsen i Jemen.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/nyheter/mike-waltz-blir-ny-pressesekretaer-i-det-kvite-hus-1.18093480"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "antall_kilder": 3,
+        "vekt": 4
+      },
+      {
+        "tittel": "Kommuner kan innføre cruiseavgift",
+        "tekst": "Kommuner med stor cruisetrafikk kan fra neste år kreve inn en avgift på 50 kroner per cruisepassasjer.",
+        "utdypning": "Beløpet som nå innføres, er på halvparten av det regjeringens opprinnelige forslag lød på.",
         "kilder": [
           {
             "navn": "NRK",
             "lenke": "https://www.nrk.no/tromsogfinnmark/kommunene-kan-innfore-cruiseavgift-1.18093151"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Frykter økt tungtrafikk på E18",
-        "tekst": "Industrien velger bort en ny havn, noe som kan gi over 60 000 ekstra trailerpasseringer på E18.",
-        "utdypning": "På E18 mellom Porsgrunn og Larvik kan det bli mer enn 60 000 ekstra trailerpasseringer i året. Årsaken er at industrien velger bort den nye havna i nærområdet, noe som vekker bekymring.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/vestfoldogtelemark/kjorer-forbi-storhavna-pa-nabotomta_-slik-endte-60.000-vogntog-pa-e18-til-larvik-1.18092027"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      },
-      {
-        "tittel": "Tidligere Trump-rådgiver dømt",
-        "tekst": "John Bolton er dømt til seks måneders fengsel for oppbevaring av hemmeligstemplede dokumenter.",
-        "utdypning": "Den 78 år gamle tidligere nasjonale sikkerhetsrådgiveren John Bolton er dømt til seks måneders soning i fengsel. Dommen gjelder oppbevaring av hemmeligstemplede dokumenter og ulovlig sending av informasjon til familiemedlemmer.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/john-bolton-domt-til-seks-maneder-i-fengsel-1.18093383"
           }
         ],
         "antall_kilder": 1,
@@ -98,22 +110,9 @@
     ],
     "Skandinavia": [
       {
-        "tittel": "Ulf Kristersson danner ny svensk regjering",
-        "tekst": "Sveriges statsminister har presentert en ny borgerlig mindretallsregjering etter lange forhandlinger.",
-        "utdypning": "Ulf Kristersson har begynt sin andre periode som statsminister etter måneder med forhandlinger. Regjeringen består av en firepartikoalisjon der støtte til Ukraina og kampen mot gengkriminalitet forblir sentrale prioriteringer.",
-        "kilder": [
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/sweden-forms-new-government-under-prime-minister-ulf-kristersson/a-80142310?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Enighet om svensk overgangsbudget",
-        "tekst": "De borgerlige partiene og Sverigedemokraterna er blitt enige om en felles overgangsbudsjett.",
-        "utdypning": "Moderaterna, Liberalerna, Kristdemokraterna og Sverigedemokraterna har kommet til enighet om budsjettet etter forhandlinger. Sverigedemokraternas økonomiskpolitiske talsmann betegner det som et ganske bra produkt.",
+        "tittel": "Svensk enighet om overgangsbudget",
+        "tekst": "Moderaterna, Liberalerna, Kristdemokraterna og Sverigedemokraterna er blitt enige om en overgangsbudsjett.",
+        "utdypning": "Enigheten kom i stand etter samtaler som gjorde Sverigedemokraterna tilstrekkelig fornøyde med produktet, ifølge partiets økonomiskpolitiske talsmann Henrik Vinge.",
         "kilder": [
           {
             "navn": "SVT",
@@ -122,13 +121,39 @@
         ],
         "antall_kilder": 1,
         "vekt": 4
+      },
+      {
+        "tittel": "Avstyrker gruvesøknad av hensyn til forsvaret",
+        "tekst": "Länsstyrelsen avstyrker LKABs søknad om gruvedrift i Per Geijer-gruvan på grunn av konflikter med svenske forsvarsinteresser.",
+        "utdypning": "Försvarsmakten peker på risikoer for både totalforsvaret og Sveriges Nato-forpliktelser knyttet til forekomsten. Pressesjef Jonas Beltrame-Linné uttaler at de forstår at mange samfunnsviktige intresser havner i konflikt.",
+        "kilder": [
+          {
+            "navn": "SVT",
+            "lenke": "https://www.svt.se/nyheter/inrikes/lkabs-ansokan-om-per-geijer-gruvan-avstyrks-efter-forsvarsintresset"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      },
+      {
+        "tittel": "SD posisjonerer seg som svensk vågmester",
+        "tekst": "Sverigedemokraterna får ingen ministerposter, men sikrer seg en avgjørende makt som vågmester i svensk politikk.",
+        "utdypning": "Ifølge SVTs inrikespolitiske kommentator Mats Knutson vil partiet kunne presse både regjeringen og opposisjonen og skaffe seg et rejält inflytande om de spiller sine kort riktig.",
+        "kilder": [
+          {
+            "navn": "SVT",
+            "lenke": "https://www.svt.se/nyheter/inrikes/nya-vagmastarna-sa-mycket-makt-far-sd-nu"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
       }
     ],
     "Norden": [
       {
-        "tittel": "Stigende russisk frykt i Finland",
-        "tekst": "En ny undersøkelse viser at over 60 prosent av finnene venter en mer trusselpreget militær situasjon.",
-        "utdypning": "Mer enn 60 prosent av befolkningen i Finland forventer at den militære situasjonen i nærområdet vil bli mer truende over det neste tiåret. Bakgrunnen er den vedvarende uroen knyttet til Russland.",
+        "tittel": "Flertallet av finnene bekymret for situasjonen i Russland",
+        "tekst": "En ny undersøkelse viser at over 60 prosent av finnene forventer at den militære situasjonen nær Finland vil bli mer truende.",
+        "utdypning": "Målingen viser en utbredt bekymring i befolkningen for den geopolitiske utviklingen i nærområdet det kommende tiåret.",
         "kilder": [
           {
             "navn": "Yle News",
@@ -139,13 +164,13 @@
         "vekt": 4
       },
       {
-        "tittel": "Savnet finsk familie funnet i Norge",
-        "tekst": "Den finske familien Karf, som har vært savnet siden mai 2024, er lokalisert i Akershus.",
-        "utdypning": "Den finske familien som har vært etterlyst og savnet siden mai 2024, er funnet i Norge. Ifølge avisa VG ble de lokalisert i Akershus fylke.",
+        "tittel": "Nytt parti skaper ikke regjeringskrise på Island",
+        "tekst": "Jón Gnarrs nye parti påvirker ikke støtten til regjeringen, ifølge finansminister Daði Már Kristófersson.",
+        "utdypning": "Den politiske utviklingen kom ikke som en overraskelse på regjeringspartiet Viðreisn, og Gnarr opprettholder sin støtte til regjeringen.",
         "kilder": [
           {
-            "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20260550?origin=rss"
+            "navn": "RÚV English",
+            "lenke": "https://www.ruv.is/english/2026-12-04-support-for-government-unaffected-by-new-jon-gnarr-party-495052/"
           }
         ],
         "antall_kilder": 1,
@@ -154,30 +179,9 @@
     ],
     "Europa": [
       {
-        "tittel": "Storbritannia og Frankrike avviser påstått lekkasje",
-        "tekst": "Moskva har kalt inn britiske og franske ambassadører etter et påstått samtalelekkasje mellom lederne.",
-        "utdypning": "Russland kalte torsdag inn de britiske og franske ambassadørene på bakgrunn av et påstått opptak av en telefonsamtale mellom Emmanuel Macron og Andy Burnham. Kreml hevder transkripsjonen viser at landene vil dra ut krigen i Ukraina, noe London og Paris kontant avviser som falske rykter og tullball.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
-          },
-          {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/ukraine-uk-france-dismiss-call-transcript-as-nonsense/live-80140321?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 3,
-        "vekt": 5
-      },
-      {
-        "tittel": "Polen vurderer å skyte ned russiske droner",
-        "tekst": "Polen forsvarer en plan om å avskjære russiske droner og missiler i ukrainsk luftrom på vei mot NATO-land.",
-        "utdypning": "Under et NATO-møte onsdag forsvarte Polen en kontroversiell plan om å skyte ned russiske droner og missiler i ukrainsk luftrom dersom de truer allierte land. Russland advarer om at en slik handling vil være svært konfronterende.",
+        "tittel": "Polen truer med intervensjon i ukrainsk luftrom",
+        "tekst": "Polen forsvarer under en Nato-toppris en kontroversiell plan om å skyte ned russiske droner og missiler i ukrainsk luftrom.",
+        "utdypning": "Planen gjelder innkommende droner og missiler som ser ut til å bevege seg mot land i forsvarssalliansen. Russland har betegnet en slik eventuell handling som «høyt konfrontasjonsfylt».",
         "kilder": [
           {
             "navn": "France 24",
@@ -185,55 +189,77 @@
           }
         ],
         "antall_kilder": 1,
-        "vekt": 4
+        "vekt": 5
       },
       {
-        "tittel": "Europeiske fengsler løslater innsatte tidlig",
-        "tekst": "Overbelastning i europeiske fengsler fører til at land løslater fanger før tiden, noe som skaper bekymring.",
-        "utdypning": "Fengselsfasiliteter over hele Europa opplever en alvorlig overbelastning som tvinger myndighetene til å slippe ut innsatte før endt dom. Situasjonen vekker uro rundt offentlig sikkerhet, offerets rettigheter og faren for tilbakefall til kriminalitet.",
+        "tittel": "Nato øver på tenkt russisk angrep i Estland",
+        "tekst": "Nato gjennomfører militærøvelser i Estland som simulerer et russisk angrep, etter at landet har stengt sine tre grenseoverganger mot Russland.",
+        "utdypning": "Estland stengte grenseovergangene etter et forsøkt angrep på en dronenasjonsprodusent i hovedstaden og flere andre hendelser. Lokale myndigheter anser et slikt russisk angrep som svært plausibelt.",
         "kilder": [
           {
-            "navn": "DW",
-            "lenke": "https://www.dw.com/en/faced-with-overcrowded-prisons-europe-is-releasing-inmates-early/a-80108393?maca=en-rss-en-eu-2092-rdf"
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/is-nato-ready-for-a-russian-attack-on-estonia-military-exercises-on-the-border"
           }
         ],
         "antall_kilder": 1,
-        "vekt": 3
+        "vekt": 5
+      },
+      {
+        "tittel": "Strammer grepet om Russlands skyggeflåte",
+        "tekst": "Frankrike og Storbritannia samlet europeiske diplomater for å styrke innsatsen mot skipene Russland bruker for å omgå oljesanksjoner.",
+        "utdypning": "På et felles møte fredag ble europeiske diplomater enige om å innføre ytterligere restriksjoner mot den såkalte skyggeflåten som Moscow benytter til å opprettholde oljetransporten på tvers av sanksjonene.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/eu-and-uk-double-down-their-efforts-to-curb-russia-s-shadow-fleet-used-to-dodge-oil-sanctions"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
       }
     ],
     "Verden": [
       {
-        "tittel": "Trump forsvarer Nvidia-sjefen etter høring",
-        "tekst": "USAs president kaller databrikker for verdens kraftigste våpen og sier Jensen Huang må beskyttes.",
-        "utdypning": "Dagen etter at Nvidia-sjef Jensen Huang vitnet i Kongressen om lekkasjer av restriksjonstyper til Kina, uttalte USAs president seg til støtte for toppsjefen. Presidenten omtalte databrikker som det mest kraftfulle våpenet i verden.",
+        "tittel": "EU: Russiske angrep kan være krigsforbrytelser",
+        "tekst": "EUs øverste diplomat mener Russlands angrep på ukrainske sivile mål kan utgjøre krigsforbrytelser.",
+        "utdypning": "Uttalelsen kommer samtidig som britiske etterretningsanslag viser at Russland har hatt 1,6 millioner drepte eller sårede soldater siden invasjonen av Ukraina startet.",
         "kilder": [
           {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
-          },
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      },
+      {
+        "tittel": "Amerikansk jagerfly styrtet ved Hormuzstredet",
+        "tekst": "Et amerikansk F-16-fly har gått ned nær Hormuzstredet, og piloten er reddet opp i god behold.",
+        "utdypning": "Det er fortsatt uavklarelat om flyet ble skutt ned eller om det dreide seg om mekaniske problemer. Hendelsen skjer mens konflikten med Iran går inn i sin tiende måned, og president Donald Trump opplyser at piloten er i fin form.",
+        "kilder": [
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "antall_kilder": 2,
         "vekt": 3
       },
       {
-        "tittel": "Opposisjonsleder returnerer til Venezuela",
-        "tekst": "Edmundo González Urrutia har vendt tilbake til Venezuela etter 27 måneder i landflyktighet.",
-        "utdypning": "Den tidligere presidentkandidaten Edmundo González Urrutia ble møtt av jublende støttespillere da han returnerte til Venezuela. Han regnes av mange som den rette vinneren av valget i 2024, og ankommer et land der Nicolas Maduro er borte og ingen dato for nye valg er fastsatt.",
+        "tittel": "Barrow anslås å vinne valg i Gambia",
+        "tekst": "Meningsmålinger viser at sittende president Adama Barrow går mot en tredje valgseier til tross for utfordringer med inflasjon og strømforsyning.",
+        "utdypning": "Velgerne har uttrykt økende bekymring for landets ustabile elektrisitetsforsyning og den økonomiske situasjonen, men Barrow ligger likevel an til å sikre seg gjenvalg.",
         "kilder": [
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+            "lenke": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 2,
+        "antall_kilder": 1,
         "vekt": 3
       }
     ]

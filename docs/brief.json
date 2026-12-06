@@ -1,7 +1,7 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Olje- og gassnæringen frykter store konsekvenser etter at iskantsonen er satt i spill i de rødgrønne budsjettforhandlingene.",
+      "tekst": "Olje- og gassnæringen i nord reagerer sterkt på at iskantsonen er i spill under budsjettforhandlingene.",
       "kilder": [
         {
           "navn": "NRK",
@@ -10,20 +10,20 @@
       ]
     },
     {
-      "tekst": "Fem tankskip er rammet av eksplosjoner i det strategisk viktige Hormuzstredet, som holdes nesten stengt av Iran.",
+      "tekst": "Et ekstremt uvær med det våteste desemberdøgn på 91 år rammer Tromsø og skaper store ødeleggelser.",
       "kilder": [
         {
-          "navn": "DW World",
-          "lenke": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf"
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/tromsogfinnmark/vateste-desemberdogn-i-tromso-pa-91-ar-1.18093626"
         }
       ]
     },
     {
-      "tekst": "Frankrike halverer antall turistvisum til russiske statsborgere etter bekymring for utenlandsk innblanding i Schengen-området.",
+      "tekst": "Frankrike kutter antall turistvisum til russere kraftig som ny tiltak i forbindelse med krigen i Ukraina.",
       "kilder": [
         {
           "navn": "France 24",
-          "lenke": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference"
+          "lenke": "https://www.france24.com/en/france-to-halve-number-of-tourist-visas-to-russians-says-officials"
         }
       ]
     }
@@ -31,9 +31,9 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Uro rundt iskantsonen i budsjettkrisen",
-        "tekst": "Olje- og gassnæringen i nord advarer mot dramatiske følger dersom iskantsonen strammes inn.",
-        "utdypning": "Spørsmålet om iskanten har kommet i spill under budsjettforhandlingene mellom de rødgrønne partiene. Forhandlingene pågår for å unngå en regjeringskrise, men møter sterk motstand fra næringen i nord.",
+        "tittel": "Budsjettkrisen og iskantsonen",
+        "tekst": "Olje- og gassnæringen i nord reagerer sterkt på at iskantsonen er i spill når de rødgrønne forhandler for å unngå regjeringskrise.",
+        "utdypning": "Olje- og gassnæringen i nord reagerer sterkt på at iskantsonen er i spill under de pågående budsjettforhandlingene. Endringer i iskantsonen vil bli dramatiske for næringen i nord. Spørsmålet forhandles om for å unngå regjeringskrrise.",
         "kilder": [
           {
             "navn": "NRK",
@@ -42,30 +42,82 @@
         ],
         "antall_kilder": 1,
         "vekt": 5
-      }
-    ],
-    "Skandinavia": [
+      },
       {
-        "tittel": "Gruvesøknad i Sverige avvist av forsvarshensyn",
-        "tekst": "Länsstyrelsen har avvist LKABs søknad om gruvedrift i Per Geijer-feltet etter innsigelser fra det svenske forsvaret.",
-        "utdypning": "Försvarsmakten peker på at gruvedriften kan kollidere med nasjonale riksinteresser og skape risiko for totalforsvaret og Sveriges Nato-forpliktelser. Forsvarets pressesjef Jonas Beltrame-Linné uttaler at de forstår at viktige samfunnsinteresser havner i konflikt.",
+        "tittel": "Våteste desemberdøgn på 91 år i Tromsø",
+        "tekst": "Ikke siden 1935 har det kommet så mye nedbør på ett desemberdøgn i Tromsø, noe som har gitt vann i boliger og veier som går i oppløsning.",
+        "utdypning": "Det har ikke kommet så mye nedbør på ett døgn i desember i Tromsø siden 1935. Det kraftige regnværet har ført til at vann har trengt inn i boliger. I tillegg har det oppstått store hull i veiene, og veiene går delvis i oppløsning som følge av ekstremværet.",
         "kilder": [
           {
-            "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/inrikes/lkabs-ansokan-om-per-geijer-gruvan-avstyrks-efter-forsvarsintresset"
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/tromsogfinnmark/vateste-desemberdogn-i-tromso-pa-91-ar-1.18093626"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 5
+      },
+      {
+        "tittel": "Budsjettrot om mottaksanlegg",
+        "tekst": "Mottaksanlegg over hele landet ble lova meir i tilskot, men summen manglet i statsbudsjettet. Klima- og miljøministeren kaller det en misforståing.",
+        "utdypning": "Mottaksanlegg over hele landet ble forespeilet mer i tilskudd, men beløpet fantes ikke i statsbudsjettet. Situasjonen ble først omtalt som et brudd på et valløfte. Deretter kom en ny beskjed og selvkritikk fra statsråden, som forklarte det hele med en misforståelse.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/rogaland/mottaksanlegg-skulda-klima--og-miljoministeren-for-loftebrot-_-sa-kom-ny-beskjed-fra-statsraden-1.18090800"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      },
+      {
+        "tittel": "Strømkrise for alpinsentre",
+        "tekst": "De mindre alpinsentrene kan bruke opp mot 120.000 kroner på ett døgn i strøm og etterlyser Norgespris.",
+        "utdypning": "De høye strømprisene rammer alpinsentrene hardt. Enkelte opplever at strømkostnadene kan komme opp i 120.000 kroner på ett døgn. Nå etterlyser de mindre alpinsentrene en fast Norgespris på strømmen for å overleve vinteren.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/trondelag/okte-strom--og-drivstoffpriser-rammer-mange-alpinsentre-_-vurderer-a-foresla-norgespris-1.18092031"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      },
+      {
+        "tittel": "Alvorlig ulykke i Telemark",
+        "tekst": "To personer er hardt skadd etter en utforkjøring ved Kviteseid i Telemark natt til søndag.",
+        "utdypning": "To personer i 20-årene fremstår som hardt skadd etter en utforkjøring ved Kviteseid i Telemark natt til søndag. Begge de hardt skadde ble fraktet til Ullevål sykehus med luftambulanse. Tre andre personer i bilen er lettere skadet og kjørt til sykehuset i Skien. Politiet er i gang med å undersøke det nøyaktige hendelsesforløpet for ulykken.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/nyheter/-to-hardt-skadd-etter-utforkjoring-i-telemark-1.18093776"
           }
         ],
         "antall_kilder": 1,
         "vekt": 3
-      },
+      }
+    ],
+    "Skandinavia": [
       {
-        "tittel": "Sveriges regjering melder om budsjettenighet",
-        "tekst": "Den svenske regjeringen opplyser at den er blitt enig om et budsjett etter motstridende meldinger fra opposisjonen.",
-        "utdypning": "Centerpartiet har hevdet at regjeringen forhandlet med alle opposisjonspartiene, noe opposisjonspartiene avviser. Det er foreløpig uklart om det dreier seg om et nytt budsjettforslag, eller om det er samme avtale som Sverigedemokraterna godtok fredag.",
+        "tittel": "Svensk budsjettenighet",
+        "tekst": "Den svenske regjeringen er blitt enige om en budget etter en dag med motstridige utspill og forvirring rundt opposisjonen.",
+        "utdypning": "Den svenske regjeringen har kommet til enighet om en ny budsjettløsning. Beskjeden kom etter en dag preget av motstridige utspill. Blant annet uttalte Centerpartiet at regjeringen hadde forhandlet med alle opposisjonspartier, noe opposisjonen selv benektet. Det var søndag ukjent om det dreide seg om en helt ny budsjettavtale eller den samme som Sverigedemokraterna stilte seg bak fredagen før.",
         "kilder": [
           {
             "navn": "SVT",
             "lenke": "https://www.svt.se/nyheter/inrikes/regeringen-overens-om-ny-budget"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      },
+      {
+        "tittel": "Svenske dømt for millionsvindel i New York",
+        "tekst": "En svensk mann som arbeidet ved Svenska kyrkan i New York er funnet skyldig i å ha stjålet over 38 millioner kroner.",
+        "utdypning": "En svensk man som jobbet ved Svenska kyrkan i New York har blitt dømt i domstolen. Han stjal nær 40 millioner svenske kroner fra forsamlingen. Pengene ble brukt til private utgifter og et mislykket næringsprosjekt, ifølge tiltalen og dommen.",
+        "kilder": [
+          {
+            "navn": "SVT",
+            "lenke": "https://www.svt.se/nyheter/utrikes/svensken-erkanner-stal-nara-40-miljoner-fran-kyrka-i-new-york"
           }
         ],
         "antall_kilder": 1,
@@ -75,71 +127,71 @@
     "Norden": [],
     "Europa": [
       {
-        "tittel": "Frankrike kutter russiske turistvisum",
-        "tekst": "Frankrike vil halvere antallet turistvisum til russiske statsborgere på grunn av fare for utenlandsk påvirkning.",
-        "utdypning": "Beslutningen ble kunngjort av Frankrikes utenriksminister Jean-Noël Barrot lørdag. Europeiske partnerland har advart mot risikoen for russisk innblanding innenfor Schengen-området.",
+        "tittel": "Frankrike halverer visum til russere",
+        "tekst": "Frankrike vil neste år halvere antallet turistvisum som utstedes til russiske statsborgere på grunn av krigen i Ukraina.",
+        "utdypning": "Den franske utenriksministeren opplyste lørdag at landet vil halvere antall turistvisum til russere neste år sammenlignet med 2025. Tiltaket er det siste i rekken som rettes mot Russland som følge av landets krigføring i Ukraina.",
         "kilder": [
           {
             "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference"
+            "lenke": "https://www.france24.com/en/france-to-halve-number-of-tourist-visas-to-russians-says-officials"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
       },
       {
-        "tittel": "Nato øver på russisk angrep i Estland",
-        "tekst": "Nato gjennomfører militærøvelser i Estland for å simulere et russisk angrep, etter tiltakende spenninger på grensen.",
-        "utdypning": "Estiske myndigheter vurderer et russisk angrep som høyst plausibelt. Tidligere denne uken stengte Estland sine tre grenseoverganger mot Russland, og landet anklager Moskva for et forsøk på angrep mot en droneprodusent i hovedstaden.",
+        "tittel": "Avviser falsk samtale om Ukraina",
+        "tekst": "Frankrike og Storbritannia avviser en falsk transkripsjon av en samtale mellom deres ledere om å holde krigen i Ukraina i gang.",
+        "utdypning": "Frankrike og Storbritannia har avvist et publisert transkript av en angivelig telefonsamtale mellom sine ledere som en rå forfalskning. EU og vestlige rådgivere karakteriserer utspillet som en del av den russiske propagandaen som forsøker å avlede oppmerksomheten fra fredsbestrebelser i Ukraina.",
         "kilder": [
           {
             "navn": "France 24",
-            "lenke": "https://www.france24.com/en/is-nato-ready-for-a-russian-attack-on-estonia-military-exercises-on-the-border"
+            "lenke": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve"
           }
         ],
         "antall_kilder": 1,
-        "vekt": 4
+        "vekt": 3
       },
       {
-        "tittel": "MI6-sjef advarer mot cybertrusler og kunstig intelligens",
-        "tekst": "Sjefen for britiske MI6 advarer om omfattende cyberforstyrrelser og katastrofale trusler fra KI-aktiverte våpen.",
-        "utdypning": "Etterretningssjef Blaise Metreweli etterlyser felles internasjonal handling i en sjelden offentlig tale under et sikkerhetsforum i Doha. Han anklager samtidig Russland for å eskalere spredningen av desinformasjon over hele Europa.",
+        "tittel": "Le Pen møter Meloni i Roma",
+        "tekst": "Marine Le Pen skal tale på et arrangement for Giorgia Melonis parti i Roma for å bygge nye europeiske allianser.",
+        "utdypning": "Den franske høyrepopulistiske presidentkandidaten Marine Le Pen reiser til Roma for å delta på et årlig arrangement i regi av Italias statsminister Giorgia Melonis parti, Fratelli d'Italia. Besøket skjer til tross for viktige uenigheter mellom de to lederne når det gjelder synet på EU, NATO og krigen i Ukraina.",
         "kilder": [
           {
-            "navn": "DW",
-            "lenke": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-eu-2092-rdf"
-          },
-          {
             "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril"
+            "lenke": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances"
           }
         ],
-        "antall_kilder": 2,
+        "antall_kilder": 1,
         "vekt": 3
       }
     ],
     "Verden": [
       {
-        "tittel": "Tankskip rammet av eksplosjoner i Hormuzstredet",
-        "tekst": "Iran opplyser at fem tankskip er rammet av eksplosjoner i det strategisk viktige Hormuzstredet.",
-        "utdypning": "Iranske myndigheter har holdt stredet stort sett stengt i rundt ti måneder etter at krigen mellom USA og Israel startet. Selv om enkelte tankskip har passert, er skipstrafikken kraftig redusert sammenlignet med nivået før krigen.",
+        "tittel": "Utlendinger drept i gruveangrep i Pakistan",
+        "tekst": "Fem pakistanere og tre utlendinger ble drept da militante tok kontroll over et gruveprosjekt i Balochistan-provinsen.",
+        "utdypning": "Militante angripere tok kontroll over et gruveprosjekt i Balochistan-provinsen i Pakistan. Blant de drepte var to australiere, en sørafrikaner og fem pakistanere. En pakistansk soldat mistet også livet i skuddvekslingen som oppsto da sikkerhetsstyrken rykket inn og drepte alle de sju gjerningsmennene.",
         "kilder": [
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss"
           }
         ],
-        "antall_kilder": 1,
-        "vekt": 5
+        "antall_kilder": 2,
+        "vekt": 3
       },
       {
-        "tittel": "EU advarer om mulige krigsforbrytelser i Ukraina",
-        "tekst": "EUs utenrikssjef uttaler at Russlands nylige angrep på ukrainske sivile mål kan utgjøre krigsforbrytelser.",
-        "utdypning": "Samtidig anslår britisk etterretning at 1,6 millioner russiske soldater har blitt drept eller såret siden invasjonen av Ukraina ble innledet.",
+        "tittel": "Hamas-topp drept i Gaza",
+        "tekst": "Den israelske hæren opplyser at en av lederne for Hamas sin militære fløy ble drept i et nattlig angrep.",
+        "utdypning": "IDF opplyser at Nafez Sabih, som ledet Hamas sin militære fløy, ble drept i en militæroperasjon i Gaza over natten. Ifølge den israelske hæren ble angrepet gjennomført for å fjerne trusselen han utgjorde.",
         "kilder": [
           {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-all-1573-rdf"
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "antall_kilder": 1,
@@ -150,5 +202,5 @@
   "folg_med": [],
   "senere": [],
   "modus": "ai",
-  "modell": "gemini-3.8-flash"
+  "modell": "gemini-3.5-flash-lite"
 }

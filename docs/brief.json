@@ -1,7 +1,7 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Stortinget har vedtatt at norske kvinner skal få like abortrettigheter og et tilbud utenfor sykehus.",
+      "tekst": "Stortinget har vedtatt at norske kvinner skal sikres like abortrettigheter og tilbud utenfor sykehus.",
       "kilder": [
         {
           "navn": "NRK",
@@ -10,20 +10,20 @@
       ]
     },
     {
-      "tekst": "Over 90 skip og et charterfly slapp inn i Norge uten grensekontroll, noe politiet kaller bekymringsfullt.",
+      "tekst": "Donald Trump truer med å trekke amerikanske styrker ut av Europa ved en budsjettkrise i USA.",
       "kilder": [
         {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/nordland/etterlyste-personer-slapp-inn-i-norge-uten-grensekontroll-_-politiet-slar-alarm-om-bemanningen-1.18091157"
+          "navn": "BBC",
+          "lenke": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "tekst": "Vegdirektoratet advarer mot å halvere bomtakstene på E39 fordi det kan true hele bompengeordningen.",
+      "tekst": "Over 90 skip slapp inn i Norge uten grensekontroll, og politiet frykter etterlyste kan ha kommet inn.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/sorlandet/advarer-mot-_alvorlige-konsekvenser_-1.18094207"
+          "lenke": "https://www.nrk.no/nordland/etterlyste-personer-slapp-inn-i-norge-uten-grensekontroll-_-politiet-slar-alarm-om-bemanningen-1.18091157"
         }
       ]
     }
@@ -31,9 +31,22 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Manglende grensekontroll for skip og fly",
-        "tekst": "Over 90 skip og et charterfly fra Gibraltar slapp inn i Norge uten grensekontroll, og politiet vet ikke om etterlyste personer kom inn.",
-        "utdypning": "Over 90 skip og et charterfly fra Gibraltar slapp inn i Norge uten grensekontroll. Politiet innrømmer at de ikke vet om etterlyste personer kom inn i landet. Politidirektoratet ble heller ikke varslet om hendelsen.",
+        "tittel": "Stortingsflertall for like abortrettigheter",
+        "tekst": "Et stort flertall på Stortinget vedtok mandag at kvinner i Norge skal få like abortrettigheter, og at abort bør tilbys utenfor sykehus.",
+        "utdypning": "Helseministeren varsler at innføringen av tiltakene kan ta tid, mens saken vekker spenning rundt den faktiske gjennomføringen.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/trondelag/heile-noreg-skal-fa-enklare-tilgang-til-abort-1.18091966"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 5
+      },
+      {
+        "tittel": "Skip slapp inn i Norge uten grensekontroll",
+        "tekst": "Over 90 skip og et charterfly slapp inn i Norge uten politikontroll, og politiet vet ikke om etterlyste har tatt seg inn i landet.",
+        "utdypning": "Fartøyene og et fly fra Gibraltar ankom uten kontroll, og Politidirektoratet ble ikke varslet om hendelsen. Situasjonen omtales som bekymringsfull og oppsiktsvekkende av politiet selv.",
         "kilder": [
           {
             "navn": "NRK",
@@ -42,65 +55,26 @@
         ],
         "antall_kilder": 1,
         "vekt": 4
-      },
-      {
-        "tittel": "Stort flertall vedtok nye abortregler",
-        "tekst": "Stortinget har vedtatt at norske kvinner skal få like abortrettigheter og et tilbud utenfor sykehus.",
-        "utdypning": "Kvinner i Norge skal få like abortrettigheter, og abort bør være et tilbud utenfor sykehus. Det bestemte et stort flertall på Stortinget mandag. Helseministeren sier imidlertid at det kan ta tid å få på plass.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/trondelag/heile-noreg-skal-fa-enklare-tilgang-til-abort-1.18091966"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Advarer mot halverte bomtakster på E39",
-        "tekst": "Vegdirektoratet advarer sterkt mot å halvere takstene på E39 mellom Kristiansand og Mandal, da det kan ramme hele bompengeordningen.",
-        "utdypning": "Det ble vedtatt halv pris på strekningen, noe Vegdirektoratet advarer mot kan få alvorlige konsekvenser. Advarselen peker på at dette kan true hele den norske bompengeordningen.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/sorlandet/advarer-mot-_alvorlige-konsekvenser_-1.18094207"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Kraftige reaksjoner fra LO på statsbudsjettet",
-        "tekst": "LO-forbundet Styrke advarer om at budsjettforliket svekker Norges omdømme som et trygt land for olje- og gassinvestorer.",
-        "utdypning": "Frode Alfheim, leder i forbundet Styrke, reagerer sterkt på budsjettforliket. Han sier at avtalen svekker Norges omdømme som et sikkert og forutsigbart land å investere i for olje- og gassnæringen.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/kraftige-reaksjoner-fra-lo-pa-statsbudsjettet-1.18094143"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
       }
     ],
     "Skandinavia": [
       {
-        "tittel": "Sikkerhetsekspert reagerer på innbrudd hos svensk minister",
-        "tekst": "Sveriges utrikesminister Ebba Busch ble utsatt for et mistenkt hjemfridsbrudd da en mann tok seg inn i hjemmet hennes.",
-        "utdypning": "Utrikesminister Ebba Busch (KD) ble utsatt for et mistenkt hjemfridsbrudd lørdag kveld da en mann tok seg inn i hennes hjem utenfor Uppsala. Sikkerhetseksperten Jörgen Holmlund kaller hendelsen orimelig og slår fast at det ikke får skje.",
+        "tittel": "Krav om tiltak mot skyhøye strømpriser i Sverige",
+        "tekst": "Politikere fra seks regioner i Sør-Sverige krever at den svenske regjeringen griper inn mot eskalerende strømpriser.",
+        "utdypning": "Carl-Johan Sonesson, regionstyreleder i Skåne, understreker at situasjonen er akutt og at det kreves umiddelbar handling. Både husholdninger og bedrifter rammes hardt av de høye strømkostnadene.",
         "kilder": [
           {
             "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/lokalt/uppsala/sakerhetsexperten-om-hemfridsbrott-mot-ebba-busch-det-far-inte-handa"
+            "lenke": "https://www.svt.se/nyheter/lokalt/skane/politiker-i-sex-regioner-kraver-atgarder-mot-skenande-elpriser"
           }
         ],
         "antall_kilder": 1,
-        "vekt": 3
+        "vekt": 4
       },
       {
-        "tittel": "En tredjedel av svensk jordbruksmark har forsvunnet",
-        "tekst": "Ny forskning fra SLU viser at nesten en tredjedel av jordbruksmarken i Sverige har borte siden midten av 1900-tallet.",
-        "utdypning": "Mest mark har forsvunnet i nordlige Sverige. Regjeringens utredare Dan Ericsson kaller situasjonen uholdbar, spesielt med tanke på matproduksjon i kriser og krig.",
+        "tittel": "En tredjedel av svensk jordbruksmark borte",
+        "tekst": "Nesten en tredjedel av jordbruksmarken i Sverige har forsvunnet siden midten av 1900-tallet, viser forskning.",
+        "utdypning": "Forskning fra Lantbruksuniversitetet SLU viser at tapet er størst i Nord-Sverige. Regjeringens utreder Dan Ericsson kaller situasjonen uholdbar, særlig med tanke på evnen til matproduksjon under krise og krig.",
         "kilder": [
           {
             "navn": "SVT",
@@ -109,56 +83,30 @@
         ],
         "antall_kilder": 1,
         "vekt": 3
-      },
-      {
-        "tittel": "Säpo har grepet tre personer for terrorfinansiering",
-        "tekst": "Svenska Säkerhetspolisen har arrestert tre personer siktet for finansiering av islamistisk terrorisme.",
-        "utdypning": "De tre personene ble pågrepet mistenkt for finansiering av islamistisk terrorism, opplyser Säkerhetspolisen (Säpo). Flere detaljer om aksjonen er foreløpig ikke oppgitt.",
-        "kilder": [
-          {
-            "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/inrikes/tre-gripna-misstankta-for-terrorfinansiering"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
       }
     ],
     "Norden": [
       {
-        "tittel": "Finland deler ut beredskapshekfter til alle husholdninger",
-        "tekst": "Finland krever at alle husholdninger skal være rustet til å klare seg i 72 timer under kriser eller krig.",
-        "utdypning": "Finland minner om at landet lever i usikre tider. Hver husholdning får nå en beredskapsbrosjyre som forklarer hva man skal gjøre hvis krig truer.",
+        "tittel": "Finland gir 341 millioner euro i militærhjelp",
+        "tekst": "Finlands regjering har kunngjort en ny militær støttepakke til Ukraina verdt 341 millioner euro.",
+        "utdypning": "For å sikre trygg levering har finske myndigheter valgt å ikke offentliggjøre detaljer om innholdet i forsvarsleveransen.",
         "kilder": [
           {
             "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20261033?origin=rss"
+            "lenke": "https://yle.fi/a/74-20261278?origin=rss"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
       },
       {
-        "tittel": "Usikkerhet rundt flystreik i Island",
-        "tekst": "Den islandske arbeidslivsministeren håper en fastlåst situasjon mellom flygerne og Icelandair ikke fører til streik.",
-        "utdypning": "Ministeren med ansvar for arbeidslivssaker kommenterer at Icelandairs erstatningskrav mot Félag íslenskra atvinnuflugmanna viser hvor vanskelig situasjonen er i kollektive forhandlinger.",
+        "tittel": "Dømt for lekkasje av statshemmeligheter i Finland",
+        "tekst": "Finske tvillingbrødre er dømt til fengsel etter å ha kartlagt og lekket hemmeligstemplede sikkerhetsanlegg.",
+        "utdypning": "Brødrene kartla steder som er kritiske for Finlands nasjonale sikkerhet. Bakgrunnen for handlingene var en konspirasjonsteori om en påstått global tunnelkrig styrt av en dyp stat.",
         "kilder": [
           {
-            "navn": "RÚV English",
-            "lenke": "https://www.ruv.is/english/2026-12-07-minister-hopes-pilots-dispute-has-not-deteriorated-to-the-point-of-strikes-495286/"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      },
-      {
-        "tittel": "Bekymring for islandske drivstoffreserver",
-        "tekst": "En islandsk politiker uttrykker overraskelse over at landet mangler tilstrekkelige drivstoffreserver for kriser.",
-        "utdypning": "En representant fra Framsóknarflokkurinn og tidligere sjef for energimyndighetene peker på mangelen på beredskapslagre. Ved en uventet situasjon har ikke Island sikret nok drivstoff.",
-        "kilder": [
-          {
-            "navn": "RÚV English",
-            "lenke": "https://www.ruv.is/english/2026-12-07-are-icelands-fuel-reserves-limited-in-the-event-of-an-emergency-495276/"
+            "navn": "Yle News",
+            "lenke": "https://yle.fi/a/74-20261211?origin=rss"
           }
         ],
         "antall_kilder": 1,
@@ -167,17 +115,17 @@
     ],
     "Europa": [
       {
-        "tittel": "Zelenskyj ber USA legge press på Russland",
-        "tekst": "Ukrainas president Volodymyr Zelenskyj advarer mot redusert amerikansk støtte og krever handling for å avslutte krigen.",
-        "utdypning": "Ukrainas president Volodymyr Zelenskyj oppfordret Washington til å presse Moskva for å avslutte krigen, samtidig som Donald Trump truet med å kutte bistanden til Kyiv. Zelenskyj søker europeisk støtte etter å ha blitt utelatt fra G20-toppmøtet. Under et besøk i Storbritannia advarte han også om at Russland vil øke sine hybride angrep og rette søkelyset mot finansmarkedene, mens USA sliter med å bli enige om et statsbudsjett før fristen fredag.",
+        "tittel": "Trump truer med å trekke USA-styrker fra Europa",
+        "tekst": "Donald Trump truer med å trekke amerikanske tropper ut av Europa og stanse Ukraina-hjelp dersom budsjettet ikke vedtas.",
+        "utdypning": "Pentagon forbereder uttrekking for å legge press på Republikanerne og Demokratene før fristen 11. desember. Trumps advarsel om kutt rammer både Europa og Asia dersom det oppstår en «government shutdown» over julen.",
         "kilder": [
           {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war"
+            "navn": "BBC",
+            "lenke": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down"
           },
           {
             "navn": "DW World",
@@ -188,71 +136,62 @@
         "vekt": 5
       },
       {
-        "tittel": "Storbritannia sender langdistanseraketter til Ukraina",
-        "tekst": "Storbritannia lover nye Storm Shadow-raketter fra januar, mens Zelenskyj melder at Russland er på sitt svakeste på lenge.",
-        "utdypning": "Under et besøk i London opplyste Ukrainas president Volodymyr Zelenskyj at Russland er på sitt svakeste på slagmarken på flere år. Storbritannias statsminister meldte samtidig at en ny leveranse av britiske Storm Shadow-missiler vil bli sendt til Ukraina fra januar.",
+        "tittel": "Russisk militæropprustning ved finskegrensen",
+        "tekst": "Satellittbilder avslører omfattende russisk militær utbygging langs NATOs nordøstlige flanke mot Finland.",
+        "utdypning": "Reuters og France 24 melder om byggeaktivitet på fem steder fra Leningrad-regionen til Arktis. Oppbyggingen følger etter Finlands og Sveriges NATO-medlemskap og tiltakende spenninger mellom Russland og Europa.",
         "kilder": [
           {
             "navn": "France 24",
-            "lenke": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles"
+            "lenke": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
       },
       {
-        "tittel": "Pro-gjenforeningsparti vant valg på Nord-Kypros",
-        "tekst": "Sentrum-venstrepartiet som ønsker gjenforening ble største parti i parlamentsvalget på Nord-Kypros.",
-        "utdypning": "Det republikanske tyrkiske partiet fikk 25 av 50 seter og 40,3 prosent av stemmene, like unna rent flertall. Resultatet gir nytt håp om gjenopptatte forhandlinger med gresk-cyprioter, ett år etter valget av president Tufan Erhurman.",
+        "tittel": "AfD sikrer seg delstatsmakt i Tyskland",
+        "tekst": "Høyreradikale AfD har for første gang siden andre verdenskrig tatt makten i en tysk delstat.",
+        "utdypning": "Ulrich Siegmund fra AfD ble tirsdag valgt til delstatsminister i Sachsen-Anhalt. Tysklands forbundskansler kaller maktovertakelsen et dypt vendepunkt, mens historikere og overlevende uttrykker bekymring for tysk minnekultur.",
         "kilder": [
           {
+            "navn": "BBC",
+            "lenke": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election"
+            "lenke": "https://www.france24.com/en/afd-forms-germany-s-first-far-right-state-govt-since-world-war-ii"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/far-right-afd-takes-aim-at-how-germany-remembers-the-holocaust/a-80159376?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 1,
-        "vekt": 3
+        "antall_kilder": 3,
+        "vekt": 4
       }
     ],
     "Verden": [
       {
-        "tittel": "Tysk utenriksminister i Beijing for å diskutere handel og Russland",
-        "tekst": "Tysklands diplomatsjef møter kinesiske myndigheter med handelsubalanser og Kinas Russland-støtte øverst på agendaen.",
-        "utdypning": "Tysklands utenriksminister besøker Beijing for samtaler preget av dype handelsspenninger. Tilgang på sjeldne jordarter og Kinas støtte til Russland dominerer dagsordenen mellom de to landene.",
+        "tittel": "Estland sår tvil om NATOs forsvarsevne",
+        "tekst": "Estlands forsvarsminister stiller spørsmål ved om forsvarsalliansen er klar til å slå tilbake et russisk angrep før 2030.",
+        "utdypning": "",
         "kilder": [
           {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-all-1573-rdf"
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
           }
         ],
         "antall_kilder": 1,
-        "vekt": 3
+        "vekt": 4
       },
       {
-        "tittel": "Søk etter MH370 gjenopptas",
-        "tekst": "Letingen etter flyet som forsvant for tolv år siden er i gang igjen med et privat selskap i en 60-dagers operasjon.",
-        "utdypning": "Malaysia bekrefter at søket etter MH370 har startet igjen etter å ha vært borte siden 2014. Operasjonen gjennomføres over 60 dager av et privat US- og UK-basert selskap med malaysiske myndigheters godkjennelse.",
-        "kilder": [
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/malaysia-confirms-mh370-search-has-resumed/a-80155166?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 3
-      },
-      {
-        "tittel": "Advarer mot høyere billettpriser etter flykollapser",
-        "tekst": "Flybransjen rammes hardt av økte drivstoffkostnader som følge av Midtøsten-konflikten.",
-        "utdypning": "Lavprisflyselskaper sliter med en dyp og vedvarende stigning i drivstoffpriser utløst av konflikten i Midtøsten. Eksperter advarer om at billettprisene vil stige dersom flere selskaper går under.",
+        "tittel": "Microsoft advarer om kunstig intelligens",
+        "tekst": "Verden lever på lånt tid når det gjelder sikkerhet rundt kunstig intelligens, advarer Microsoft-president Brad Smith.",
+        "utdypning": "Smith maner til rask handling og fremholder at det internasjonale samfunnet ikke kan vente til en katastrofal hendelse inntreffer før tiltak innføres.",
         "kilder": [
           {
             "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
+            "lenke": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "antall_kilder": 1,
@@ -260,8 +199,21 @@
       }
     ]
   },
-  "folg_med": [],
+  "folg_med": [
+    {
+      "tid": "",
+      "kategori": "Toppmøte",
+      "hendelse": "Ukrainas president Volodymyr Zelenskyj og Finlands statsminister Petteri Orpo leder et internasjonalt toppmøte i Finland om tilfluktsrom for sivilforsvaret.",
+      "hvorfor": "Møtet samler internasjonale aktører om sivil beredskap under den pågående krigen i Ukraina.",
+      "kilder": [
+        {
+          "navn": "Yle News",
+          "lenke": "https://yle.fi/a/74-20261147?origin=rss"
+        }
+      ]
+    }
+  ],
   "senere": [],
   "modus": "ai",
-  "modell": "gemini-3.5-flash-lite"
+  "modell": "gemini-3.8-flash"
 }

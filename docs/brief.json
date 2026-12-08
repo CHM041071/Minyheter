@@ -1,25 +1,25 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "LO-forbundet Styrke reagerer sterkt på budsjettforliket og mener det svekker Norges omdømme som olje- og gassland.",
+      "tekst": "Stortinget har vedtatt at norske kvinner skal få like abortrettigheter og et tilbud utenfor sykehus.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/nyheter/kraftige-reaksjoner-fra-lo-pa-statsbudsjettet-1.18094143"
+          "lenke": "https://www.nrk.no/trondelag/heile-noreg-skal-fa-enklare-tilgang-til-abort-1.18091966"
         }
       ]
     },
     {
-      "tekst": "KrF utelukker å hjelpe Arbeiderpartiet med å sikre flertall for statsbudsjettet, slik at Ap må finne en rødgrønn løsning.",
+      "tekst": "Over 90 skip og et charterfly slapp inn i Norge uten grensekontroll, noe politiet kaller bekymringsfullt.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/nyheter/krf_-uaktuelt-a-hjelpe-store-1.18093921"
+          "lenke": "https://www.nrk.no/nordland/etterlyste-personer-slapp-inn-i-norge-uten-grensekontroll-_-politiet-slar-alarm-om-bemanningen-1.18091157"
         }
       ]
     },
     {
-      "tekst": "Vegdirektoratet advarer mot å halvere bomtakstene på E39 mellom Kristiansand og Mandal.",
+      "tekst": "Vegdirektoratet advarer mot å halvere bomtakstene på E39 fordi det kan true hele bompengeordningen.",
       "kilder": [
         {
           "navn": "NRK",
@@ -31,35 +31,35 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "LO-kritikk mot statsbudsjettet",
-        "tekst": "LO-forbundet Styrke langer ut mot budsjettforliket og mener det rammer Norges omdømme for energiinvesteringer.",
-        "utdypning": "LO-forbundet Styrke reagerer sterkt på det nylige budsjettforliket. Leder Frode Alfheim i Styrke uttaler at enigheten svekker Norges omdømme som et sikkert og forutsigbart land for investeringer innen olje og gass. Forbundet frykter de langsiktige konsekvensene for norsk energisektor.",
+        "tittel": "Manglende grensekontroll for skip og fly",
+        "tekst": "Over 90 skip og et charterfly fra Gibraltar slapp inn i Norge uten grensekontroll, og politiet vet ikke om etterlyste personer kom inn.",
+        "utdypning": "Over 90 skip og et charterfly fra Gibraltar slapp inn i Norge uten grensekontroll. Politiet innrømmer at de ikke vet om etterlyste personer kom inn i landet. Politidirektoratet ble heller ikke varslet om hendelsen.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/kraftige-reaksjoner-fra-lo-pa-statsbudsjettet-1.18094143"
+            "lenke": "https://www.nrk.no/nordland/etterlyste-personer-slapp-inn-i-norge-uten-grensekontroll-_-politiet-slar-alarm-om-bemanningen-1.18091157"
           }
         ],
         "antall_kilder": 1,
-        "vekt": 5
+        "vekt": 4
       },
       {
-        "tittel": "KrF sier nei til å redde Støres budsjett",
-        "tekst": "KrF-leder Dag-Inge Ulstein avviser å hjelpe Arbeiderpartiet med å sikre flertall for statsbudsjettet.",
-        "utdypning": "Arbeiderpartiet kjemper mot klokka for å få Miljøpartiet De Grønne (MDG) med på statsbudsjettet. Dersom MDG sier nei, må Ap finne flertall andre steder, men KrF gir en kald skulder. KrF-leder Dag-Inge Ulstein slår fast at det er uaktuelt å støtte budsjettavtalen som er utarbeidet av Arbeiderpartiet og de rødgrønne partiene, da den er stikk i strid med deres prioriteringer.",
+        "tittel": "Stort flertall vedtok nye abortregler",
+        "tekst": "Stortinget har vedtatt at norske kvinner skal få like abortrettigheter og et tilbud utenfor sykehus.",
+        "utdypning": "Kvinner i Norge skal få like abortrettigheter, og abort bør være et tilbud utenfor sykehus. Det bestemte et stort flertall på Stortinget mandag. Helseministeren sier imidlertid at det kan ta tid å få på plass.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/krf_-uaktuelt-a-hjelpe-store-1.18093921"
+            "lenke": "https://www.nrk.no/trondelag/heile-noreg-skal-fa-enklare-tilgang-til-abort-1.18091966"
           }
         ],
         "antall_kilder": 1,
-        "vekt": 5
+        "vekt": 4
       },
       {
-        "tittel": "Advarer mot halv pris på E39",
-        "tekst": "Vegdirektoratet advarer mot alvorlige konsekvenser for den norske bompengeordningen ved halverte takster.",
-        "utdypning": "Vegdirektoratet kommer med sterke advarsler mot å halvere takstene på E39 mellom Kristiansand og Mandal. Etaten peker på at dette kan få uheldige ringvirkninger og ramme hele den etablerte, norske bompengeordningen.",
+        "tittel": "Advarer mot halverte bomtakster på E39",
+        "tekst": "Vegdirektoratet advarer sterkt mot å halvere takstene på E39 mellom Kristiansand og Mandal, da det kan ramme hele bompengeordningen.",
+        "utdypning": "Det ble vedtatt halv pris på strekningen, noe Vegdirektoratet advarer mot kan få alvorlige konsekvenser. Advarselen peker på at dette kan true hele den norske bompengeordningen.",
         "kilder": [
           {
             "navn": "NRK",
@@ -70,13 +70,13 @@
         "vekt": 4
       },
       {
-        "tittel": "Amerikansk F-16 styrtet i Midtøsten",
-        "tekst": "Et amerikansk jagerfly styrtet nær Hormuzstredet etter at det feilaktig ble utpekt som mål av et annet fly.",
-        "utdypning": "Fredag styrtet et amerikansk F-16 jagerfly i Midtøsten etter at piloten skjøt seg ut. Ifølge USAs sentralkommando ble flyet feilaktig utpekt som mål av et annet amerikansk fly før havariet. Det foreligger ingen opplysninger om at flyet ble skutt ned, og piloten er i god behold. Hendelsen skjer i en tid der USA har vært i væpnet konflikt med Iran.",
+        "tittel": "Kraftige reaksjoner fra LO på statsbudsjettet",
+        "tekst": "LO-forbundet Styrke advarer om at budsjettforliket svekker Norges omdømme som et trygt land for olje- og gassinvestorer.",
+        "utdypning": "Frode Alfheim, leder i forbundet Styrke, reagerer sterkt på budsjettforliket. Han sier at avtalen svekker Norges omdømme som et sikkert og forutsigbart land å investere i for olje- og gassnæringen.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/usa_-jagerfly-styrtet-etter-feil-fra-annet-amerikansk-fly-1.18094036"
+            "lenke": "https://www.nrk.no/nyheter/kraftige-reaksjoner-fra-lo-pa-statsbudsjettet-1.18094143"
           }
         ],
         "antall_kilder": 1,
@@ -85,9 +85,9 @@
     ],
     "Skandinavia": [
       {
-        "tittel": "Hemfridsbrott mot svensk utrikesminister",
-        "tekst": "Svenske Säpo og eksperter reagerer etter at en mann tok seg inn i utrikesminister Ebba Buschs hjem.",
-        "utdypning": "Sveriges utrikesminister Ebba Busch (KD) ble lørdag kveld utsatt for et misstänkt hemfridsbrott da en mann tok seg inn i hennes bolig utenfor Uppsala. Sikkerhetsexperten Jörgen Holmlund kaller hendelsen for orimlig og understreker at slikt ikke skal kunne skje med sentrale regjeringsmedlemmer.",
+        "tittel": "Sikkerhetsekspert reagerer på innbrudd hos svensk minister",
+        "tekst": "Sveriges utrikesminister Ebba Busch ble utsatt for et mistenkt hjemfridsbrudd da en mann tok seg inn i hjemmet hennes.",
+        "utdypning": "Utrikesminister Ebba Busch (KD) ble utsatt for et mistenkt hjemfridsbrudd lørdag kveld da en mann tok seg inn i hennes hjem utenfor Uppsala. Sikkerhetseksperten Jörgen Holmlund kaller hendelsen orimelig og slår fast at det ikke får skje.",
         "kilder": [
           {
             "navn": "SVT",
@@ -98,9 +98,22 @@
         "vekt": 3
       },
       {
-        "tittel": "Terrorfinansiering: Tre personer grepet i Sverige",
-        "tekst": "Säkerhetspolisen har arrestert tre personer mistenkt for finansiering av islamistisk terror.",
-        "utdypning": "Den svenske sikkerhetstjenesten Säpo har pågrepet tre personer som knyttes til mistanker om finansiering av islamistisk terrorisme. Det er ikke sluppet detaljer om aksjonen, men pågripelsene føyer seg inn i rekken av antiterrorarbeid i regionen.",
+        "tittel": "En tredjedel av svensk jordbruksmark har forsvunnet",
+        "tekst": "Ny forskning fra SLU viser at nesten en tredjedel av jordbruksmarken i Sverige har borte siden midten av 1900-tallet.",
+        "utdypning": "Mest mark har forsvunnet i nordlige Sverige. Regjeringens utredare Dan Ericsson kaller situasjonen uholdbar, spesielt med tanke på matproduksjon i kriser og krig.",
+        "kilder": [
+          {
+            "navn": "SVT",
+            "lenke": "https://www.svt.se/nyheter/lokalt/vasternorrland/en-tredjedel-av-jordbruksmarken-har-forsvunnit-mest-i-norr"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      },
+      {
+        "tittel": "Säpo har grepet tre personer for terrorfinansiering",
+        "tekst": "Svenska Säkerhetspolisen har arrestert tre personer siktet for finansiering av islamistisk terrorisme.",
+        "utdypning": "De tre personene ble pågrepet mistenkt for finansiering av islamistisk terrorism, opplyser Säkerhetspolisen (Säpo). Flere detaljer om aksjonen er foreløpig ikke oppgitt.",
         "kilder": [
           {
             "navn": "SVT",
@@ -113,9 +126,9 @@
     ],
     "Norden": [
       {
-        "tittel": "Finland deler ut beredskapsbrosjyre til alle husholdninger",
-        "tekst": "De finske myndighetene sender ut en guide for å sikre at alle husstander klarer seg i 72 timer i kriser.",
-        "utdypning": "Finland ruster opp den mentale og praktiske beredskapen i usikre tider. Hver eneste husholdning i landet får nå tilsendt en egen beredskapsbrosjyre som forklarer hvordan man klarer seg på egen hånd i tre døgn, og hva man skal foreta seg dersom krig truer.",
+        "tittel": "Finland deler ut beredskapshekfter til alle husholdninger",
+        "tekst": "Finland krever at alle husholdninger skal være rustet til å klare seg i 72 timer under kriser eller krig.",
+        "utdypning": "Finland minner om at landet lever i usikre tider. Hver husholdning får nå en beredskapsbrosjyre som forklarer hva man skal gjøre hvis krig truer.",
         "kilder": [
           {
             "navn": "Yle News",
@@ -126,22 +139,22 @@
         "vekt": 4
       },
       {
-        "tittel": "Eldre i Finland sliter med helse- og sosialgebyrer",
-        "tekst": "Statistikken viser en markant økning i inkassosaker knyttet til helsetjenester for eldre over 65 år.",
-        "utdypning": "Det har vært en økning på 70 prosent i gjeldsdrivelsessaker som gjelder ubetalte helse- og sosialomsorgsgebyrer blant personer på 65 år og eldre i Finland. Utviklingen vekker bekymring for eldres økonomiske situasjon i møte med økende helsekostnader.",
+        "tittel": "Usikkerhet rundt flystreik i Island",
+        "tekst": "Den islandske arbeidslivsministeren håper en fastlåst situasjon mellom flygerne og Icelandair ikke fører til streik.",
+        "utdypning": "Ministeren med ansvar for arbeidslivssaker kommenterer at Icelandairs erstatningskrav mot Félag íslenskra atvinnuflugmanna viser hvor vanskelig situasjonen er i kollektive forhandlinger.",
         "kilder": [
           {
-            "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20261076?origin=rss"
+            "navn": "RÚV English",
+            "lenke": "https://www.ruv.is/english/2026-12-07-minister-hopes-pilots-dispute-has-not-deteriorated-to-the-point-of-strikes-495286/"
           }
         ],
         "antall_kilder": 1,
         "vekt": 3
       },
       {
-        "tittel": "Debatt om Islands drivstoffreserver",
-        "tekst": "Tidligere energidirektør advarer om at Islands drivstoffreserver er for små i en krisesituasjon.",
-        "utdypning": "En representant fra Framsóknarflokkurinn og tidligere leder for det nasjonale energiverket på Island uttrykker stor overraskelse over at landet mangler tilstrekkelige drivstoffreserver dersom uforutsette kriser skulle oppstå.",
+        "tittel": "Bekymring for islandske drivstoffreserver",
+        "tekst": "En islandsk politiker uttrykker overraskelse over at landet mangler tilstrekkelige drivstoffreserver for kriser.",
+        "utdypning": "En representant fra Framsóknarflokkurinn og tidligere sjef for energimyndighetene peker på mangelen på beredskapslagre. Ved en uventet situasjon har ikke Island sikret nok drivstoff.",
         "kilder": [
           {
             "navn": "RÚV English",
@@ -154,22 +167,43 @@
     ],
     "Europa": [
       {
-        "tittel": "Zelenskyj advarer britene mot russiske hybridangrep",
-        "tekst": "Under besøk i London advarer Ukrainas president om at Russland vil trappe opp angrepene mot finansmarkedene.",
-        "utdypning": "Ukrainas president Volodymyr Zelenskyy er på besøk i Storbritannia for å delta på et parlamentarisk toppmøte og møte statsministeren. Han advarer om at Russland hater landet og vil øke sine hybridangrep, samt rette søkelyset mot britiske finansmarkeder. Samtidig advarer franske myndigheter om at de russiske angrepene mot sivile vil fortsette.",
+        "tittel": "Zelenskyj ber USA legge press på Russland",
+        "tekst": "Ukrainas president Volodymyr Zelenskyj advarer mot redusert amerikansk støtte og krever handling for å avslutte krigen.",
+        "utdypning": "Ukrainas president Volodymyr Zelenskyj oppfordret Washington til å presse Moskva for å avslutte krigen, samtidig som Donald Trump truet med å kutte bistanden til Kyiv. Zelenskyj søker europeisk støtte etter å ha blitt utelatt fra G20-toppmøtet. Under et besøk i Storbritannia advarte han også om at Russland vil øke sine hybride angrep og rette søkelyset mot finansmarkedene, mens USA sliter med å bli enige om et statsbudsjett før fristen fredag.",
         "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war"
+          },
           {
             "navn": "BBC",
             "lenke": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 3,
+        "vekt": 5
+      },
+      {
+        "tittel": "Storbritannia sender langdistanseraketter til Ukraina",
+        "tekst": "Storbritannia lover nye Storm Shadow-raketter fra januar, mens Zelenskyj melder at Russland er på sitt svakeste på lenge.",
+        "utdypning": "Under et besøk i London opplyste Ukrainas president Volodymyr Zelenskyj at Russland er på sitt svakeste på slagmarken på flere år. Storbritannias statsminister meldte samtidig at en ny leveranse av britiske Storm Shadow-missiler vil bli sendt til Ukraina fra januar.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
       },
       {
-        "tittel": "Pro-gjenforening opposisjon vant valg i Nord-Kypros",
-        "tekst": "Senter-venstrepartiet Republican Turkish Party ble største parti i parlamentsvalget på Nord-Kypros.",
-        "utdypning": "Det pro-gjenforeningsvennlige opposisjonspartiet Republican Turkish Party sikret seg 25 av 50 seter med 40,3 prosent av stemmene i søndagens parlamentsvalg på Nord-Kypros. Resultatet gir en opptur for krefter som ønsker fornyede samtaler med gypriotiske myndigheter på sørsiden.",
+        "tittel": "Pro-gjenforeningsparti vant valg på Nord-Kypros",
+        "tekst": "Sentrum-venstrepartiet som ønsker gjenforening ble største parti i parlamentsvalget på Nord-Kypros.",
+        "utdypning": "Det republikanske tyrkiske partiet fikk 25 av 50 seter og 40,3 prosent av stemmene, like unna rent flertall. Resultatet gir nytt håp om gjenopptatte forhandlinger med gresk-cyprioter, ett år etter valget av president Tufan Erhurman.",
         "kilder": [
           {
             "navn": "France 24",
@@ -178,71 +212,50 @@
         ],
         "antall_kilder": 1,
         "vekt": 3
-      },
-      {
-        "tittel": "Høyrepopulistisk toppmøte i Italia",
-        "tekst": "Marine Le Pen og Giorgia Meloni møtes for første gang på et tiår i forbindelse med et politisk festivalarrangement.",
-        "utdypning": "Den franske presidentkandidaten Marine Le Pen er hovedgjest på et politisk arrangement i Italia grunnlagt av statsminister Giorgia Meloni. Det er første gang de to nasjonale høyrelederne møtes på ti år. Ettersom begge partier står overfor viktige valg neste år, vekker samlingen stor oppmerksomhet i europeisk politikk.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/tv-shows/spotlight/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
       }
     ],
     "Verden": [
       {
-        "tittel": "Eisenkot melder om flertall for ny israelsk regjering",
-        "tekst": "Israels opposisjonsleder Gadi Eisenkot sier til presidenten at han kan danne regjering uten Benjamin Netanyahu.",
-        "utdypning": "Etter uker med forhandlinger med tidligere koalisjonspartnerne til Benjamin Netanyahu, har opposisjonsleder Gadi Eisenkot informert presidenten om at han har sikret nok støtte til å danne regjering. Eisenkot, som leder sentrum-høyrepartiet Yashar, har blant annet gått til valg på at ultraortodokse jøder skal avtjene militærtjeneste. Parlamentet gjenstår å stemme over forslaget.",
+        "tittel": "Tysk utenriksminister i Beijing for å diskutere handel og Russland",
+        "tekst": "Tysklands diplomatsjef møter kinesiske myndigheter med handelsubalanser og Kinas Russland-støtte øverst på agendaen.",
+        "utdypning": "Tysklands utenriksminister besøker Beijing for samtaler preget av dype handelsspenninger. Tilgang på sjeldne jordarter og Kinas støtte til Russland dominerer dagsordenen mellom de to landene.",
         "kilder": [
           {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/israel_-kan-bli-regjering-uten-netanyahu-1.18093995"
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      },
+      {
+        "tittel": "Søk etter MH370 gjenopptas",
+        "tekst": "Letingen etter flyet som forsvant for tolv år siden er i gang igjen med et privat selskap i en 60-dagers operasjon.",
+        "utdypning": "Malaysia bekrefter at søket etter MH370 har startet igjen etter å ha vært borte siden 2014. Operasjonen gjennomføres over 60 dager av et privat US- og UK-basert selskap med malaysiske myndigheters godkjennelse.",
+        "kilder": [
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/malaysia-confirms-mh370-search-has-resumed/a-80155166?maca=en-rss-en-all-1573-rdf"
           },
           {
             "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+            "lenke": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "antall_kilder": 2,
         "vekt": 3
       },
       {
-        "tittel": "Adama Barrow sikret tredje periode i Gambia",
-        "tekst": "Gambias valgkommisjon bekrefter at den sittende presidenten har vunnet presidentvalget i en jevn kamp.",
-        "utdypning": "Sittende president Adama Barrow, som har ledet landet i ti år, har sikret seg en tredje presidentperiode etter et knepent valgresultat. Han slo sin hovedrival og tidligere visepresident Ousainu Darboe i en svært jevn valgomgang.",
-        "kilder": [
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 3
-      },
-      {
-        "tittel": "Chuck Schumer takker for seg i USAs Senat",
-        "tekst": "Demokratenes flertallsleder Chuck Schumer vil ikke søke gjenvalg i 2028 og varsler avgang i 2029.",
-        "utdypning": "Chuck Schumer, som har sittet i Senatet siden 1974, opplyser at han ikke stiller til gjenvalg i 2028. Hans planlagte avgang i 2029 åpner opp for to store politiske tautrekninger: hvem som skal overta setet i New York, og hvem som skal lede Demokratene videre i Senatet.",
+        "tittel": "Advarer mot høyere billettpriser etter flykollapser",
+        "tekst": "Flybransjen rammes hardt av økte drivstoffkostnader som følge av Midtøsten-konflikten.",
+        "utdypning": "Lavprisflyselskaper sliter med en dyp og vedvarende stigning i drivstoffpriser utløst av konflikten i Midtøsten. Eksperter advarer om at billettprisene vil stige dersom flere selskaper går under.",
         "kilder": [
           {
             "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
           }
         ],
-        "antall_kilder": 2,
+        "antall_kilder": 1,
         "vekt": 3
       }
     ]

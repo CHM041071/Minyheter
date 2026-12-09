@@ -1,29 +1,29 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Stortinget har vedtatt at norske kvinner skal sikres like abortrettigheter og tilbud utenfor sykehus.",
+      "tekst": "Miljøorganisasjoner varsler søksmål mot Equinor og krever stans i all videre leting og utbygging av nye olje- og gassfelt.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/trondelag/heile-noreg-skal-fa-enklare-tilgang-til-abort-1.18091966"
+          "lenke": "https://www.nrk.no/nyheter/miljoorganisasjoner-varsler-soksmal-mot-equinor-1.18095020"
         }
       ]
     },
     {
-      "tekst": "Donald Trump truer med å trekke amerikanske styrker ut av Europa ved en budsjettkrise i USA.",
+      "tekst": "Flere biler har sklidd av veien på Østlandet som følge av glatte kjøreforhold med underkjølt regn.",
       "kilder": [
         {
-          "navn": "BBC",
-          "lenke": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/ostfold/speilglatt-flere-steder-pa-ostlandet-_-fire-biler-av-veien-i-samme-sving-1.18095031"
         }
       ]
     },
     {
-      "tekst": "Over 90 skip slapp inn i Norge uten grensekontroll, og politiet frykter etterlyste kan ha kommet inn.",
+      "tekst": "Det meldes om åtte drepte etter et ukrainsk missilangrep mot den russiske havnebyen Taganrog.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/nordland/etterlyste-personer-slapp-inn-i-norge-uten-grensekontroll-_-politiet-slar-alarm-om-bemanningen-1.18091157"
+          "lenke": "https://www.nrk.no/nyheter/minst-atte-drept-og-78-saret-i-et-ukrainsk-angrep-i-russland_-ifolge-russiske-myndigheter-1.18095319"
         }
       ]
     }
@@ -31,37 +31,50 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Stortingsflertall for like abortrettigheter",
-        "tekst": "Et stort flertall på Stortinget vedtok mandag at kvinner i Norge skal få like abortrettigheter, og at abort bør tilbys utenfor sykehus.",
-        "utdypning": "Helseministeren varsler at innføringen av tiltakene kan ta tid, mens saken vekker spenning rundt den faktiske gjennomføringen.",
+        "tittel": "Miljøorganisasjoner varsler søksmål mot Equinor",
+        "tekst": "Greenpeace Norden og ClientEarth varsler søksmål mot Equinor og krever stans i all leting og utbygging av nye olje- og gassfelt.",
+        "utdypning": "Greenpeace Norden og ClientEarth krever at Equinor stanser all videre leting og utbygging av nye olje- og gassfelt. – Denne saken handler om å beskytte mennesker, natur og vår felles framtid, sier Haldis Tjeldflaat Helle, leder i Greenpeace Norge i en pressemelding.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/trondelag/heile-noreg-skal-fa-enklare-tilgang-til-abort-1.18091966"
+            "lenke": "https://www.nrk.no/nyheter/miljoorganisasjoner-varsler-soksmal-mot-equinor-1.18095020"
           }
         ],
         "antall_kilder": 1,
         "vekt": 5
       },
       {
-        "tittel": "Skip slapp inn i Norge uten grensekontroll",
-        "tekst": "Over 90 skip og et charterfly slapp inn i Norge uten politikontroll, og politiet vet ikke om etterlyste har tatt seg inn i landet.",
-        "utdypning": "Fartøyene og et fly fra Gibraltar ankom uten kontroll, og Politidirektoratet ble ikke varslet om hendelsen. Situasjonen omtales som bekymringsfull og oppsiktsvekkende av politiet selv.",
+        "tittel": "Minst åtte drept i ukrainsk angrep i Russland",
+        "tekst": "Minst åtte personer ble drept og 78 såret i et ukrainsk missilangrep mot Taganrog onsdag ettermiddag, ifølge lokale myndigheter.",
+        "utdypning": "Guvernør Jurij Sljusar i Rostov opplyser på Telegram at minst åtte personer er drept og 78 såret etter angrepet mot den sørrussiske byen Taganrog. – Jeg kondolerer til ofrenes familier og venner. Jeg ønsker alle de skadde god bedring, skriver guvernøren. Han trekker fram at helsearbeidere handlet ekstremt raskt og ga medisinsk behandling de første minuttene.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/nordland/etterlyste-personer-slapp-inn-i-norge-uten-grensekontroll-_-politiet-slar-alarm-om-bemanningen-1.18091157"
+            "lenke": "https://www.nrk.no/nyheter/minst-atte-drept-og-78-saret-i-et-ukrainsk-angrep-i-russland_-ifolge-russiske-myndigheter-1.18095319"
           }
         ],
         "antall_kilder": 1,
-        "vekt": 4
+        "vekt": 5
+      },
+      {
+        "tittel": "Såpeglatt på Østlandet – fire biler av veien",
+        "tekst": "Regn som fryser på bakken skaper store trafikale utfordringer og speilblanke veier på Østlandet onsdag.",
+        "utdypning": "Politiet advarer mot speilblanke veier etter at regn som fryser på bakken har skapt trøbbel flere steder onsdag morgen. Blant annet har fire biler sklidd av veien i samme sving.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/ostfold/speilglatt-flere-steder-pa-ostlandet-_-fire-biler-av-veien-i-samme-sving-1.18095031"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
       }
     ],
     "Skandinavia": [
       {
-        "tittel": "Krav om tiltak mot skyhøye strømpriser i Sverige",
-        "tekst": "Politikere fra seks regioner i Sør-Sverige krever at den svenske regjeringen griper inn mot eskalerende strømpriser.",
-        "utdypning": "Carl-Johan Sonesson, regionstyreleder i Skåne, understreker at situasjonen er akutt og at det kreves umiddelbar handling. Både husholdninger og bedrifter rammes hardt av de høye strømkostnadene.",
+        "tittel": "Svenske regioner krever tiltak mot høye elpriser",
+        "tekst": "Elprisene i Sør-Sverige rusar og rammer både husholdninger og bedrifter hardt, noe som får politikere i seks regioner til å kreve regjeringsgrep.",
+        "utdypning": "Elprisene rusar i Sydsverige og både hushåll och företag drabbas hårt av de höga kostnaderna. Nu kräver politiker i sex regioner åtgärder från regeringen. – Regeringen måste förstå att det är ett akut läge och man måste göra något nu, säger Carl-Johan Sonesson (M), regionstyrelsen ordförande i Skåne.",
         "kilder": [
           {
             "navn": "SVT",
@@ -72,13 +85,13 @@
         "vekt": 4
       },
       {
-        "tittel": "En tredjedel av svensk jordbruksmark borte",
-        "tekst": "Nesten en tredjedel av jordbruksmarken i Sverige har forsvunnet siden midten av 1900-tallet, viser forskning.",
-        "utdypning": "Forskning fra Lantbruksuniversitetet SLU viser at tapet er størst i Nord-Sverige. Regjeringens utreder Dan Ericsson kaller situasjonen uholdbar, særlig med tanke på evnen til matproduksjon under krise og krig.",
+        "tittel": "Student varetektsfengslet for terrorfinansiering i Sverige",
+        "tekst": "En student ved Mittuniversitetet er varetektsfengslet i Sundsvalls tingrett, mistenkt for grov finansiering av islamistisk terror.",
+        "utdypning": "Mannen som häktats i Sundsvalls tingsrätt misstänkt för finansiering av islamistisk terrorverksamhet nekar till brott. Det säger hans försvarare, advokat Staffan Blyberg till SVT. Mannen studerade på Mittuniversitetet under tiden som den misstänkta grova brottsligheten ska ha pågått.",
         "kilder": [
           {
             "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/lokalt/vasternorrland/en-tredjedel-av-jordbruksmarken-har-forsvunnit-mest-i-norr"
+            "lenke": "https://www.svt.se/nyheter/lokalt/vasternorrland/miun-student-haktad-misstanks-for-grov-terrorfinansiering"
           }
         ],
         "antall_kilder": 1,
@@ -87,9 +100,9 @@
     ],
     "Norden": [
       {
-        "tittel": "Finland gir 341 millioner euro i militærhjelp",
-        "tekst": "Finlands regjering har kunngjort en ny militær støttepakke til Ukraina verdt 341 millioner euro.",
-        "utdypning": "For å sikre trygg levering har finske myndigheter valgt å ikke offentliggjøre detaljer om innholdet i forsvarsleveransen.",
+        "tittel": "Finland gir ny militærstøtte til Ukraina",
+        "tekst": "Den finske regjeringen annonserer en ny militær Hjelpepakke til Ukraina verdt 341 millioner euro.",
+        "utdypning": "Finlands regjering opplyser om en ny militær hjelpepakke til Ukraina på 341 millioner euro. Myndighetene opplyser at de ikke vil oppgi noen detaljer rundt leveransen for å sikre trygg transport.",
         "kilder": [
           {
             "navn": "Yle News",
@@ -100,9 +113,9 @@
         "vekt": 4
       },
       {
-        "tittel": "Dømt for lekkasje av statshemmeligheter i Finland",
-        "tekst": "Finske tvillingbrødre er dømt til fengsel etter å ha kartlagt og lekket hemmeligstemplede sikkerhetsanlegg.",
-        "utdypning": "Brødrene kartla steder som er kritiske for Finlands nasjonale sikkerhet. Bakgrunnen for handlingene var en konspirasjonsteori om en påstått global tunnelkrig styrt av en dyp stat.",
+        "tittel": "Finsk domstol fengsler «tunnelbrødre» for sikkerhetslekkasje",
+        "tekst": "To finske tvillinger er dømt til fengsel for å ha kartlagt steder av kritisk betydning for finsk sikkerhet.",
+        "utdypning": "Tvillingene kartla lokasjoner som var kritiske for Finlands sikkerhet. Motivasjonen skal ha vært en konspirasjonsteori om en global «tunnelkrig» orkestrert av en «dyp stat».",
         "kilder": [
           {
             "navn": "Yle News",
@@ -115,43 +128,9 @@
     ],
     "Europa": [
       {
-        "tittel": "Trump truer med å trekke USA-styrker fra Europa",
-        "tekst": "Donald Trump truer med å trekke amerikanske tropper ut av Europa og stanse Ukraina-hjelp dersom budsjettet ikke vedtas.",
-        "utdypning": "Pentagon forbereder uttrekking for å legge press på Republikanerne og Demokratene før fristen 11. desember. Trumps advarsel om kutt rammer både Europa og Asia dersom det oppstår en «government shutdown» over julen.",
-        "kilder": [
-          {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 3,
-        "vekt": 5
-      },
-      {
-        "tittel": "Russisk militæropprustning ved finskegrensen",
-        "tekst": "Satellittbilder avslører omfattende russisk militær utbygging langs NATOs nordøstlige flanke mot Finland.",
-        "utdypning": "Reuters og France 24 melder om byggeaktivitet på fem steder fra Leningrad-regionen til Arktis. Oppbyggingen følger etter Finlands og Sveriges NATO-medlemskap og tiltakende spenninger mellom Russland og Europa.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "AfD sikrer seg delstatsmakt i Tyskland",
-        "tekst": "Høyreradikale AfD har for første gang siden andre verdenskrig tatt makten i en tysk delstat.",
-        "utdypning": "Ulrich Siegmund fra AfD ble tirsdag valgt til delstatsminister i Sachsen-Anhalt. Tysklands forbundskansler kaller maktovertakelsen et dypt vendepunkt, mens historikere og overlevende uttrykker bekymring for tysk minnekultur.",
+        "tittel": "Historisk høyresving i Tyskland da AfD tar makten i delstat",
+        "tekst": "For første gang siden andre verdenskrig har det ytre høyre-partiet AfD fått regjeringsmakt i en tysk delstat, noe kansler Merz kaller et dypt sjokk.",
+        "utdypning": "Germany's anti-immigration AfD won a vote Tuesday to make its rising star Ulrich Siegmund premier of a small eastern state, the first time since World War II the far right has taken power in Germany. The victory for the pro-Trump and Moscow-friendly Alternative for Germany in Saxony-Anhalt, in the ex-communist east, is a political earthquake in a country that has long sought to atone for the crimes of the Nazi era. FRANCE 24's Nick Holdsworth reports from Berlin. Chancellor Friedrich Merz warned of a 'profound turning-point'.",
         "kilder": [
           {
             "navn": "BBC",
@@ -168,30 +147,47 @@
         ],
         "antall_kilder": 3,
         "vekt": 4
-      }
-    ],
-    "Verden": [
+      },
       {
-        "tittel": "Estland sår tvil om NATOs forsvarsevne",
-        "tekst": "Estlands forsvarsminister stiller spørsmål ved om forsvarsalliansen er klar til å slå tilbake et russisk angrep før 2030.",
-        "utdypning": "",
+        "tittel": "Zelenskyj: USA-press på Russland kan stanse krigen",
+        "tekst": "Ukrainas president Volodymyr Zelenskyj uttaler i London at Russland er på sitt svakeste på slagmarken på flere år.",
+        "utdypning": "Speaking in London, Zelenskyy said Russia is the 'weakest' it has been on the battlefield in years. On Tuesday, the Ukrainian president headed for Finland to host an international security summit.",
         "kilder": [
           {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
+            "navn": "DW",
+            "lenke": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-eu-2092-rdf"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
-      },
+      }
+    ],
+    "Verden": [
       {
-        "tittel": "Microsoft advarer om kunstig intelligens",
-        "tekst": "Verden lever på lånt tid når det gjelder sikkerhet rundt kunstig intelligens, advarer Microsoft-president Brad Smith.",
-        "utdypning": "Smith maner til rask handling og fremholder at det internasjonale samfunnet ikke kan vente til en katastrofal hendelse inntreffer før tiltak innføres.",
+        "tittel": "Iran stenger ned offentlige bygg grunnet energikrise",
+        "tekst": "Iranske myndigheter har innført en offentlig stans for å spare energi og bremse influensautbrudd som forverres av amerikanske sanksjoner.",
+        "utdypning": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure. Iranians are facing an unexpected shutdown after authorities announced a public holiday to conserve energy and prevent the spread of the flu.",
         "kilder": [
           {
             "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+            "lenke": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 2,
+        "vekt": 3
+      },
+      {
+        "tittel": "Houthi-angrep mot skyskraper i Riyadh",
+        "tekst": "Minst 13 personer ble skadd da et houthi-prosjektil traff en skyskraper i Saudi-Arabias hovedstad Riyadh.",
+        "utdypning": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night. Saudi officials confirmed at least 13 injuries following the impact.",
+        "kilder": [
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "antall_kilder": 1,
@@ -199,21 +195,8 @@
       }
     ]
   },
-  "folg_med": [
-    {
-      "tid": "",
-      "kategori": "Toppmøte",
-      "hendelse": "Ukrainas president Volodymyr Zelenskyj og Finlands statsminister Petteri Orpo leder et internasjonalt toppmøte i Finland om tilfluktsrom for sivilforsvaret.",
-      "hvorfor": "Møtet samler internasjonale aktører om sivil beredskap under den pågående krigen i Ukraina.",
-      "kilder": [
-        {
-          "navn": "Yle News",
-          "lenke": "https://yle.fi/a/74-20261147?origin=rss"
-        }
-      ]
-    }
-  ],
+  "folg_med": [],
   "senere": [],
   "modus": "ai",
-  "modell": "gemini-3.8-flash"
+  "modell": "gemini-3.5-flash-lite"
 }

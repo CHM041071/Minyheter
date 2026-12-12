@@ -1,29 +1,29 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Donald Trump hevder Vladimir Putin har godtatt to korte våpenhviler i Ukraina rundt årsskiftet og ortodoks jul.",
+      "tekst": "Ex-Catalan president renews independence call after returning to Spain from exile",
       "kilder": [
         {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/nyheter/trump-hevder-putin-har-gatt-med-pa-vapenhvile-etter-nyttar-1.18096185"
+          "navn": "BBC",
+          "lenke": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "tekst": "For å bøte på togproblemene på Østlandet kuttes en rekke avganger helt fram til sommeren 2027.",
+      "tekst": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
       "kilder": [
         {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/ostfold/togkaoset-pa-ostlandet_-innstiller-flere-togstrekninger-frem-til-sommeren-1.18095704"
+          "navn": "DW World",
+          "lenke": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf"
         }
       ]
     },
     {
-      "tekst": "Det finske forsvaret innførte natt til fredag restriksjoner i luftrom og til sjøs i Finskebukta mot droner.",
+      "tekst": "Belgian government collapses: King accepts PM's resignation after budget talks fail",
       "kilder": [
         {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/nyheter/flyrestriksjoner-i-finskebukta-1.18095869"
+          "navn": "France 24",
+          "lenke": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail"
         }
       ]
     }
@@ -31,177 +31,249 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Trump hevder Putin godtar våpenhviler på nyåret",
-        "tekst": "Donald Trump har hatt en 45 minutter lang samtale med Vladimir Putin, der den russiske presidenten angivelig har godtatt to korte våpenhviler.",
-        "utdypning": "Ifølge Trump skal våpenhvilene gjelde fra 31. desember til 2. januar og under den ortodokse julefeiringen 7. til 8. januar. Fra russisk side opplyses det at initiativet kom fra Putin selv. Trump har i tillegg bedt om våpenhvile fra julaften til andre juledag, et forslag partene skal vurdere.",
+        "tittel": "Trump hevder Putin har gått med på våpenhvile etter nyttår",
+        "tekst": "Donald Trump har i ettermiddag hatt en samtale med Russlands president Vladimir Putin. I denne samtalen skal Putin ha gått med på to korte våpenhviler på nyåret, hevder Trump. Ifølge Trump skal våpenhvilen vare fra 31. desember til 2. januar og …",
+        "utdypning": "",
         "kilder": [
           {
             "navn": "NRK",
             "lenke": "https://www.nrk.no/nyheter/trump-hevder-putin-har-gatt-med-pa-vapenhvile-etter-nyttar-1.18096185"
           }
         ],
-        "antall_kilder": 1,
-        "vekt": 4
+        "antall_kilder": 1
       },
       {
-        "tittel": "Finland stenger deler av luftrommet i Finskebukta",
-        "tekst": "Det finske forsvaret innførte natt til fredag restriksjoner i luftrommet og til sjøs øst i Finskebukta.",
-        "utdypning": "Tiltaket ble iverksatt for å sikre luftrommet slik at man kunne bekjempe droner, opplyser forsvaret ifølge YLE. Bakgrunnen er fare for at ukrainske droner rettet mot Russland skal havne på avveie i Finland. I den tilgrensende russiske Leningrad-regionen ble over 50 droner skutt ned samme natt.",
+        "tittel": "Flyrestriksjoner i Finskebukta",
+        "tekst": "Det finske forsvaret innførte restriksjoner i luftrommet øst i Finskebukta natt til fredag. Det opplyser finske myndigheter, melder allmennkringkasteren YLE. Også til sjøs ble det satt begrensninger. Hensikten var å sikre luftrommet slik at man …",
+        "utdypning": "",
         "kilder": [
           {
             "navn": "NRK",
             "lenke": "https://www.nrk.no/nyheter/flyrestriksjoner-i-finskebukta-1.18095869"
           }
         ],
-        "antall_kilder": 1,
-        "vekt": 4
+        "antall_kilder": 1
       },
       {
-        "tittel": "Kutter togtilbudet på Østlandet fram til 2027",
-        "tekst": "Som et strakstiltak mot problemene i togtrafikken kuttes avganger på hele eller deler av flere linjer på Østlandet.",
-        "utdypning": "Kuttene vil gjelde helt fram til sommeren 2027, og muligens lenger. Tiltaket innebærer at mange reisende må belage seg på buss for tog i månedsvis fremover.",
+        "tittel": "Kontroll på brann i Trondheim Spektrum",
+        "tekst": "Rundt 40 prosent av bygget ble ødelagt i den store brannen torsdag kveld, anslår brannvesenet.",
+        "utdypning": "",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/ostfold/togkaoset-pa-ostlandet_-innstiller-flere-togstrekninger-frem-til-sommeren-1.18095704"
+            "lenke": "https://www.nrk.no/trondelag/storbrannen-i-trondheim-spektrum-_-skal-vaere-kontroll-pa-brannen-1.18095912"
           }
         ],
-        "antall_kilder": 1,
-        "vekt": 4
+        "antall_kilder": 1
       },
       {
-        "tittel": "Frp foreslår returstøtte til syrere",
-        "tekst": "To år etter Bashar al-Assads fall i Syria foreslår Fremskrittspartiet å tilby syrere med norsk pass en pengesum for å flytte tilbake.",
-        "utdypning": "Bakgrunnen for forslaget er at nesten ingen syrere bosatt i Norge har returnert til hjemlandet etter regimets fall. Frp ønsker nå å stimulere til tilbakevending ved å betale ut en større sum penger til personer som velger å reise.",
+        "tittel": "Klæbo suveren i Davos – norsk komet forbannet etter fall",
+        "tekst": "Det meste gikk galt for de norske kvinnene i lagsprinten fredag. Samtidig kunne Lars Heggen og Johannes Høstflot Klæbo juble for seier.",
+        "utdypning": "",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/norge/frp-vil-betale-syrere-for-a-levere-norsk-pass-1.18095591"
+            "lenke": "https://www.nrk.no/sport/klaebo-suveren-i-davos-_-norsk-komet-forbannet-etter-fall-1.18096166"
           }
         ],
-        "antall_kilder": 1,
-        "vekt": 3
+        "antall_kilder": 1
+      },
+      {
+        "tittel": "Innfører nye regler etter veisjef-avgang",
+        "tekst": "Agder fylkeskommune manglet skriftlige habilitetsregler da veisjefen tjente millioner på tomtesalg. Nå innfører politikerne strengere krav.",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "NRK Norge",
+            "lenke": "https://www.nrk.no/sorlandet/agder-fylkeskommune-far-nytt-regelverk-for-habilitet-1.18095503"
+          }
+        ],
+        "antall_kilder": 1
       }
     ],
     "Skandinavia": [
       {
-        "tittel": "Mulig strømprislette i Sør-Sverige mot jul",
-        "tekst": "Etter rekordhøye strømpriser i Sør-Sverige kan gjenåpning av kjernekraft og juleferie gi lavere priser fremover.",
-        "utdypning": "Reaktoren Ringhals 4 starter opp igjen i helgen, samtidig som industriens strømforbruk normalt avtar i høytiden. Det advares likevel om at en forestående kuldeperiode først kan holde prisene høye.",
+        "tittel": "Så kan elpriset bli till jul: ”Förbi de dyraste tiderna”",
+        "tekst": "Efter rekorddyra elpriser i södra Sverige kommer möjliga lättnader. Ringhals 4 återstartar i helgen – och julledigheten kan minska industrins elanvändning. Men först väntar en köldknäpp som kan hålla priserna uppe.",
+        "utdypning": "",
         "kilder": [
           {
             "navn": "SVT",
             "lenke": "https://www.svt.se/nyheter/inrikes/sa-kan-elpriset-bli-till-jul-forbi-de-dyraste-tiderna"
           }
         ],
-        "antall_kilder": 1,
-        "vekt": 3
+        "antall_kilder": 1
+      },
+      {
+        "tittel": "Fire dræbt i eksplosion i Ukraines hovedstad Kyiv",
+        "tekst": "",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "DR",
+            "lenke": "https://www.dr.dk/nyheder/seneste/fire-draebt-i-eksplosion-i-ukraines-hovedstad-kyiv"
+          }
+        ],
+        "antall_kilder": 1
+      },
+      {
+        "tittel": "'American Pie'-musikeren Don McLean er død",
+        "tekst": "",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "DR",
+            "lenke": "https://www.dr.dk/nyheder/seneste/american-pie-musikeren-don-mclean-er-doed"
+          },
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "antall_kilder": 2
       }
     ],
     "Norden": [
       {
-        "tittel": "Enighet om utvidet overvåking i Finland",
-        "tekst": "Finlands regjering og opposisjonspartiet SDP er enige om et lovforslag som gir myndighetene utvidede etterretningsfullmakter.",
-        "utdypning": "Dersom loven blir vedtatt, vil finske myndigheter få adgang til å overvåke private hjem og avskjære meldinger uten at det foreligger en konkret mistanke om straffbare handlinger.",
+        "tittel": "Finnish government MPs draw up \"Christmas gift money\" wish list",
+        "tekst": "A religious organisation that opposes women ministers is among the proposed beneficiaries this year.",
+        "utdypning": "",
         "kilder": [
           {
             "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20261978?origin=rss"
+            "lenke": "https://yle.fi/a/74-20261917?origin=rss"
+          },
+          {
+            "navn": "RÚV English",
+            "lenke": "https://www.ruv.is/english/2026-12-11-preschool-fee-hike-a-disappointing-christmas-gift-495718/"
           }
         ],
-        "antall_kilder": 1,
-        "vekt": 3
+        "antall_kilder": 2
+      },
+      {
+        "tittel": "RÚV English Radio - CIRCULAR CHRISTMAS AT THE NORDIC HOUSE",
+        "tekst": "Today on RÚV English, a great way to pick up some new-to-you festive gifts and decorations.",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "RÚV English",
+            "lenke": "https://www.ruv.is/english/2026-12-11-ruv-english-radio-circular-christmas-at-the-nordic-house-495714/"
+          }
+        ],
+        "antall_kilder": 1
+      },
+      {
+        "tittel": "Another serious vulnerability requires further security update",
+        "tekst": "Companies and institutions using Microsoft IIS web servers are exposed to another vulnerability similar to the one warned about earlier this week. CERT-IS (Computer Emergency Response Team - Iceland) has received reports of several security breaches.",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "RÚV English",
+            "lenke": "https://www.ruv.is/english/2026-12-11-another-serious-vulnerability-requires-further-security-update-495653/"
+          }
+        ],
+        "antall_kilder": 1
       }
     ],
     "Europa": [
       {
-        "tittel": "EUs budsjettkrangel skaper usikkerhet for Ukraina",
-        "tekst": "Forhandlingene om EUs neste langtidsbudsjett er nok en gang utsatt, noe som rammer planene om videre støtte til Ukraina.",
-        "utdypning": "EU-lederne hadde opprinnelig som mål å oppnå enighet før årets slutt. Utsettelsen reiser nye spørsmål rundt unionens fremtidige utgiftsprioriteringer og den økonomiske støtten til Kyiv.",
+        "tittel": "Ex-Catalan president renews independence call after returning to Spain from exile",
+        "tekst": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+        "utdypning": "",
         "kilder": [
           {
-            "navn": "DW",
-            "lenke": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-eu-2092-rdf"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Avtale om omfattende fangeutveksling mellom Russland og Ukraina",
-        "tekst": "USAs president Donald Trump opplyser at Russland og Ukraina er enige om å utveksle over 3 400 krigsfanger.",
-        "utdypning": "Avtalen omfatter totalt 3 404 fanger, ifølge en kunngjøring fra Trump på Truth Social. Samtalen fant sted samtidig med at Ukraina anklaget Russland for en bilbombe i Kyiv som krevde livet til flere ukrainske offiserer.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation"
+            "navn": "BBC",
+            "lenke": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
           },
           {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/trump-says-putin-agreed-to-two-short-ceasefires-with-ukraine/live-80204878?maca=en-rss-en-all-1573-rdf"
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile"
+          },
+          {
+            "navn": "DW",
+            "lenke": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-eu-2092-rdf"
           }
         ],
-        "antall_kilder": 2,
-        "vekt": 4
+        "antall_kilder": 3
       },
       {
-        "tittel": "Letta advarer mot politisk skifte i Europa",
-        "tekst": "Italias tidligere statsminister Enrico Letta advarer om at høyrepopulistisk fremgang kan stanse det europeiske integrasjonssamarbeidet.",
-        "utdypning": "Letta peker på valgresultater i Spania og fremveksten av høyreorienterte allianser i Frankrike som et mulig veiskille. Han advarer om at den tradisjonelle fransk-tyske drivkraften i EU er i ferd med å stoppe opp til fordel for et løsere nasjonenes Europa.",
+        "tittel": "Belgian government collapses: King accepts PM's resignation after budget talks fail",
+        "tekst": "Belgium’s government has collapsed after Prime Minister Bart De Wever submitted his resignation to the King on Saturday, according to the Royal Palace. The move follows weeks of disagreements within the five-party coalition, particularly over the …",
+        "utdypning": "",
         "kilder": [
           {
             "navn": "France 24",
-            "lenke": "https://www.france24.com/en/tv-shows/talking-europe/20261211-french-elections-a-sort-of-armageddon-for-the-eu-italy-s-former-pm-enrico-letta"
+            "lenke": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail"
           }
         ],
-        "antall_kilder": 1,
-        "vekt": 3
+        "antall_kilder": 1
+      },
+      {
+        "tittel": "Serbia: Massive blasts at explosives factory, hundreds wounded",
+        "tekst": "A state of emergency has been declared after a major explosion at an explosives factory near the town of Baric, in Serbia, on Saturday. The death toll currently stands at 11, including a firefighter, while around 1,600 people have been injured. …",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/serbia-massive-blasts-at-explosives-factory-hundreds-wounded"
+          }
+        ],
+        "antall_kilder": 1
       }
     ],
     "Verden": [
       {
-        "tittel": "AfD-seier i tysk delstat ryster Berlin",
-        "tekst": "Valget av AfDs Ulrich Siegmund som regjeringssjef i Sachsen-Anhalt legger økt press på forbundsregjeringen i Berlin.",
-        "utdypning": "Dette er første gang ytre høyre-partiet leder en tysk delstatsregjering. Utviklingen har skapt dype rystelser i det etablerte politiske miljøet og ført til nye spenninger i den føderale koalisjonen.",
+        "tittel": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
+        "tekst": "PM Bart de Wever has stepped down over a budget impasse, tendering his government's resignation to King Philippe on Saturday. The king accepted and instructed the coalition government to continue conducting business.",
+        "utdypning": "",
         "kilder": [
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/new-afd-state-premier-shakes-berlin-s-political-establishment/a-80199242?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
           }
         ],
-        "antall_kilder": 1,
-        "vekt": 3
+        "antall_kilder": 2
       },
       {
-        "tittel": "Frankrikes statsminister trumfet gjennom budsjett",
-        "tekst": "Statsminister Sebastien Lecornu overlevde to mistillitsvotum og presser 2027-budsjettet gjennom ved hjelp av dekret.",
-        "utdypning": "Lecornu tok i bruk konstitusjonelle fullmakter for å omgå nasjonalforsamlingen. For å avverge mistillitsforslagene sikret han støtte fra Nasjonal samling ved å gi innrømmelser i pensjonspolitikken.",
+        "tittel": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
+        "tekst": "Indian Prime Minister Narendra Modi's visit to Canada signals an effort to reset ties between the two governments. But tensions remain after the 2023 killing of a Sikh separatist sparked security concerns in Canada.",
+        "utdypning": "",
         "kilder": [
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/france-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss"
           }
         ],
-        "antall_kilder": 1,
-        "vekt": 3
+        "antall_kilder": 2
       },
       {
-        "tittel": "Eisenkot overtar som statsminister i Israel",
-        "tekst": "Gadi Eisenkot har tiltrådt som ny statsminister i Israel etter at Benjamin Netanyahu ble avsatt.",
-        "utdypning": "USAs president Donald Trump har gratulert Eisenkot og invitert ham til Det hvite hus. Den avtroppende statsministeren Netanyahu har på sin side varslet at han akter å kjempe videre.",
+        "tittel": "Senate passes funding bill to avert US government shutdown",
+        "tekst": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
+        "utdypning": "",
         "kilder": [
           {
             "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+            "lenke": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 1,
-        "vekt": 3
+        "antall_kilder": 2
       }
     ]
   },
   "folg_med": [],
   "senere": [],
-  "modus": "ai",
-  "modell": "gemini-3.8-flash"
+  "modus": "regler",
+  "modell": ""
 }

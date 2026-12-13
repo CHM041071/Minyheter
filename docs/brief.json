@@ -1,29 +1,29 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "tekst": "Nettleien kan stige med inntil 70 prosent de neste åtte årene på grunn av store investeringer i strømnettet.",
       "kilder": [
         {
-          "navn": "BBC",
-          "lenke": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/tromsogfinnmark/rme-varsler-kraftig-hopp-i-nettleien-1.18095956"
         }
       ]
     },
     {
-      "tekst": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
+      "tekst": "Norge skal formidle Ukrainas sak og standpunkter under det kommende G20-toppmøtet, ifølge president Volodymyr Zelenskyj.",
+      "kilder": [
+        {
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/nyheter/zelenskyj_-norge-blir-ukrainas-taleror-pa-g20-toppmotet-1.18096461"
+        }
+      ]
+    },
+    {
+      "tekst": "Donald Trump presser på for forhandlinger mellom Ukraina og Russland i forkant av G20-toppmøtet i Miami.",
       "kilder": [
         {
           "navn": "DW World",
-          "lenke": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf"
-        }
-      ]
-    },
-    {
-      "tekst": "Belgian government collapses: King accepts PM's resignation after budget talks fail",
-      "kilder": [
-        {
-          "navn": "France 24",
-          "lenke": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail"
+          "lenke": "https://www.dw.com/en/as-trump-welcomes-russia-to-g20-zelenskyy-appeals-to-ukraine-s-allies/a-80212564?maca=en-rss-en-all-1573-rdf"
         }
       ]
     }
@@ -31,249 +31,136 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Trump hevder Putin har gått med på våpenhvile etter nyttår",
-        "tekst": "Donald Trump har i ettermiddag hatt en samtale med Russlands president Vladimir Putin. I denne samtalen skal Putin ha gått med på to korte våpenhviler på nyåret, hevder Trump. Ifølge Trump skal våpenhvilen vare fra 31. desember til 2. januar og …",
-        "utdypning": "",
+        "tittel": "Varsler kraftig hopp i nettleien",
+        "tekst": "Både husholdninger og næringsliv må forberede seg på kraftig økning i nettleien framover. Prisene kan stige med opptil 70 prosent i løpet av åtte år.",
+        "utdypning": "Den varslede prisøkningen skyldes store investeringer i strømnettet. Både vanlige forbrukere og bedrifter vil bli berørt dersom kostnadene stiger som anslått. Totalt er det ventet at nettleien kan øke med 70 prosent over en åtteårsperiode.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/trump-hevder-putin-har-gatt-med-pa-vapenhvile-etter-nyttar-1.18096185"
+            "lenke": "https://www.nrk.no/tromsogfinnmark/rme-varsler-kraftig-hopp-i-nettleien-1.18095956"
           }
         ],
-        "antall_kilder": 1
+        "antall_kilder": 1,
+        "vekt": 5
       },
       {
-        "tittel": "Flyrestriksjoner i Finskebukta",
-        "tekst": "Det finske forsvaret innførte restriksjoner i luftrommet øst i Finskebukta natt til fredag. Det opplyser finske myndigheter, melder allmennkringkasteren YLE. Også til sjøs ble det satt begrensninger. Hensikten var å sikre luftrommet slik at man …",
-        "utdypning": "",
+        "tittel": "Norge blir Ukrainas talerør på G20",
+        "tekst": "Ukraina er ikke invitert til det kommende G20-toppmøtet i Florida, men Norge skal fremføre landets synspunkter. Det opplyser president Volodymyr Zelenskyj etter en telefonsamtale med statsminister Jonas Gahr Støre.",
+        "utdypning": "Zelenskyj opplyser på X at han og Støre har koordinert seg i forkant av toppmøtet etter en uke med nesten konstante russiske angrep. Siden Norge vil være representert der, skal de ukrainske standpunktene fremføres med tyngde. Zelenskyj takker for støtten og fremhever at landene deler et felles mål om større sikkerhet.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/flyrestriksjoner-i-finskebukta-1.18095869"
-          }
-        ],
-        "antall_kilder": 1
-      },
-      {
-        "tittel": "Kontroll på brann i Trondheim Spektrum",
-        "tekst": "Rundt 40 prosent av bygget ble ødelagt i den store brannen torsdag kveld, anslår brannvesenet.",
-        "utdypning": "",
-        "kilder": [
+            "lenke": "https://www.nrk.no/nyheter/zelenskyj_-norge-blir-ukrainas-taleror-pa-g20-toppmotet-1.18096461"
+          },
           {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/trondelag/storbrannen-i-trondheim-spektrum-_-skal-vaere-kontroll-pa-brannen-1.18095912"
+            "navn": "DR",
+            "lenke": "https://www.dr.dk/nyheder/seneste/zelenskyj-norge-vil-tale-ukraines-sag-til-g20-topmoede"
           }
         ],
-        "antall_kilder": 1
-      },
-      {
-        "tittel": "Klæbo suveren i Davos – norsk komet forbannet etter fall",
-        "tekst": "Det meste gikk galt for de norske kvinnene i lagsprinten fredag. Samtidig kunne Lars Heggen og Johannes Høstflot Klæbo juble for seier.",
-        "utdypning": "",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/sport/klaebo-suveren-i-davos-_-norsk-komet-forbannet-etter-fall-1.18096166"
-          }
-        ],
-        "antall_kilder": 1
-      },
-      {
-        "tittel": "Innfører nye regler etter veisjef-avgang",
-        "tekst": "Agder fylkeskommune manglet skriftlige habilitetsregler da veisjefen tjente millioner på tomtesalg. Nå innfører politikerne strengere krav.",
-        "utdypning": "",
-        "kilder": [
-          {
-            "navn": "NRK Norge",
-            "lenke": "https://www.nrk.no/sorlandet/agder-fylkeskommune-far-nytt-regelverk-for-habilitet-1.18095503"
-          }
-        ],
-        "antall_kilder": 1
+        "antall_kilder": 2,
+        "vekt": 4
       }
     ],
     "Skandinavia": [
       {
-        "tittel": "Så kan elpriset bli till jul: ”Förbi de dyraste tiderna”",
-        "tekst": "Efter rekorddyra elpriser i södra Sverige kommer möjliga lättnader. Ringhals 4 återstartar i helgen – och julledigheten kan minska industrins elanvändning. Men först väntar en köldknäpp som kan hålla priserna uppe.",
-        "utdypning": "",
+        "tittel": "Spekulasjoner om sabotasje etter fabrikkbrann i Serbia",
+        "tekst": "New York Times melder at serbisk krigsmateriell har blitt videresolgt til Ukraina i flere år. Dette har utløst internasjonale spekulasjoner om at helgens eksplosjoner i Serbia kan være russisk sabotasje.",
+        "utdypning": "Fanny Wallberg ved Centrum för Östeuropastudier påpeker at det ville fått svært store politiske konsekvenser dersom sabotasje bekreftes. Det foreligger så langt ingen bevis for at eksplosjonene skyldes russisk innblanding. Eksplosjonene rammet en serbisk våpenfabrikk lørdag.",
         "kilder": [
           {
             "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/inrikes/sa-kan-elpriset-bli-till-jul-forbi-de-dyraste-tiderna"
+            "lenke": "https://www.svt.se/nyheter/utrikes/nyt-serbisk-krigsmateriel-har-salts-vidare-till-ukraina"
           }
         ],
-        "antall_kilder": 1
-      },
-      {
-        "tittel": "Fire dræbt i eksplosion i Ukraines hovedstad Kyiv",
-        "tekst": "",
-        "utdypning": "",
-        "kilder": [
-          {
-            "navn": "DR",
-            "lenke": "https://www.dr.dk/nyheder/seneste/fire-draebt-i-eksplosion-i-ukraines-hovedstad-kyiv"
-          }
-        ],
-        "antall_kilder": 1
-      },
-      {
-        "tittel": "'American Pie'-musikeren Don McLean er død",
-        "tekst": "",
-        "utdypning": "",
-        "kilder": [
-          {
-            "navn": "DR",
-            "lenke": "https://www.dr.dk/nyheder/seneste/american-pie-musikeren-don-mclean-er-doed"
-          },
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "antall_kilder": 2
+        "antall_kilder": 1,
+        "vekt": 3
       }
     ],
-    "Norden": [
-      {
-        "tittel": "Finnish government MPs draw up \"Christmas gift money\" wish list",
-        "tekst": "A religious organisation that opposes women ministers is among the proposed beneficiaries this year.",
-        "utdypning": "",
-        "kilder": [
-          {
-            "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20261917?origin=rss"
-          },
-          {
-            "navn": "RÚV English",
-            "lenke": "https://www.ruv.is/english/2026-12-11-preschool-fee-hike-a-disappointing-christmas-gift-495718/"
-          }
-        ],
-        "antall_kilder": 2
-      },
-      {
-        "tittel": "RÚV English Radio - CIRCULAR CHRISTMAS AT THE NORDIC HOUSE",
-        "tekst": "Today on RÚV English, a great way to pick up some new-to-you festive gifts and decorations.",
-        "utdypning": "",
-        "kilder": [
-          {
-            "navn": "RÚV English",
-            "lenke": "https://www.ruv.is/english/2026-12-11-ruv-english-radio-circular-christmas-at-the-nordic-house-495714/"
-          }
-        ],
-        "antall_kilder": 1
-      },
-      {
-        "tittel": "Another serious vulnerability requires further security update",
-        "tekst": "Companies and institutions using Microsoft IIS web servers are exposed to another vulnerability similar to the one warned about earlier this week. CERT-IS (Computer Emergency Response Team - Iceland) has received reports of several security breaches.",
-        "utdypning": "",
-        "kilder": [
-          {
-            "navn": "RÚV English",
-            "lenke": "https://www.ruv.is/english/2026-12-11-another-serious-vulnerability-requires-further-security-update-495653/"
-          }
-        ],
-        "antall_kilder": 1
-      }
-    ],
+    "Norden": [],
     "Europa": [
       {
-        "tittel": "Ex-Catalan president renews independence call after returning to Spain from exile",
-        "tekst": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-        "utdypning": "",
+        "tittel": "Minst 13 døde i eksplosjon på serbisk sprengstoffabrikk",
+        "tekst": "Dødstallet har steget til 13 etter massive eksplosjoner ved en sprengstoffabrikk nær Beograd lørdag. Nærmere 1800 mennesker er skadet, og redningsarbeidet pågår fortsatt i ruinene.",
+        "utdypning": "Blant de omkomne er en brannmann, og to nye omkomne ble hentet ut søndag morgen. Det er erklært unntakstilstand og tre dagers landesorg fra søndag 13. desember. Tusenvis av beboere i nærområdet er evakuert, og myndighetene advarer mot fare for nye detonasjoner samt mulig forurenset drikkevann. Kriminaletterforskere undersøker årsaken, og fungerende forsvarsminister utelukker ikke sabotasje. Seismologer registrerte over ti detonasjoner i løpet av 15 minutter.",
         "kilder": [
           {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile"
+            "lenke": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13"
           },
           {
-            "navn": "DW",
-            "lenke": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-eu-2092-rdf"
+            "navn": "BBC",
+            "lenke": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
           }
         ],
-        "antall_kilder": 3
+        "antall_kilder": 2,
+        "vekt": 3
       },
       {
-        "tittel": "Belgian government collapses: King accepts PM's resignation after budget talks fail",
-        "tekst": "Belgium’s government has collapsed after Prime Minister Bart De Wever submitted his resignation to the King on Saturday, according to the Royal Palace. The move follows weeks of disagreements within the five-party coalition, particularly over the …",
-        "utdypning": "",
+        "tittel": "Trump ber Zelenskyj forhandle i Moskva",
+        "tekst": "USAs president Donald Trump hevder Vladimir Putin vil stanse eskaleringen av krigen i Ukraina. Trump har oppfordret president Volodymyr Zelenskyj til å reise til Moskva for fredsforhandlinger.",
+        "utdypning": "Oppfordringen kom under en spent telefonsamtale mellom lederne, ifølge Financial Times. Trumps uttalelser falt dagen etter at russiske angrep mot sivile busser krevde 25 menneskeliv. Trump fastholder likevel at den russiske presidenten vil stoppe videre eskalering.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      },
+      {
+        "tittel": "Belgias regjering går av etter budsjettkollaps",
+        "tekst": "Belgias statsminister Bart De Wever har levert sin avskjedssøknad etter at budsjettforhandlingene brøt sammen. Kong Philippe har godtatt søknaden og bedt regjeringen fungere som et forretningsministerium.",
+        "utdypning": "Avgangen markerer kollapsen for den belgiske fempartikoalisjonen etter uker med uenighet om nasjonalbudsjettet. Det har pågått forhandlinger i månedsvis før krisen toppet seg på lørdag. Det er foreløpig uklart om situasjonen vil føre til nyvalg eller dannelse av en ny regjering.",
         "kilder": [
           {
             "navn": "France 24",
             "lenke": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail"
           }
         ],
-        "antall_kilder": 1
-      },
-      {
-        "tittel": "Serbia: Massive blasts at explosives factory, hundreds wounded",
-        "tekst": "A state of emergency has been declared after a major explosion at an explosives factory near the town of Baric, in Serbia, on Saturday. The death toll currently stands at 11, including a firefighter, while around 1,600 people have been injured. …",
-        "utdypning": "",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/serbia-massive-blasts-at-explosives-factory-hundreds-wounded"
-          }
-        ],
-        "antall_kilder": 1
+        "antall_kilder": 1,
+        "vekt": 3
       }
     ],
     "Verden": [
       {
-        "tittel": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
-        "tekst": "PM Bart de Wever has stepped down over a budget impasse, tendering his government's resignation to King Philippe on Saturday. The king accepted and instructed the coalition government to continue conducting business.",
-        "utdypning": "",
+        "tittel": "Trump foreslår våpenhvile før G20-toppmøtet",
+        "tekst": "Før G20-toppmøtet i Miami har Donald Trump hatt samtaler med Vladimir Putin og Volodymyr Zelenskyj om våpenhvileforslag og fangeutveksling. Både Russland og Ukraina har signalisert støtte til en våpenhvile i julen og nyttåret.",
+        "utdypning": "Trump ønsker samtidig Russland velkommen til toppmøtet. President Zelenskyj oppfordrer på sin side allierte til ikke å overse Russlands fortsatte angrep mot Ukraina. Han minner også om at det var Russland som startet krigen.",
         "kilder": [
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/as-trump-welcomes-russia-to-g20-zelenskyy-appeals-to-ukraine-s-allies/a-80212564?maca=en-rss-en-all-1573-rdf"
           },
           {
             "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+            "lenke": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
           }
         ],
-        "antall_kilder": 2
+        "antall_kilder": 2,
+        "vekt": 3
       },
       {
-        "tittel": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
-        "tekst": "Indian Prime Minister Narendra Modi's visit to Canada signals an effort to reset ties between the two governments. But tensions remain after the 2023 killing of a Sikh separatist sparked security concerns in Canada.",
-        "utdypning": "",
-        "kilder": [
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "antall_kilder": 2
-      },
-      {
-        "tittel": "Senate passes funding bill to avert US government shutdown",
-        "tekst": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
-        "utdypning": "",
+        "tittel": "Canada og India enige om frihandelsavtale",
+        "tekst": "Canada og India har fullført forhandlingene om en handelsavtale som kutter eller fjerner toll på 95 prosent av handelen. Avtalen markerer en diplomatisk opptining mellom landene.",
+        "utdypning": "Indias statsminister Narendra Modi besøker Canada for første gang på over ti år. Forholdet mellom landene har vært preget av en diplomatisk krise etter drapet på en sikh-separatist i Canada i 2023. Canadas statsminister Mark Carney og Modi valgte imidlertid å prioritere handelsbånd foran vanskelige bilaterale stridsspørsmål da enigheten ble kunngjort.",
         "kilder": [
           {
             "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+            "lenke": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
           },
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 2
+        "antall_kilder": 2,
+        "vekt": 3
       }
     ]
   },
   "folg_med": [],
   "senere": [],
-  "modus": "regler",
-  "modell": ""
+  "modus": "ai",
+  "modell": "gemini-3.8-flash"
 }

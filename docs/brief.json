@@ -1,29 +1,29 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Nettleien kan stige med inntil 70 prosent de neste åtte årene på grunn av store investeringer i strømnettet.",
+      "tekst": "SSB melder tirsdag at Norges første rentekutt trolig ikke kommer før til høsten 2027.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/tromsogfinnmark/rme-varsler-kraftig-hopp-i-nettleien-1.18095956"
+          "lenke": "https://www.nrk.no/nyheter/ssb_-ingen-rentekutt-for-neste-host-1.18096637"
         }
       ]
     },
     {
-      "tekst": "Norge skal formidle Ukrainas sak og standpunkter under det kommende G20-toppmøtet, ifølge president Volodymyr Zelenskyj.",
+      "tekst": "Vladimir Putin benektet under et G20-møte at Russland har gjennomført en invasjon av Ukraina.",
       "kilder": [
         {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/nyheter/zelenskyj_-norge-blir-ukrainas-taleror-pa-g20-toppmotet-1.18096461"
+          "navn": "France 24",
+          "lenke": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20"
         }
       ]
     },
     {
-      "tekst": "Donald Trump presser på for forhandlinger mellom Ukraina og Russland i forkant av G20-toppmøtet i Miami.",
+      "tekst": "Russiske styrker har bekreftet at de vil innføre tre våpenhviler i forbindelse med julen og nyttår.",
       "kilder": [
         {
-          "navn": "DW World",
-          "lenke": "https://www.dw.com/en/as-trump-welcomes-russia-to-g20-zelenskyy-appeals-to-ukraine-s-allies/a-80212564?maca=en-rss-en-all-1573-rdf"
+          "navn": "BBC",
+          "lenke": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
@@ -31,127 +31,145 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Varsler kraftig hopp i nettleien",
-        "tekst": "Både husholdninger og næringsliv må forberede seg på kraftig økning i nettleien framover. Prisene kan stige med opptil 70 prosent i løpet av åtte år.",
-        "utdypning": "Den varslede prisøkningen skyldes store investeringer i strømnettet. Både vanlige forbrukere og bedrifter vil bli berørt dersom kostnadene stiger som anslått. Totalt er det ventet at nettleien kan øke med 70 prosent over en åtteårsperiode.",
+        "tittel": "SSB: Ingen rentekutt før neste høst",
+        "tekst": "Statistisk sentralbyrå venter at det første rentekuttet ikke kommer før høsten 2027.",
+        "utdypning": "Det kommer fram av konjunkturtendensene som Statistisk sentralbyrå (SSB) la fram tirsdag morgen. Med utsikter til lavere prisvekst er rentetoppen trolig nådd, men det første kuttet ventes først når prisveksten har avtatt en god del. Norges Bank satte opp styringsrenta i mai og september i år til 4,5 prosent. Ifølge prognosene kuttes renten fire ganger i løpet av 2027 og 2028, noe som vil ta styringsrenten ned til 3,5 prosent.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/tromsogfinnmark/rme-varsler-kraftig-hopp-i-nettleien-1.18095956"
+            "lenke": "https://www.nrk.no/nyheter/ssb_-ingen-rentekutt-for-neste-host-1.18096637"
           }
         ],
         "antall_kilder": 1,
         "vekt": 5
-      },
+      }
+    ],
+    "Skandinavia": [
       {
-        "tittel": "Norge blir Ukrainas talerør på G20",
-        "tekst": "Ukraina er ikke invitert til det kommende G20-toppmøtet i Florida, men Norge skal fremføre landets synspunkter. Det opplyser president Volodymyr Zelenskyj etter en telefonsamtale med statsminister Jonas Gahr Støre.",
-        "utdypning": "Zelenskyj opplyser på X at han og Støre har koordinert seg i forkant av toppmøtet etter en uke med nesten konstante russiske angrep. Siden Norge vil være representert der, skal de ukrainske standpunktene fremføres med tyngde. Zelenskyj takker for støtten og fremhever at landene deler et felles mål om større sikkerhet.",
+        "tittel": "V-leder stiller krav om elpriser",
+        "tekst": "Vänsterpartiets leder Nooshi Dadgostar krever at regjeringen bruker unntaksregler for å senke elprisene.",
+        "utdypning": "V-lederen stiler tre krav til regjeringen for å senke elprisene i forkant av sitt møte med energiministern. Dadgostar oppfordrer regjeringen til å bruke unntaksregler og kaller situasjonen for fullstendig ohållbar.",
         "kilder": [
           {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/zelenskyj_-norge-blir-ukrainas-taleror-pa-g20-toppmotet-1.18096461"
+            "navn": "SVT",
+            "lenke": "https://www.svt.se/nyheter/inrikes/v-ledarens-krav-infor-motet-med-ministern-helt-ohallbart"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      }
+    ],
+    "Norden": [
+      {
+        "tittel": "Inflasjonen i Finland stiger til 3,2 prosent",
+        "tekst": "Finlands inflasjonsrate økte i november, drevet av høyere priser på drivstoff og boliglånsrenter.",
+        "utdypning": "Økningen ble hovedsakelig drevet av høyere priser for bensin, diesel og økte rentekostnader på boliglån.",
+        "kilder": [
+          {
+            "navn": "Yle News",
+            "lenke": "https://yle.fi/a/74-20262313?origin=rss"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      },
+      {
+        "tittel": "Flere finske selskaper opplever forsøk på sanksjonsomgåelse",
+        "tekst": "En ny undersøkelse viser at hver femte finske bedrift har møtt forsøk på omgåelse av Russland-sanksjonene.",
+        "utdypning": "Sanksjonsomgåelsen kan blant annet inkludere frakt av varer med dobbeltbruk til Russland.",
+        "kilder": [
+          {
+            "navn": "Yle News",
+            "lenke": "https://yle.fi/a/74-20262312?origin=rss"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      }
+    ],
+    "Europa": [
+      {
+        "tittel": "Putin avviser invasjon av Ukraina under G20-møte",
+        "tekst": "Vladimir Putin hevdet på et G20-møte at Russlands krig handler om selvbestemmelse, ikke en invasjon.",
+        "utdypning": "President Vladimir Putin insisterte mandag på et G20-møte vertskap av USAs president Donald Trump at Russland ikke invaderte Ukraina. Via videolenke til toppmøtet i Doral i Florida sa Putin at den nesten fem år lange krigen handler om selvbestemmelse. Han uttalte at det handler om behovet for å respektere folks legitime rettigheter til å utøve selvbestemmelse, med henvisning til den russisktalende befolkningen.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20"
           },
           {
-            "navn": "DR",
-            "lenke": "https://www.dr.dk/nyheder/seneste/zelenskyj-norge-vil-tale-ukraines-sag-til-g20-topmoede"
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "antall_kilder": 2,
+        "vekt": 5
+      },
+      {
+        "tittel": "Russland bekrefter jule- og nyttårsvåpenhviler",
+        "tekst": "De russiske væpnede styrkene lover våpenhvile i Ukraina i jule- og nyttårshelgene.",
+        "utdypning": "Russlands militære har sagt at de vil pause invasjonen av Ukraina under jule- og nyttårshelgene. Moskvas felttog nærmer seg sitt femte år uten noen ende i sikte. Samtidig slapp FN tall som viser at antall drepte og sårede sivile på ukrainsk-kontrollert territorium har steget med 76 prosent sammenlignet med samme periode i fjor.",
+        "kilder": [
+          {
+            "navn": "BBC",
+            "lenke": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 3,
+        "vekt": 5
+      },
+      {
+        "tittel": "Storbritannia anklager Russland for cyberangrep mot energisektoren",
+        "tekst": "Britiske myndigheter knytter et tidligere cyberangrep mot energisektoren til en russisk enhet.",
+        "utdypning": "Britisk politisk ledelse anklaget mandag Russland for å ha stelt i stand et cyberangrep rettet mot landets energisektor i juni. Statsministeren uttalte at russisk aggresjon ikke stopper ved Ukrainas grenser. Storbritannia har innført sanksjoner i forkant av et G20-møte.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 2,
         "vekt": 4
       }
     ],
-    "Skandinavia": [
-      {
-        "tittel": "Spekulasjoner om sabotasje etter fabrikkbrann i Serbia",
-        "tekst": "New York Times melder at serbisk krigsmateriell har blitt videresolgt til Ukraina i flere år. Dette har utløst internasjonale spekulasjoner om at helgens eksplosjoner i Serbia kan være russisk sabotasje.",
-        "utdypning": "Fanny Wallberg ved Centrum för Östeuropastudier påpeker at det ville fått svært store politiske konsekvenser dersom sabotasje bekreftes. Det foreligger så langt ingen bevis for at eksplosjonene skyldes russisk innblanding. Eksplosjonene rammet en serbisk våpenfabrikk lørdag.",
-        "kilder": [
-          {
-            "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/utrikes/nyt-serbisk-krigsmateriel-har-salts-vidare-till-ukraina"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      }
-    ],
-    "Norden": [],
-    "Europa": [
-      {
-        "tittel": "Minst 13 døde i eksplosjon på serbisk sprengstoffabrikk",
-        "tekst": "Dødstallet har steget til 13 etter massive eksplosjoner ved en sprengstoffabrikk nær Beograd lørdag. Nærmere 1800 mennesker er skadet, og redningsarbeidet pågår fortsatt i ruinene.",
-        "utdypning": "Blant de omkomne er en brannmann, og to nye omkomne ble hentet ut søndag morgen. Det er erklært unntakstilstand og tre dagers landesorg fra søndag 13. desember. Tusenvis av beboere i nærområdet er evakuert, og myndighetene advarer mot fare for nye detonasjoner samt mulig forurenset drikkevann. Kriminaletterforskere undersøker årsaken, og fungerende forsvarsminister utelukker ikke sabotasje. Seismologer registrerte over ti detonasjoner i løpet av 15 minutter.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13"
-          },
-          {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 3
-      },
-      {
-        "tittel": "Trump ber Zelenskyj forhandle i Moskva",
-        "tekst": "USAs president Donald Trump hevder Vladimir Putin vil stanse eskaleringen av krigen i Ukraina. Trump har oppfordret president Volodymyr Zelenskyj til å reise til Moskva for fredsforhandlinger.",
-        "utdypning": "Oppfordringen kom under en spent telefonsamtale mellom lederne, ifølge Financial Times. Trumps uttalelser falt dagen etter at russiske angrep mot sivile busser krevde 25 menneskeliv. Trump fastholder likevel at den russiske presidenten vil stoppe videre eskalering.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      },
-      {
-        "tittel": "Belgias regjering går av etter budsjettkollaps",
-        "tekst": "Belgias statsminister Bart De Wever har levert sin avskjedssøknad etter at budsjettforhandlingene brøt sammen. Kong Philippe har godtatt søknaden og bedt regjeringen fungere som et forretningsministerium.",
-        "utdypning": "Avgangen markerer kollapsen for den belgiske fempartikoalisjonen etter uker med uenighet om nasjonalbudsjettet. Det har pågått forhandlinger i månedsvis før krisen toppet seg på lørdag. Det er foreløpig uklart om situasjonen vil føre til nyvalg eller dannelse av en ny regjering.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      }
-    ],
     "Verden": [
       {
-        "tittel": "Trump foreslår våpenhvile før G20-toppmøtet",
-        "tekst": "Før G20-toppmøtet i Miami har Donald Trump hatt samtaler med Vladimir Putin og Volodymyr Zelenskyj om våpenhvileforslag og fangeutveksling. Både Russland og Ukraina har signalisert støtte til en våpenhvile i julen og nyttåret.",
-        "utdypning": "Trump ønsker samtidig Russland velkommen til toppmøtet. President Zelenskyj oppfordrer på sin side allierte til ikke å overse Russlands fortsatte angrep mot Ukraina. Han minner også om at det var Russland som startet krigen.",
+        "tittel": "Trump åpner G20-toppmøtet",
+        "tekst": "USAs president Donald Trump tok imot G20-toppmøtet og tok til orde for fredsavtaler i Iran og Ukraina.",
+        "utdypning": "Under åpningen av G20-toppmøtet i Miami sa USAs president Donald Trump at han ønsker å se fredsavtaler for både Iran og Ukraina fullført. Russlands Vladimir Putin meldte samtidig at Moskva var klar til å samarbeide med USA og Europa.",
         "kilder": [
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/as-trump-welcomes-russia-to-g20-zelenskyy-appeals-to-ukraine-s-allies/a-80212564?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+            "lenke": "https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 2,
+        "antall_kilder": 1,
         "vekt": 3
       },
       {
-        "tittel": "Canada og India enige om frihandelsavtale",
-        "tekst": "Canada og India har fullført forhandlingene om en handelsavtale som kutter eller fjerner toll på 95 prosent av handelen. Avtalen markerer en diplomatisk opptining mellom landene.",
-        "utdypning": "Indias statsminister Narendra Modi besøker Canada for første gang på over ti år. Forholdet mellom landene har vært preget av en diplomatisk krise etter drapet på en sikh-separatist i Canada i 2023. Canadas statsminister Mark Carney og Modi valgte imidlertid å prioritere handelsbånd foran vanskelige bilaterale stridsspørsmål da enigheten ble kunngjort.",
+        "tittel": "Nigeria nest mest dødelige konfliktsone",
+        "tekst": "En ny rapport viser at Nigeria opplever over 15 000 konfliktdødsfall, kun slått av Ukraina.",
+        "utdypning": "Landet står overfor flere sikkerhetskriser samtidig, fra islamistiske opprør til massakrer og kidnappinger. Voldsnivået vekker også bekymring foran landets presidentvalg i januar 2027.",
         "kilder": [
           {
             "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
+            "lenke": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss"
           },
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/nigeria-records-over-15-000-conflict-deaths-only-ukraine-more/a-80218668?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 2,
@@ -162,5 +180,5 @@
   "folg_med": [],
   "senere": [],
   "modus": "ai",
-  "modell": "gemini-3.8-flash"
+  "modell": "gemini-3.5-flash-lite"
 }

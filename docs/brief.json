@@ -1,29 +1,29 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "SSB melder tirsdag at Norges første rentekutt trolig ikke kommer før til høsten 2027.",
-      "kilder": [
-        {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/nyheter/ssb_-ingen-rentekutt-for-neste-host-1.18096637"
-        }
-      ]
-    },
-    {
-      "tekst": "Vladimir Putin benektet under et G20-møte at Russland har gjennomført en invasjon av Ukraina.",
-      "kilder": [
-        {
-          "navn": "France 24",
-          "lenke": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20"
-        }
-      ]
-    },
-    {
-      "tekst": "Russiske styrker har bekreftet at de vil innføre tre våpenhviler i forbindelse med julen og nyttår.",
+      "tekst": "Russland og Ukraina har gjennomført en omfattende fangeutveksling med 500 krigsfanger på hver side.",
       "kilder": [
         {
           "navn": "BBC",
-          "lenke": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+          "lenke": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "tekst": "EU har godkjent Teslas programvare for assistert kjøring for bruk i medlemslandene.",
+      "kilder": [
+        {
+          "navn": "France 24",
+          "lenke": "https://www.france24.com/en/europe/20261215-tesla-surges-forward-in-ev-battle-as-its-assisted-driving-system-wins-eu-approval"
+        }
+      ]
+    },
+    {
+      "tekst": "Danmark opplever onsdag de billigste strømprisene på en måned.",
+      "kilder": [
+        {
+          "navn": "DR",
+          "lenke": "https://www.dr.dk/nyheder/seneste/onsdag-faar-vi-den-billigste-stroem-i-en-maaned"
         }
       ]
     }
@@ -31,28 +31,54 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "SSB: Ingen rentekutt før neste høst",
-        "tekst": "Statistisk sentralbyrå venter at det første rentekuttet ikke kommer før høsten 2027.",
-        "utdypning": "Det kommer fram av konjunkturtendensene som Statistisk sentralbyrå (SSB) la fram tirsdag morgen. Med utsikter til lavere prisvekst er rentetoppen trolig nådd, men det første kuttet ventes først når prisveksten har avtatt en god del. Norges Bank satte opp styringsrenta i mai og september i år til 4,5 prosent. Ifølge prognosene kuttes renten fire ganger i løpet av 2027 og 2028, noe som vil ta styringsrenten ned til 3,5 prosent.",
+        "tittel": "Nye retningslinjer for ME-behandling",
+        "tekst": "Etter langvarig uenighet blant leger har det kommet nye svar på hvordan ME skal behandles.",
+        "utdypning": "Bjørnar har levd på åtte kvadratmeter og mest i mørket de siste 25 årene mens leger har kranglet. Nå foreligger det svar på hvordan sykdommen skal behandles.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/ssb_-ingen-rentekutt-for-neste-host-1.18096637"
+            "lenke": "https://www.nrk.no/trondelag/xl/kampen-om-me_-nye-retningslinjer-avgjor-hvordan-behandle-postinfeksios-utmattelse-og-me_cfs-1.18031348"
           }
         ],
         "antall_kilder": 1,
-        "vekt": 5
+        "vekt": 3
       }
     ],
     "Skandinavia": [
       {
-        "tittel": "V-leder stiller krav om elpriser",
-        "tekst": "Vänsterpartiets leder Nooshi Dadgostar krever at regjeringen bruker unntaksregler for å senke elprisene.",
-        "utdypning": "V-lederen stiler tre krav til regjeringen for å senke elprisene i forkant av sitt møte med energiministern. Dadgostar oppfordrer regjeringen til å bruke unntaksregler og kaller situasjonen for fullstendig ohållbar.",
+        "tittel": "Lavere strømpriser i Danmark",
+        "tekst": "Onsdag får Danmark den billigste strømmen på en måned.",
+        "utdypning": "Ifølge Danmarks Radio (DR) faller strømprisene markant onsdag, slik at forbrukerne får den laveste prisen på én måned.",
+        "kilder": [
+          {
+            "navn": "DR",
+            "lenke": "https://www.dr.dk/nyheder/seneste/onsdag-faar-vi-den-billigste-stroem-i-en-maaned"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      },
+      {
+        "tittel": "Svensk regjering ser på strømforslag fra Vänsterpartiet",
+        "tekst": "Energiminister Carl-Oskar Bohlin vil vurdere Vänsterpartiets krav for å få ned strømprisene.",
+        "utdypning": "V har stilt tre krav til regjeringen for å senke elprisene. Etter et møte med V-lederen Nooshi Dadgostar på tirsdag uttalte energiminister Carl-Oskar Bohlin (M) at det er verdt å sjekke ut konstruktive idéer i botten.",
         "kilder": [
           {
             "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/inrikes/v-ledarens-krav-infor-motet-med-ministern-helt-ohallbart"
+            "lenke": "https://www.svt.se/nyheter/inrikes/efter-elprismotet-mellan-dadgostar-v-och-bohlin-m-konstruktiva-forslag"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      },
+      {
+        "tittel": "Svakt opinionsstöd kan rädda C-ledningen",
+        "tekst": "Centerpartiets svake meningsmålinger gjør at et ekstravalg utelukkes, noe som kan sikre ledelsen.",
+        "utdypning": "Når den politiske høsten summeres, er Centerpartiet den store taperen på meningsmålingene med støtte under riksdagsspärren. Et ekstravalg er ikke attraktivt for partiet, og derfor kan de svake målingene paradoksalt nok være redningen for partiledelsen og Elisabeth Thand Ringqvist.",
+        "kilder": [
+          {
+            "navn": "SVT",
+            "lenke": "https://www.svt.se/nyheter/inrikes/svagt-opinionsstod-kan-vara-raddningen-for-partiledningen-i-c"
           }
         ],
         "antall_kilder": 1,
@@ -61,26 +87,13 @@
     ],
     "Norden": [
       {
-        "tittel": "Inflasjonen i Finland stiger til 3,2 prosent",
-        "tekst": "Finlands inflasjonsrate økte i november, drevet av høyere priser på drivstoff og boliglånsrenter.",
-        "utdypning": "Økningen ble hovedsakelig drevet av høyere priser for bensin, diesel og økte rentekostnader på boliglån.",
+        "tittel": "Finsk ulikhet på 30-årshøyde",
+        "tekst": "Rapport viser at inntektsulikheten i Finland har nådd det høyeste nivået på 30 år.",
+        "utdypning": "Flere barn i Finland lever nå i lavinntektshusholdninger. Folkehelsemyndigheten THL knytter denne trenden til regjeringens innføring av innstrammingstiltak.",
         "kilder": [
           {
             "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20262313?origin=rss"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      },
-      {
-        "tittel": "Flere finske selskaper opplever forsøk på sanksjonsomgåelse",
-        "tekst": "En ny undersøkelse viser at hver femte finske bedrift har møtt forsøk på omgåelse av Russland-sanksjonene.",
-        "utdypning": "Sanksjonsomgåelsen kan blant annet inkludere frakt av varer med dobbeltbruk til Russland.",
-        "kilder": [
-          {
-            "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20262312?origin=rss"
+            "lenke": "https://yle.fi/a/74-20262459?origin=rss"
           }
         ],
         "antall_kilder": 1,
@@ -89,90 +102,91 @@
     ],
     "Europa": [
       {
-        "tittel": "Putin avviser invasjon av Ukraina under G20-møte",
-        "tekst": "Vladimir Putin hevdet på et G20-møte at Russlands krig handler om selvbestemmelse, ikke en invasjon.",
-        "utdypning": "President Vladimir Putin insisterte mandag på et G20-møte vertskap av USAs president Donald Trump at Russland ikke invaderte Ukraina. Via videolenke til toppmøtet i Doral i Florida sa Putin at den nesten fem år lange krigen handler om selvbestemmelse. Han uttalte at det handler om behovet for å respektere folks legitime rettigheter til å utøve selvbestemmelse, med henvisning til den russisktalende befolkningen.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20"
-          },
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 5
-      },
-      {
-        "tittel": "Russland bekrefter jule- og nyttårsvåpenhviler",
-        "tekst": "De russiske væpnede styrkene lover våpenhvile i Ukraina i jule- og nyttårshelgene.",
-        "utdypning": "Russlands militære har sagt at de vil pause invasjonen av Ukraina under jule- og nyttårshelgene. Moskvas felttog nærmer seg sitt femte år uten noen ende i sikte. Samtidig slapp FN tall som viser at antall drepte og sårede sivile på ukrainsk-kontrollert territorium har steget med 76 prosent sammenlignet med samme periode i fjor.",
+        "tittel": "Historisk stor fangeutveksling mellom Russland og Ukraina",
+        "tekst": "Russland og Ukraina har gjennomført sin største fangeutveksling noensinne med 500 fanger hver.",
+        "utdypning": "Den første delen av utvekslingen fant sted i Belarus på tirsdag etter at avtalen ble inngått i Abu Dhabi forrige måned. USAs president Donald Trump, som meglet frem avtalen, opplyste fredag at totalt rundt 1 702 fanger vil bli utvekslet av hver side denne uken. Begge lands myndigheter har bekreftet utvekslingen.",
         "kilder": [
           {
             "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+            "lenke": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
           },
           {
             "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 3,
-        "vekt": 5
-      },
-      {
-        "tittel": "Storbritannia anklager Russland for cyberangrep mot energisektoren",
-        "tekst": "Britiske myndigheter knytter et tidligere cyberangrep mot energisektoren til en russisk enhet.",
-        "utdypning": "Britisk politisk ledelse anklaget mandag Russland for å ha stelt i stand et cyberangrep rettet mot landets energisektor i juni. Statsministeren uttalte at russisk aggresjon ikke stopper ved Ukrainas grenser. Storbritannia har innført sanksjoner i forkant av et G20-møte.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says"
           }
         ],
         "antall_kilder": 2,
+        "vekt": 5
+      },
+      {
+        "tittel": "EU godkjenner Teslas assisterte kjøring",
+        "tekst": "Tesla har fått grønt lys fra EU-landene for sin programvare for assistert kjøring.",
+        "utdypning": "Programvaren kontrollerer styring og hastighet på veier, men krever at sjåføren følger med. Godkjenningen fjerner en stor hindring for Teslas utrulling i EU og deres kamp mot lokale og kinesiske elbilkonkurrenter, til tross for tidligere kritikk fra Tesla-sjef Elon Musk.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261215-tesla-surges-forward-in-ev-battle-as-its-assisted-driving-system-wins-eu-approval"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/eu-greenlights-assisted-driving-software-for-musk-s-tesla/a-80229749?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 2,
+        "vekt": 4
+      },
+      {
+        "tittel": "Zelenskyj åpner for å gå av om krigen stopper",
+        "tekst": "Ukrainas president sier han vil vike til side dersom Russland stanser krigen.",
+        "utdypning": "I et eksklusivt intervju med Reuters tirsdag sa Volodymyr Zelenskyj at han er villig til å frasi seg fremtidige valg dersom Russland avslutter krigen. Han avviste samtidig Vladimir Putins påstander om at det ukrainske regimet er illegitimt, og kalte det et påskudd for Moskva for å hale ut konflikten.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war"
+          }
+        ],
+        "antall_kilder": 1,
         "vekt": 4
       }
     ],
     "Verden": [
       {
-        "tittel": "Trump åpner G20-toppmøtet",
-        "tekst": "USAs president Donald Trump tok imot G20-toppmøtet og tok til orde for fredsavtaler i Iran og Ukraina.",
-        "utdypning": "Under åpningen av G20-toppmøtet i Miami sa USAs president Donald Trump at han ønsker å se fredsavtaler for både Iran og Ukraina fullført. Russlands Vladimir Putin meldte samtidig at Moskva var klar til å samarbeide med USA og Europa.",
+        "tittel": "Trump stiller spørsmål ved Zelenskyjs fredsvilje",
+        "tekst": "USAs president mener Russland fremstår mer interessert i en fredsavtale enn Ukraina.",
+        "utdypning": "Uttalelsen kom samtidig som Moskva og Kyiv gjennomførte sin største fangeutveksling siden invasjonen i 2022. USA har spilt en sentral rolle i meglingen av fangeutvekslingen.",
         "kilder": [
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/trump-questions-zelenskyy-s-interest-in-peace-deal-with-russia/live-80226795?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 1,
         "vekt": 3
       },
       {
-        "tittel": "Nigeria nest mest dødelige konfliktsone",
-        "tekst": "En ny rapport viser at Nigeria opplever over 15 000 konfliktdødsfall, kun slått av Ukraina.",
-        "utdypning": "Landet står overfor flere sikkerhetskriser samtidig, fra islamistiske opprør til massakrer og kidnappinger. Voldsnivået vekker også bekymring foran landets presidentvalg i januar 2027.",
+        "tittel": "G20-erklæring uten Ukraina-omtale",
+        "tekst": "Det hvite hus har lagt frem en 'Doral-erklæring' fra G20-møtet uten å nevne Ukraina.",
+        "utdypning": "Mens G20-toppmøtet i Miami går mot slutten, fokuserer erklæringen i stor grad på kunstig intelligens, omtalt i teksten som superintelligens.",
         "kilder": [
           {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/nigeria-records-over-15-000-conflict-deaths-only-ukraine-more/a-80218668?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 2,
+        "antall_kilder": 1,
+        "vekt": 3
+      },
+      {
+        "tittel": "Nye reaksjoner på Israels regjering",
+        "tekst": "Israels nye statsminister Eisenkot vekker både håp og reservasjoner i regionen.",
+        "utdypning": "Libanon og Syria vurderer fremtidsutsiktene med den nye regjeringen, mens Marokko har utnevnt sin første ambassadør. Samtidig møter Saudi-Arabia økende press fra USA for å normalisere forbindelsene.",
+        "kilder": [
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 1,
         "vekt": 3
       }
     ]

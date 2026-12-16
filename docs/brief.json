@@ -1,7 +1,7 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "tekst": "USA-meglede forhandlinger har resultert i tidenes største fangeutveksling mellom Ukraina og Russland i Belarus.",
       "kilder": [
         {
           "navn": "BBC",
@@ -10,44 +10,44 @@
       ]
     },
     {
-      "tekst": "Romania on the front line against Russian hybrid warfare",
+      "tekst": "Fire nepalesiske FN-soldater ble drept av israelsk artilleri som uforvarende traff en FN-stilling i sørlige Syria.",
       "kilder": [
         {
-          "navn": "France 24",
-          "lenke": "https://www.france24.com/en/tv-shows/focus/20261216-romania-on-the-front-line-against-russian-hybrid-warfare"
+          "navn": "BBC World",
+          "lenke": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "tekst": "Zelensky says he is ready to step down if Russia ends the war",
+      "tekst": "Flere partier i den svenske riksdagen ønsker å senke elskatten for å avlaste husholdningene.",
       "kilder": [
         {
-          "navn": "France 24",
-          "lenke": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war"
+          "navn": "SVT",
+          "lenke": "https://www.svt.se/nyheter/inrikes/majoritet-i-riksdagen-vill-sanka-elskatten-sd-vill-ga-hela-vagen"
         }
       ]
     }
   ],
   "saker": {
-    "Norge": [
-      {
-        "tittel": "Skal du ta fillers? Slik finn du ein trygg klinikk",
-        "tekst": "Det kan vere vanskeleg å vite korleis du kan finne seriøse klinikkar. Her er nokre råd som kan hjelpe deg med å velje rett.",
-        "utdypning": "",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyttig/skal-du-ta-fillers_-slik-finn-du-ein-trygg-klinikk-1.18091319"
-          }
-        ],
-        "antall_kilder": 1
-      }
-    ],
+    "Norge": [],
     "Skandinavia": [
       {
-        "tittel": "Politiet finder stjålne Nvidia-chips for over 1,4 milliarder kroner",
-        "tekst": "",
-        "utdypning": "",
+        "tittel": "Svensk flertall vil senke elskatten",
+        "tekst": "Seks av åtte partier i den svenske riksdagen opplyser at de ønsker å senke elskatten.",
+        "utdypning": "Sverigedemokraterna ønsker å gå hele veien og fjerne avgiften helt, slik at innbyggerne slipper å betale skatt for å varme opp husene sine. Socialdemokraterna og Centerpartiet stiller seg derimot mer tvilende til forslaget.",
+        "kilder": [
+          {
+            "navn": "SVT",
+            "lenke": "https://www.svt.se/nyheter/inrikes/majoritet-i-riksdagen-vill-sanka-elskatten-sd-vill-ga-hela-vagen"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      },
+      {
+        "tittel": "Beslagla stjålne Nvidia-brikker",
+        "tekst": "Dansk politi har funnet stjålne Nvidia-chips til en verdi av over 1,4 milliarder kroner.",
+        "utdypning": "Beslaget knytter seg til den globale kampen og forsyningskjedene rundt avanserte AI-brikker. USAs eksportkontroller forsøker å hindre at denne teknologien når land som Kina.",
         "kilder": [
           {
             "navn": "DR",
@@ -58,76 +58,56 @@
             "lenke": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 2
-      },
-      {
-        "tittel": "Strømmen er gået flere steder i hovedstadsområdet",
-        "tekst": "",
-        "utdypning": "",
-        "kilder": [
-          {
-            "navn": "DR",
-            "lenke": "https://www.dr.dk/nyheder/seneste/stroemmen-er-gaaet-flere-steder-i-hovedstadsomraadet"
-          }
-        ],
-        "antall_kilder": 1
-      },
-      {
-        "tittel": "TV4 Nyheterna klandras för bild på norska kungaparet",
-        "tekst": "Mediernas etiknämnd, MEN, klandrar TV4 Nyheterna för att ha brutit mot god publicistisk sed för att ha publicerat en till synes smygtagen bild på norska drottning Mette-Marit på sjukhus.",
-        "utdypning": "",
-        "kilder": [
-          {
-            "navn": "SVT",
-            "lenke": "https://www.svt.se/kultur/tv4-nyheterna-klandras-for-bild-pa-norska-kungaparet"
-          }
-        ],
-        "antall_kilder": 1
+        "antall_kilder": 2,
+        "vekt": 3
       }
     ],
     "Norden": [
       {
-        "tittel": "Welcomes postponement of infrastructure levy",
-        "tekst": "The Minister of Industries welcomes the decision by the Industrial Affairs Committee to postpone the introduction of the infrastructure levy. The Minister of Finance says there is scope in the budget to offset the loss of revenue.",
-        "utdypning": "",
+        "tittel": "Utsatt infrastrukturavgift på Island",
+        "tekst": "Islands industri- og finansministre kommenterer beslutningen om å utsette innføringen av infrastrukturavgiften.",
+        "utdypning": "Industrikomiteen har vedtatt å utsette innføringen av avgiften. Finansministeren opplyser at det finnes rom i statsbudsjettet til å dekke opp for det manglende inntektskuttet, til tross for at kommunene har truet med søksmål.",
         "kilder": [
           {
             "navn": "RÚV English",
             "lenke": "https://www.ruv.is/english/2026-12-16-welcomes-postponement-of-infrastructure-levy-496149/"
           }
         ],
-        "antall_kilder": 1
+        "antall_kilder": 1,
+        "vekt": 3
       },
       {
-        "tittel": "Municipal leaders plan legal action if no nature pass climbdown, claiming EEA breach",
-        "tekst": "The council chairs of four municipalities in South Iceland intend to take legal action against the Icelandic state if the tourism infrastructure levy goes ahead.",
-        "utdypning": "",
+        "tittel": "Stubb deltar på G20-møte i USA",
+        "tekst": "Finlands president Alexander Stubb deltar på et G20-møte i Florida på invitasjon fra USAs president Donald Trump.",
+        "utdypning": "Stubb uttalte til amerikanske medier at situasjonen i Ukraina står sterkt, og at Russland lider enorme tap i krigføringen.",
         "kilder": [
           {
-            "navn": "RÚV English",
-            "lenke": "https://www.ruv.is/english/2026-12-16-municipal-leaders-plan-legal-action-if-no-nature-pass-climbdown-claiming-eea-breach-496156/"
+            "navn": "Yle News",
+            "lenke": "https://yle.fi/a/74-20262399?origin=rss"
           }
         ],
-        "antall_kilder": 1
+        "antall_kilder": 1,
+        "vekt": 3
       },
       {
-        "tittel": "It's a man's world? Finland decides against legally protecting gender-neutral job titles",
-        "tekst": "Finland's parliament has approved the EU's pay transparency rules, but the government dropped a requirement to make the use of gender-neutral titles a legal obligation.",
-        "utdypning": "",
+        "tittel": "Finland dropper kjønnsnøytrale titler i lovsform",
+        "tekst": "Finlands parlament har godkjent EUs regler om lønnstransparens, men dropper krav om kjønnsnøytrale jobbtitler.",
+        "utdypning": "Regjeringen valgte å fjerne kravet om å gjøre bruken av kjønnsnøytrale titler til en rettslig forpliktelse, til tross for at de godtok EUs øvrige rammeverk for lønnstransparens.",
         "kilder": [
           {
             "navn": "Yle News",
             "lenke": "https://yle.fi/a/74-20262735?origin=rss"
           }
         ],
-        "antall_kilder": 1
+        "antall_kilder": 1,
+        "vekt": 3
       }
     ],
     "Europa": [
       {
-        "tittel": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-        "tekst": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-        "utdypning": "",
+        "tittel": "Historisk stor fangeutveksling mellom Ukraina og Russland",
+        "tekst": "Over 2000 krigsfanger har blitt utvekslet mellom Ukraina og Russland i Belarus i en avtale meglet av USA.",
+        "utdypning": "Både Ukraina og Russland bekreftet at hver side utvekslet 500 fanger i første omgang, mens USAs president Donald Trump opplyste at rundt 1702 fanger totalt skal ha blitt utvekslet av hver side denne uken. USAs utsendinger Kushner og Witkoff deltok i Belarus og hyllet utvekslingen som et gjennombrudd, selv om dødelige missilangrep understreker avstanden til fred.",
         "kilder": [
           {
             "navn": "BBC",
@@ -142,87 +122,92 @@
             "lenke": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 3
+        "antall_kilder": 3,
+        "vekt": 5
       },
       {
-        "tittel": "Romania on the front line against Russian hybrid warfare",
-        "tekst": "Sharing a 600-kilometre border with Ukraine, Romania is particularly vulnerable to Russia's hybrid war. As host to 3,500 NATO troops, and with the largest NATO base in Europe under construction near the Black Sea, it occupies a vital strategic …",
-        "utdypning": "",
+        "tittel": "Romania i frontlinjen mot russisk hybridkrig",
+        "tekst": "Romania deler en 600 kilometer lang grense med Ukraina og spiller en nøkkelrolle i Natos østflanke.",
+        "utdypning": "Landet huser 3500 Natosoldater, og en stor Natobase er under bygging ved Svartehavet. Bucuresti fungerer som et viktig vern mot russisk hybridkrigføring, som omfatter alt fra droner i luftrommet til sabotasje og desinformasjonskampanjer.",
         "kilder": [
           {
             "navn": "France 24",
             "lenke": "https://www.france24.com/en/tv-shows/focus/20261216-romania-on-the-front-line-against-russian-hybrid-warfare"
           }
         ],
-        "antall_kilder": 1
+        "antall_kilder": 1,
+        "vekt": 4
       },
       {
-        "tittel": "Zelensky says he is ready to step down if Russia ends the war",
-        "tekst": "Ukraine's President Volodymyr ​Zelensky in an exclusive interview with Reuters on Tuesday said that ​he would be willing to step aside and forgo future ​elections ‌if Russia ⁠agrees to stop its war. Zelensky also ⁠rejected Russian President Vladimir …",
-        "utdypning": "",
+        "tittel": "Zelenskyj sier han kan gå av hvis krigen stopper",
+        "tekst": "Ukrainas president Volodymyr Zelenskyj sier han er villig til å frasi seg fremtidige valg dersom Russland stanser krigen.",
+        "utdypning": "I et eksklusivt intervju med Reuters avviste Zelenskyj samtidig Russlands president Vladimir Putins påstander om at den ukrainske regjeringen er illegitim, og kaller det et påskudd for å forlenge konflikten.",
         "kilder": [
           {
             "navn": "France 24",
             "lenke": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war"
           }
         ],
-        "antall_kilder": 1
+        "antall_kilder": 1,
+        "vekt": 3
       }
     ],
     "Verden": [
       {
-        "tittel": "Trump questions Zelenskyy's interest in peace deal with Russia",
-        "tekst": "US President Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Moscow and Kyiv held their biggest prisoner swap since the full-scale invasion in 2022.",
-        "utdypning": "",
+        "tittel": "FN-soldater drept av israelsk artilleri i Syria",
+        "tekst": "Fire nepalesiske FN-soldater ble drept da israelsk artilleri rammet en FN-stilling i Golanhøydene.",
+        "utdypning": "Det israelske militæret bekreftet hendelsen og uttrykte beklagelse over det de kaller et utilsiktet treff som skyldtes artilleriild i det sørlige Syria. Syria har på sin side karakterisert angrepet som et åpenbart angrep.",
+        "kilder": [
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 2,
+        "vekt": 5
+      },
+      {
+        "tittel": "Fransk rettsavvisning for Marine Le Pen",
+        "tekst": "Franks høyesterett har avvist Marine Le Pens anke i en sak om underslag i Europaparlamentet.",
+        "utdypning": "Beslutningen er et alvorlig tilbakeslag for den ytre høyre-lederen og presidentkandidaten foran neste års valg. Le Pen forsøkte å få omgjort fjorlets dom knyttet til en skandale med fiktive jobber.",
         "kilder": [
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/trump-questions-zelenskyy-s-interest-in-peace-deal-with-russia/live-80226795?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 1
-      },
-      {
-        "tittel": "Iran: How war and poverty are militarizing classrooms",
-        "tekst": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.",
-        "utdypning": "",
-        "kilder": [
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 1
-      },
-      {
-        "tittel": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-        "tekst": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
-        "utdypning": "",
-        "kilder": [
+            "lenke": "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-rdf"
+          },
           {
             "navn": "BBC World",
             "lenke": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
           }
         ],
-        "antall_kilder": 1
+        "antall_kilder": 2,
+        "vekt": 3
+      },
+      {
+        "tittel": "Cuba løslater over 700 fanger før jul",
+        "tekst": "Cubat myndigheter gir presidentpardon til mer enn 700 fanger i forkant av julehøytiden.",
+        "utdypning": "Den cubanske regjeringen har ikke spesifisert hvorvidt politiske fanger er inkludert blant de som slippes fri tidlig. Opposisjonsmedier melder imidlertid at en liten håndfull politiske fanger så langt har blitt løslatt.",
+        "kilder": [
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "antall_kilder": 2,
+        "vekt": 3
       }
     ]
   },
-  "folg_med": [
-    {
-      "tid": "",
-      "kategori": "Rettsavgjørelse, fra nyhetene",
-      "hendelse": "Så upptäckte polisen knarkodlingen utanför Backe",
-      "hvorfor": "I dag börjar rättegången mot de män som misstänks för grovt narkotikabrott. Männen misstänks ha odlat cannabis på en fastighet mellan Backe och Junselse – en odling som polisen upptäckte av en slump.",
-      "kilder": [
-        {
-          "navn": "SVT",
-          "lenke": "https://www.svt.se/nyheter/lokalt/jamtland/sa-upptackte-polisen-knarkodlingen-utanfor-backe"
-        }
-      ]
-    }
-  ],
+  "folg_med": [],
   "senere": [],
-  "modus": "regler",
-  "modell": ""
+  "modus": "ai",
+  "modell": "gemini-3.5-flash-lite"
 }

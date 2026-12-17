@@ -1,40 +1,54 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "EU og India har signert en omfattende handelsavtale som regulerer frihandel for rundt to milliarder mennesker.",
+      "tekst": "EU har ilagt TikTok en kjempemilliardbot på om lag 20 milliarder kroner for brudd på regelverket for digitale tjenester.",
       "kilder": [
         {
-          "navn": "BBC",
-          "lenke": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/nyheter/tiktok-ilagt-milliardbot-av-eu-1.18097376"
         }
       ]
     },
     {
-      "tekst": "Ukraina og Russland har gjennomført sin største fåreveksling siden fullskalainvasjonen med over 2000 fanger involvert.",
+      "tekst": "Den europeiske sentralbanken hever styringsrentene for tredje gang i 2026 som følge av økt energiprisinflasjon knyttet til Iran-konflikten.",
       "kilder": [
         {
-          "navn": "BBC",
-          "lenke": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+          "navn": "DW",
+          "lenke": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-eu-2092-rdf"
         }
       ]
     },
     {
-      "tekst": "USAs president Donald Trump har møtt kritikk fra ukrainske og europeiske ledere etter uttalelser om fredsforhandlinger.",
+      "tekst": "Svenske energiselskap krever akutte politiske tiltak for å håndtere situasjonen i stridssonen SE4, samtidig som Danmark følger ECBs rentenoppgang.",
       "kilder": [
         {
-          "navn": "BBC",
-          "lenke": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+          "navn": "SVT",
+          "lenke": "https://www.svt.se/nyheter/lokalt/skane/33-energibolag-i-sodra-sverige-i-gemensamt-elprisupprop"
         }
       ]
     }
   ],
   "saker": {
-    "Norge": [],
+    "Norge": [
+      {
+        "tittel": "TikTok ilagt milliardbot av EU",
+        "tekst": "EU-kommisjonen gir TikTok en bot på 1,91 milliarder euro for brudd på forordningen om digitale tjenester.",
+        "utdypning": "Boten tilsvarer om lag 20 milliarder kroner og begrunnes med at selskapet ikke har tatt tilstrekkelig hensyn til de skadelige virkningene av plattformens avhengighetsskapende design på mindreårige og sårbare voksne. Dette regnes som den største boten som er ilagt for brudd på DSA så langt. Tidligere har Google mottatt store bøter for brudd på EUs konkurranseregler. TikTok er nå pålagt å endre utformingen av tjenesten sin.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/nyheter/tiktok-ilagt-milliardbot-av-eu-1.18097376"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      }
+    ],
     "Skandinavia": [
       {
-        "tittel": "Svenske energiselskap krever tiltak for elpriser",
-        "tekst": "Direktørene for 33 energiselskaper i sørlige Sverige krever konkrete politiske tiltak på grunn av en uholdbar situasjon for strømprisene.",
-        "utdypning": "Vd:arna for de 33 energibolagen i sødra Sverige, SE4, har gått ihop i ett gemensamt elprisupprop. De peker på at situasjonen for både bedrifter og privatpersoner i elområde 4 er uholdbar og krever at politikerne handler.",
+        "tittel": "33 svenske energibolag krever politiske elprisgrep",
+        "tekst": "Vd:ne for 33 energiselskaper i sødra Sverige krever konkrete politiske tiltak på grunn av en ohållbar situasjon i elområde 4.",
+        "utdypning": "Lederne har gått sammen i et felles elprisopprop for å rette søkelyset mot de høye kostnadene for både bedrifter og privatpersoner i det sørlige Sverige. Situasjonen i elområde 4 beskrives som svært krevende. Samtidig viser andre rapporter til at regningen i Sverige til dels søkes lempet tilbake ved hjelp av flaskhalsinntekter, basert på et brev fra den danske EU-kommissæren Dan Jørgensen.",
         "kilder": [
           {
             "navn": "SVT",
@@ -42,15 +56,85 @@
           }
         ],
         "antall_kilder": 1,
+        "vekt": 4
+      },
+      {
+        "tittel": "Danmarks Nationalbank hever renten",
+        "tekst": "Danmarks Nationalbank følger Den europeiske sentralbanken (ECB) og skrur opp renten.",
+        "utdypning": "Hevingen kommer i kjølvannet av at ECB har hevet sine referanserenter for eurosonen for tredje gang i 2026. Årsaken oppgis å være et energipredget inflasjonstrykk som startet i mars i forbindelse med konflikten mellom Iran og USA. Danmarks pengepolitikk følger tradisjonelt ECB tett for å fastholde fastkurskutsen mot euroen.",
+        "kilder": [
+          {
+            "navn": "DR",
+            "lenke": "https://www.dr.dk/nyheder/seneste/nationalbanken-foelger-ecb-og-haever-renten-3"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      }
+    ],
+    "Norden": [
+      {
+        "tittel": "Islandske inflasjonsprognoser peker mot 3,5 prosent",
+        "tekst": "Landsbankinns sjeføkonom anslår at betingelsene ligger til rette for at inflasjonen faller til 3,5 prosent innen utgangen av 2027.",
+        "utdypning": "Optimismen møtes likevel med bekymring fra reiselivsnæringen, som advarer mot foreslåtte statlige avgiftsøkninger. Samtidig henger vedtaket om juleferie i Alþingi sammen med uenigheter rundt den foreslåtte natur- og infrastrukturoppkrevingen.",
+        "kilder": [
+          {
+            "navn": "RÚV English",
+            "lenke": "https://www.ruv.is/english/2026-12-17-inflation-forecast-to-fall-to-35-by-end-of-2027-496226/"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      },
+      {
+        "tittel": "Dansk etterretning advarer om økt spenning i Østersjøen",
+        "tekst": "En ny dansk rapport slår fast at Russland vil fortsette å utgjøre en trussel selv om krigen i Ukraina tar slutt.",
+        "utdypning": "Rapporten advarer mot varige spenningsnivåer i Østersjøregionen. Den danske vurderingen legger til grunn at sikkerhetssituasjonen i nordområdene og nærområdene krever permanent årvåkenhet fra de nordiske landene og NATO.",
+        "kilder": [
+          {
+            "navn": "Yle News",
+            "lenke": "https://yle.fi/a/74-20263003?origin=rss"
+          }
+        ],
+        "antall_kilder": 1,
         "vekt": 3
       }
     ],
-    "Norden": [],
     "Europa": [
       {
-        "tittel": "EU og India signerer stor handelsavtale",
-        "tekst": "EU og India har inngått en landemerkeavtale om handel for å forme relasjoner i skyggen av globale tollkriger.",
-        "utdypning": "Avtalen ble signert av India og EU for å regulere frihandel blant om lag to milliarder mennesker, som utgjør omtrent 25 prosent av det globale BNP. Partene omtaler det som en av de største avtalene noensinne, og den kommer samtidig som USAs president Donald Trump endrer den globale handelen.",
+        "tittel": "ECB hever renten på nytt grunnet energiuro",
+        "tekst": "Den europeiske sentralbanken hever styringsrentene for eurosonen for tredje gang i 2026.",
+        "utdypning": "Beslutningen begrunnes med et alvorlig energisjokk som startet i mars i forbindelse med utbruddet av konflikten mellom Iran og USA. Prisøkningene på energi har gitt ny fart i inflasjonen i hele eurosonen. Dette presser opp rentene og har direkte ringvirkninger for den europeiske og nordiske økonomien.",
+        "kilder": [
+          {
+            "navn": "DW",
+            "lenke": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-eu-2092-rdf"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 5
+      },
+      {
+        "tittel": "Zelenskyj møter EU-topper i Brussel etter Trump-utspill",
+        "tekst": "Ukrainas president Volodymyr Zelenskyj krever fred i 2027 under møter med EU- og NATO-partnere i Brussel.",
+        "utdypning": "Besøket skjer etter et hardt ordskifte der Zelenskyj anklaget USAs president Donald Trump for å 'ta Russlands side' i krigen. Trump uttalte under G20-møtem i Miami at han mente Vladimir Putin ønsket en fredsavtale, men ikke Zelenskyj. Uttalelsen har vakt reaksjoner, og Frankrikes president Emmanuel Macron har rykket ut og støttet Ukraina med ord om at det er Ukraina, ikke Russland, som arbeider for fred.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261217-live-russian-strikes-batter-zaporizhzhia-target-southeastern-ukraine"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russia-s-side/live-80254829?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 2,
+        "vekt": 4
+      },
+      {
+        "tittel": "EU og India signerer omfattende handelsavtale",
+        "tekst": "EU og India har inngått en stor handelsavtale som regulerer frihandel for rundt 2 milliarder mennesker.",
+        "utdypning": "Avtalen dekker om lag 25 prosent av verdens samlede BNP og åpner markeder på tvers av grensene. Avtalen omtales som historisk og kommer i en tid der globale handelssystemer endres som følge av tollkonflikter og nye politiske realiteter i USA.",
         "kilder": [
           {
             "navn": "BBC",
@@ -62,48 +146,45 @@
           }
         ],
         "antall_kilder": 2,
-        "vekt": 4
-      },
+        "vekt": 3
+      }
+    ],
+    "Verden": [
       {
-        "tittel": "Nye uenigheter mellom USA og Europa om Ukraina",
-        "tekst": "Ukrainske og europeiske ledere reagerer kraftig etter at Donald Trump uttalte at Ukraina ikke ønsker en fredsavtale.",
-        "utdypning": "Under G20-toppmøtet i Miami sa USAs president Donald Trump at han trodde Russlands president Vladimir Putin ønsket en fredsavtale, men ikke Ukrainas president Volodymyr Zelenskyj. Zelenskyj avviste påstandene som «nonsens» og mente Trump tar Russias side. Frankrikes president Emmanuel Macron uttrykte støtte til Zelenskyj og understreket at det er Ukraina som søker fred.",
+        "tittel": "Kongressen overstyrer Trumps veto mot Epstein-filer",
+        "tekst": "Både Senatet og Representantenes hus har stemt ned Donald Trumps veto mot lovforslaget om å frigi flere dokumenter.",
+        "utdypning": "Avstemningen viser et bredt tverrpolitisk flertall i Kongressen mot presidenten, noe som blir sett på som et tydelig tegn på svekket innflytelse for Donald Trump i Washington. Loven krever offentliggjøring av ytterligere dokumenter knyttet til Jeffrey Epstein-saken.",
         "kilder": [
           {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/video/20261216-if-there-is-a-country-that-wants-peace-it-is-ukraine-macron-says-in-response-to-trump"
-          },
-          {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
           }
         ],
-        "antall_kilder": 3,
+        "antall_kilder": 2,
         "vekt": 3
       },
       {
-        "tittel": "Historisk fåreveksling mellom Ukraina og Russland",
-        "tekst": "Over 2000 krigsfanger ble utvekslet mellom Russland og Ukraina i Belarus i løpet av to dager.",
-        "utdypning": "Utvekslingen er den største av sitt slag siden krigen startet i 2022. USAs utsendinger, som besøkte Belarus, hyllet fangeutvekslingen som et gjennombrudd, selv om dødelige missilangrep samtidig understreker avstanden til en varig fred.",
+        "tittel": "Filippinenes visepresident stilt for riksrett og avsatt",
+        "tekst": "Senatets riksrettsdomstol i Filippinene har kjent Sara Duterte skyldig i uforklarlig formuesoppbygging.",
+        "utdypning": "Den 48 år gamle visepresidenten er dermed avsatt fra embetet med umiddelbar virkning. Kjennelsen innebærer også at hun er utelukket fra å stille som kandidat i det kommende presidentvalget.",
         "kilder": [
           {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
           },
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 2,
         "vekt": 3
       }
-    ],
-    "Verden": []
+    ]
   },
   "folg_med": [],
   "senere": [],

@@ -1,7 +1,16 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "USA-meglede forhandlinger har resultert i tidenes største fangeutveksling mellom Ukraina og Russland i Belarus.",
+      "tekst": "EU og India har signert en omfattende handelsavtale som regulerer frihandel for rundt to milliarder mennesker.",
+      "kilder": [
+        {
+          "navn": "BBC",
+          "lenke": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "tekst": "Ukraina og Russland har gjennomført sin største fåreveksling siden fullskalainvasjonen med over 2000 fanger involvert.",
       "kilder": [
         {
           "navn": "BBC",
@@ -10,20 +19,11 @@
       ]
     },
     {
-      "tekst": "Fire nepalesiske FN-soldater ble drept av israelsk artilleri som uforvarende traff en FN-stilling i sørlige Syria.",
+      "tekst": "USAs president Donald Trump har møtt kritikk fra ukrainske og europeiske ledere etter uttalelser om fredsforhandlinger.",
       "kilder": [
         {
-          "navn": "BBC World",
-          "lenke": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "tekst": "Flere partier i den svenske riksdagen ønsker å senke elskatten for å avlaste husholdningene.",
-      "kilder": [
-        {
-          "navn": "SVT",
-          "lenke": "https://www.svt.se/nyheter/inrikes/majoritet-i-riksdagen-vill-sanka-elskatten-sd-vill-ga-hela-vagen"
+          "navn": "BBC",
+          "lenke": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
@@ -32,179 +32,78 @@
     "Norge": [],
     "Skandinavia": [
       {
-        "tittel": "Svensk flertall vil senke elskatten",
-        "tekst": "Seks av åtte partier i den svenske riksdagen opplyser at de ønsker å senke elskatten.",
-        "utdypning": "Sverigedemokraterna ønsker å gå hele veien og fjerne avgiften helt, slik at innbyggerne slipper å betale skatt for å varme opp husene sine. Socialdemokraterna og Centerpartiet stiller seg derimot mer tvilende til forslaget.",
+        "tittel": "Svenske energiselskap krever tiltak for elpriser",
+        "tekst": "Direktørene for 33 energiselskaper i sørlige Sverige krever konkrete politiske tiltak på grunn av en uholdbar situasjon for strømprisene.",
+        "utdypning": "Vd:arna for de 33 energibolagen i sødra Sverige, SE4, har gått ihop i ett gemensamt elprisupprop. De peker på at situasjonen for både bedrifter og privatpersoner i elområde 4 er uholdbar og krever at politikerne handler.",
         "kilder": [
           {
             "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/inrikes/majoritet-i-riksdagen-vill-sanka-elskatten-sd-vill-ga-hela-vagen"
+            "lenke": "https://www.svt.se/nyheter/lokalt/skane/33-energibolag-i-sodra-sverige-i-gemensamt-elprisupprop"
           }
         ],
         "antall_kilder": 1,
-        "vekt": 4
-      },
+        "vekt": 3
+      }
+    ],
+    "Norden": [],
+    "Europa": [
       {
-        "tittel": "Beslagla stjålne Nvidia-brikker",
-        "tekst": "Dansk politi har funnet stjålne Nvidia-chips til en verdi av over 1,4 milliarder kroner.",
-        "utdypning": "Beslaget knytter seg til den globale kampen og forsyningskjedene rundt avanserte AI-brikker. USAs eksportkontroller forsøker å hindre at denne teknologien når land som Kina.",
+        "tittel": "EU og India signerer stor handelsavtale",
+        "tekst": "EU og India har inngått en landemerkeavtale om handel for å forme relasjoner i skyggen av globale tollkriger.",
+        "utdypning": "Avtalen ble signert av India og EU for å regulere frihandel blant om lag to milliarder mennesker, som utgjør omtrent 25 prosent av det globale BNP. Partene omtaler det som en av de største avtalene noensinne, og den kommer samtidig som USAs president Donald Trump endrer den globale handelen.",
         "kilder": [
           {
-            "navn": "DR",
-            "lenke": "https://www.dr.dk/nyheder/seneste/politiet-finder-stjaalne-nvidia-chips-over-1-4-milliarder-kroner"
+            "navn": "BBC",
+            "lenke": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
           },
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 2,
-        "vekt": 3
-      }
-    ],
-    "Norden": [
+        "vekt": 4
+      },
       {
-        "tittel": "Utsatt infrastrukturavgift på Island",
-        "tekst": "Islands industri- og finansministre kommenterer beslutningen om å utsette innføringen av infrastrukturavgiften.",
-        "utdypning": "Industrikomiteen har vedtatt å utsette innføringen av avgiften. Finansministeren opplyser at det finnes rom i statsbudsjettet til å dekke opp for det manglende inntektskuttet, til tross for at kommunene har truet med søksmål.",
+        "tittel": "Nye uenigheter mellom USA og Europa om Ukraina",
+        "tekst": "Ukrainske og europeiske ledere reagerer kraftig etter at Donald Trump uttalte at Ukraina ikke ønsker en fredsavtale.",
+        "utdypning": "Under G20-toppmøtet i Miami sa USAs president Donald Trump at han trodde Russlands president Vladimir Putin ønsket en fredsavtale, men ikke Ukrainas president Volodymyr Zelenskyj. Zelenskyj avviste påstandene som «nonsens» og mente Trump tar Russias side. Frankrikes president Emmanuel Macron uttrykte støtte til Zelenskyj og understreket at det er Ukraina som søker fred.",
         "kilder": [
           {
-            "navn": "RÚV English",
-            "lenke": "https://www.ruv.is/english/2026-12-16-welcomes-postponement-of-infrastructure-levy-496149/"
+            "navn": "BBC",
+            "lenke": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/video/20261216-if-there-is-a-country-that-wants-peace-it-is-ukraine-macron-says-in-response-to-trump"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 1,
+        "antall_kilder": 3,
         "vekt": 3
       },
       {
-        "tittel": "Stubb deltar på G20-møte i USA",
-        "tekst": "Finlands president Alexander Stubb deltar på et G20-møte i Florida på invitasjon fra USAs president Donald Trump.",
-        "utdypning": "Stubb uttalte til amerikanske medier at situasjonen i Ukraina står sterkt, og at Russland lider enorme tap i krigføringen.",
-        "kilder": [
-          {
-            "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20262399?origin=rss"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      },
-      {
-        "tittel": "Finland dropper kjønnsnøytrale titler i lovsform",
-        "tekst": "Finlands parlament har godkjent EUs regler om lønnstransparens, men dropper krav om kjønnsnøytrale jobbtitler.",
-        "utdypning": "Regjeringen valgte å fjerne kravet om å gjøre bruken av kjønnsnøytrale titler til en rettslig forpliktelse, til tross for at de godtok EUs øvrige rammeverk for lønnstransparens.",
-        "kilder": [
-          {
-            "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20262735?origin=rss"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      }
-    ],
-    "Europa": [
-      {
-        "tittel": "Historisk stor fangeutveksling mellom Ukraina og Russland",
-        "tekst": "Over 2000 krigsfanger har blitt utvekslet mellom Ukraina og Russland i Belarus i en avtale meglet av USA.",
-        "utdypning": "Både Ukraina og Russland bekreftet at hver side utvekslet 500 fanger i første omgang, mens USAs president Donald Trump opplyste at rundt 1702 fanger totalt skal ha blitt utvekslet av hver side denne uken. USAs utsendinger Kushner og Witkoff deltok i Belarus og hyllet utvekslingen som et gjennombrudd, selv om dødelige missilangrep understreker avstanden til fred.",
+        "tittel": "Historisk fåreveksling mellom Ukraina og Russland",
+        "tekst": "Over 2000 krigsfanger ble utvekslet mellom Russland og Ukraina i Belarus i løpet av to dager.",
+        "utdypning": "Utvekslingen er den største av sitt slag siden krigen startet i 2022. USAs utsendinger, som besøkte Belarus, hyllet fangeutvekslingen som et gjennombrudd, selv om dødelige missilangrep samtidig understreker avstanden til en varig fred.",
         "kilder": [
           {
             "navn": "BBC",
             "lenke": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says"
-          },
-          {
             "navn": "DW World",
             "lenke": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 3,
-        "vekt": 5
-      },
-      {
-        "tittel": "Romania i frontlinjen mot russisk hybridkrig",
-        "tekst": "Romania deler en 600 kilometer lang grense med Ukraina og spiller en nøkkelrolle i Natos østflanke.",
-        "utdypning": "Landet huser 3500 Natosoldater, og en stor Natobase er under bygging ved Svartehavet. Bucuresti fungerer som et viktig vern mot russisk hybridkrigføring, som omfatter alt fra droner i luftrommet til sabotasje og desinformasjonskampanjer.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/tv-shows/focus/20261216-romania-on-the-front-line-against-russian-hybrid-warfare"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Zelenskyj sier han kan gå av hvis krigen stopper",
-        "tekst": "Ukrainas president Volodymyr Zelenskyj sier han er villig til å frasi seg fremtidige valg dersom Russland stanser krigen.",
-        "utdypning": "I et eksklusivt intervju med Reuters avviste Zelenskyj samtidig Russlands president Vladimir Putins påstander om at den ukrainske regjeringen er illegitim, og kaller det et påskudd for å forlenge konflikten.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war"
-          }
-        ],
-        "antall_kilder": 1,
+        "antall_kilder": 2,
         "vekt": 3
       }
     ],
-    "Verden": [
-      {
-        "tittel": "FN-soldater drept av israelsk artilleri i Syria",
-        "tekst": "Fire nepalesiske FN-soldater ble drept da israelsk artilleri rammet en FN-stilling i Golanhøydene.",
-        "utdypning": "Det israelske militæret bekreftet hendelsen og uttrykte beklagelse over det de kaller et utilsiktet treff som skyldtes artilleriild i det sørlige Syria. Syria har på sin side karakterisert angrepet som et åpenbart angrep.",
-        "kilder": [
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 5
-      },
-      {
-        "tittel": "Fransk rettsavvisning for Marine Le Pen",
-        "tekst": "Franks høyesterett har avvist Marine Le Pens anke i en sak om underslag i Europaparlamentet.",
-        "utdypning": "Beslutningen er et alvorlig tilbakeslag for den ytre høyre-lederen og presidentkandidaten foran neste års valg. Le Pen forsøkte å få omgjort fjorlets dom knyttet til en skandale med fiktive jobber.",
-        "kilder": [
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 3
-      },
-      {
-        "tittel": "Cuba løslater over 700 fanger før jul",
-        "tekst": "Cubat myndigheter gir presidentpardon til mer enn 700 fanger i forkant av julehøytiden.",
-        "utdypning": "Den cubanske regjeringen har ikke spesifisert hvorvidt politiske fanger er inkludert blant de som slippes fri tidlig. Opposisjonsmedier melder imidlertid at en liten håndfull politiske fanger så langt har blitt løslatt.",
-        "kilder": [
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 3
-      }
-    ]
+    "Verden": []
   },
   "folg_med": [],
   "senere": [],

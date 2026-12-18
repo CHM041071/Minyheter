@@ -1,7 +1,7 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "EU ilegger TikTok en rekordstor bot på nesten 20 milliarder kroner for avhengighetsskapende design.",
+      "tekst": "EU ilegger TikTok en milliardbot på nesten 20 milliarder kroner for brudd på forordningen om digitale tjenester.",
       "kilder": [
         {
           "navn": "NRK",
@@ -10,16 +10,16 @@
       ]
     },
     {
-      "tekst": "Sjøfartsdirektoratets gransking viser at halvparten av sjøfolkene som deltok etter oljekatastrofen i 2010 ikke fikk informasjon om helserisiko.",
+      "tekst": "Ukraina har gjennomført et angrep mot Krim-bruken, ifølge russisk-innsatte tjenestepersoner.",
       "kilder": [
         {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/dokumentar/granskingen-klar_-halvparten-av-sjofolkene-sier-de-ikke-fikk-vite-om-helserisiko-1.18095596"
+          "navn": "France 24",
+          "lenke": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
         }
       ]
     },
     {
-      "tekst": "Regjeringen vil bidra med tilskudd for å få i gang gruvedriften i Sydvaranger igjen, uten å gå inn som eier.",
+      "tekst": "Regjeringen vil gi statlig tilskudd for å få igang gruvedriften i Sydvaranger igjen, men går ikke inn som eier.",
       "kilder": [
         {
           "navn": "NRK",
@@ -31,9 +31,9 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "EU gir TikTok milliardbot",
-        "tekst": "EU-kommisjonen gir TikTok en bot på 1,91 milliarder euro for brudd på forordningen om digitale tjenester.",
-        "utdypning": "EU mener TikTok ikke har tatt tilstrekkelig hensyn til de skadelige virkningene plattformens avhengighetsskapende design har på brukernes fysiske og psykiske helse, spesielt for mindreårige og sårbare voksne. Boten tilsvarer om lag 20 milliarder kroner og er den største som er ilagt under Digital Services Act (DSA). Selskapet er nå pålagt å endre utformingen av plattformen.",
+        "tittel": "EU ilegger TikTok milliardbot",
+        "tekst": "EU-kommisjonen gir TikTok en bot på 1,91 milliarder euro for avhengighetsskapende design som rammer mindreårige.",
+        "utdypning": "EU-kommisjonen ilegger TikTok en bot på 1,91 milliarder euro, om lag 20 milliarder kroner, for brudd på forordningen om digitale tjenester (DSA). Boten begrunnes med at selskapet ikke har tatt hensyn til de skadelige virkningene av plattformens avhengighetsskapende design på brukernes fysiske og psykiske helse, spesielt mindreårige og sårbare voksne. TikTok er pålagt å endre utformingen av plattformen og fjerne skadelige funksjoner.",
         "kilder": [
           {
             "navn": "NRK",
@@ -44,9 +44,39 @@
         "vekt": 4
       },
       {
-        "tittel": "Gransking av sjøfolk etter oljekatastrofe",
-        "tekst": "Sjøfartsdirektoratets gransking viser at halvparten av norske sjøfolk ikke fikk vite om helserisikoen under Deepwater Horizon-katastrofen.",
-        "utdypning": "En av fem sjøfolk forteller at de manglet vernemasker da de jobbet midt i oljesølet under opprydningsarbeidet etter katastrofen i 2010. Undersøkelsen kaster lys over arbeidsforholdene til de norske bidragsyterne.",
+        "tittel": "Vil bidra til gruvedrift i Sør-Varanger",
+        "tekst": "Regjeringen vil gi tilskudd til gruvedrift i Sør-Varanger for å få i gang driften igjen, men uten å gå inn som eier.",
+        "utdypning": "Regjeringen vil bidra til at gruvedriften i Sydvaranger Gruve kan komme i gang igjen, men ønsker ikke å gå inn som eier i selskapet. Ordføreren i Sør-Varanger betegner det som en gledens dag og forventer nå handling for å få på plass den nødvendige driften.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/artikkel/regjeringen-vil-gi-tilskudd-til-gruvedrift-i-sor-varanger-en-gledens-dag-sier-ordforeren-1536409"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      },
+      {
+        "tittel": "USA vedtar forbud mot kinesiske biler",
+        "tekst": "Kongressen i USA har vedtatt et importforbud mot biler fra Kina som varer til minst 2042.",
+        "utdypning": "Både den amerikanske kongressen og Representantenes hus har stemt for et omfattende forbud mot import av kinesiske biler. Vedtaket blokkerer importen frem til minst 2042.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/artikkel/kongressen-i-usa-har-vedtatt-forbud-mot-kinesiske-biler-1536371"
+          },
+          {
+            "navn": "DR",
+            "lenke": "https://www.dr.dk/nyheder/seneste/repraesentanternes-hus-stemmer-forbud-mod-kinesiske-biler"
+          }
+        ],
+        "antall_kilder": 2,
+        "vekt": 3
+      },
+      {
+        "tittel": "Kritikk etter Deepwater Horizon-gransking",
+        "tekst": "Sjøfartsdirektoratets gransking viser at halvparten av norske sjøfolk ikke fikk vite om helserisikoen under oljesølet.",
+        "utdypning": "En av fem sjøfolk forteller at de manglet vernemasker da de jobbet midt i oljesølet under Deepwater Horizon-katastrofen i 2010. Det viser Sjøfartsdirektoratets ferske gransking av arbeidsforholdene til de norske sjøfolkene som deltok.",
         "kilder": [
           {
             "navn": "NRK",
@@ -55,25 +85,132 @@
         ],
         "antall_kilder": 1,
         "vekt": 3
-      },
+      }
+    ],
+    "Skandinavia": [
       {
-        "tittel": "Vil ha i gang gruvedrift i Sør-Varanger",
-        "tekst": "Regjeringen vil gi tilskudd til gruvedrift i Sør-Varanger, men avviser å gå inn på eiersiden.",
-        "utdypning": "Ordføreren kaller det en gledens dag og forventer handling for å få Sydvaranger Gruve i gang igjen etter at regjeringen åpnet for økonomisk støtte til driften.",
+        "tittel": "Danmarks Nationalbank hever renten",
+        "tekst": "Danmarks Nationalbank følger Den europeiske sentralbanken og skrur opp renten.",
+        "utdypning": "Danmarks Nationalbank har besluttet å heve renten i tråd med Den europeiske sentralbankens beslutning om å øke styringsrentene i eurosonen.",
         "kilder": [
           {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/regjeringen-vil-gi-tilskudd-til-gruvedrift-i-sor-varanger-en-gledens-dag-sier-ordforeren-1536409"
+            "navn": "DR",
+            "lenke": "https://www.dr.dk/nyheder/seneste/nationalbanken-foelger-ecb-og-haever-renten-3"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 5
+      },
+      {
+        "tittel": "Sverige bruker EU-brev om flaskhalsintäkter",
+        "tekst": "Et brev fra EU-kommissær Dan Jørgensen gir den svenske regjeringen handlingsrom til å tilbakeføre flaskhalsinttekter.",
+        "utdypning": "Ett brev fra den danske EU-kommissären Dan Jørgensen gjør at den svenske regjeringen anser seg ha det nødvendige tolkningsutrymmet til å føre deler av flaskhalsintäkterna tilbake til svenske husholdninger og bedrifter. SVT Nyheter har fått tilgang til brevet i sin helhet.",
+        "kilder": [
+          {
+            "navn": "SVT",
+            "lenke": "https://www.svt.se/nyheter/inrikes/brevet-fran-danska-eu-kommissionaren-som-regeringen-lutar-sig-emot"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      }
+    ],
+    "Norden": [
+      {
+        "tittel": "Dansk rapport: Russland forblir en trussel",
+        "tekst": "Dansk etterretning advarer om at Russland vil fortsette å utgjøre en sikkerhetstrussel selv om krigen i Ukraina tar slutt.",
+        "utdypning": "En ny dansk rapport slår fast at Russland vil forbli en sikkerhetsmessig trussel mot nærområdene og Østersjøen, uavhengig av utfallet av krigen i Ukraina. Rapporten advarer om økte spenninger i Østersjøregionen.",
+        "kilder": [
+          {
+            "navn": "Yle News",
+            "lenke": "https://yle.fi/a/74-20263003?origin=rss"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      }
+    ],
+    "Europa": [
+      {
+        "tittel": "Ukraina angrep Krim-broen",
+        "tekst": "Ukraina har gjennomført et angrep mot den strategiske broen som forbinder Russland med den annekterte Krim-halvøya.",
+        "utdypning": "Ukraina angrep tidlig fredag morgenen broen til den annekterte Krim-halvøya, opplyser en russisk-innsatt tjenesteperson. Trafikken over broen ble midlertidig stanset som følge av angrepet, og redningstjenester er på stedet. Broen er en sentral militær forsyningsåre for Russland og har vært mål for flere tidligere angrep.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+          },
+          {
+            "navn": "BBC",
+            "lenke": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 3,
+        "vekt": 5
+      },
+      {
+        "tittel": "ECB hever renten igjen",
+        "tekst": "Den europeiske sentralbanken hever styringsrentene for tredje gang i 2026 grunnet energisjokk.",
+        "utdypning": "Den europeiske sentralbanken (ECB) har hevet sine referanserenter for eurosonen for tredje gang i løpet av 2026. Banken viser til det pågående energisjokket som startet i mars i forbindelse med utbruddet av konflikten mellom Iran og USA.",
+        "kilder": [
+          {
+            "navn": "DW",
+            "lenke": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-eu-2092-rdf"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 5
+      },
+      {
+        "tittel": "Zelenskyj anklager Trump for å støtte Russland",
+        "tekst": "Ukrainas president anklager USA for å ta Russlands side etter uenigheter med Donald Trump.",
+        "utdypning": "Under et besøk i Brussel uttrykte Ukrainas president Volodymyr Zelenskyj håp om å avslutte krigen neste år, samtidig som europeiske ledere samlet seg om støtte til Kyiv. Det skjedde etter et offentlig sammenstøt med USAs president Donald Trump, som stilte spørsmål ved Ukrainas vilje til å inngå en avtale. Zelenskyj anklaget i etterkant Washington for å ta Moskvas side.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russia-s-side/live-80254829?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 2,
+        "vekt": 4
+      }
+    ],
+    "Verden": [
+      {
+        "tittel": "Japan hever renten igjen",
+        "tekst": "Japans sentralbank har hevet renten for tredje gang i år for å få kontroll over inflasjonen.",
+        "utdypning": "Bank of Japan har gjennomført sin tredje renteheving i løpet av året for å dempe prisveksten. Det er det høyeste antallet renteøkninger i landet siden 1989.",
+        "kilder": [
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      },
+      {
+        "tittel": "Japan gjennomfører historisk militæroppbygging",
+        "tekst": "Japan legger om sin sikkerhetsstrategi og øker forsvarsbudsjettet kraftig i møte med økt regional uro.",
+        "utdypning": "Japan har revidert sin sikkerhetsstrategi og gjennomfører sin største militære oppbygging i etterkrigstiden. Myndighetene begrunner det med en sterk følelse av krise i regionen, og endringen vil gjøre landet rustet til å delta i en langvarig regional konflikt.",
+        "kilder": [
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 1,
         "vekt": 3
       }
-    ],
-    "Skandinavia": [],
-    "Norden": [],
-    "Europa": [],
-    "Verden": []
+    ]
   },
   "folg_med": [],
   "senere": [],

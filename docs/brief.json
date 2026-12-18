@@ -1,7 +1,7 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "EU har ilagt TikTok en kjempemilliardbot på om lag 20 milliarder kroner for brudd på regelverket for digitale tjenester.",
+      "tekst": "EU ilegger TikTok en rekordstor bot på nesten 20 milliarder kroner for avhengighetsskapende design.",
       "kilder": [
         {
           "navn": "NRK",
@@ -10,20 +10,20 @@
       ]
     },
     {
-      "tekst": "Den europeiske sentralbanken hever styringsrentene for tredje gang i 2026 som følge av økt energiprisinflasjon knyttet til Iran-konflikten.",
+      "tekst": "Sjøfartsdirektoratets gransking viser at halvparten av sjøfolkene som deltok etter oljekatastrofen i 2010 ikke fikk informasjon om helserisiko.",
       "kilder": [
         {
-          "navn": "DW",
-          "lenke": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-eu-2092-rdf"
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/dokumentar/granskingen-klar_-halvparten-av-sjofolkene-sier-de-ikke-fikk-vite-om-helserisiko-1.18095596"
         }
       ]
     },
     {
-      "tekst": "Svenske energiselskap krever akutte politiske tiltak for å håndtere situasjonen i stridssonen SE4, samtidig som Danmark følger ECBs rentenoppgang.",
+      "tekst": "Regjeringen vil bidra med tilskudd for å få i gang gruvedriften i Sydvaranger igjen, uten å gå inn som eier.",
       "kilder": [
         {
-          "navn": "SVT",
-          "lenke": "https://www.svt.se/nyheter/lokalt/skane/33-energibolag-i-sodra-sverige-i-gemensamt-elprisupprop"
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/artikkel/regjeringen-vil-gi-tilskudd-til-gruvedrift-i-sor-varanger-en-gledens-dag-sier-ordforeren-1536409"
         }
       ]
     }
@@ -31,9 +31,9 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "TikTok ilagt milliardbot av EU",
+        "tittel": "EU gir TikTok milliardbot",
         "tekst": "EU-kommisjonen gir TikTok en bot på 1,91 milliarder euro for brudd på forordningen om digitale tjenester.",
-        "utdypning": "Boten tilsvarer om lag 20 milliarder kroner og begrunnes med at selskapet ikke har tatt tilstrekkelig hensyn til de skadelige virkningene av plattformens avhengighetsskapende design på mindreårige og sårbare voksne. Dette regnes som den største boten som er ilagt for brudd på DSA så langt. Tidligere har Google mottatt store bøter for brudd på EUs konkurranseregler. TikTok er nå pålagt å endre utformingen av tjenesten sin.",
+        "utdypning": "EU mener TikTok ikke har tatt tilstrekkelig hensyn til de skadelige virkningene plattformens avhengighetsskapende design har på brukernes fysiske og psykiske helse, spesielt for mindreårige og sårbare voksne. Boten tilsvarer om lag 20 milliarder kroner og er den største som er ilagt under Digital Services Act (DSA). Selskapet er nå pålagt å endre utformingen av plattformen.",
         "kilder": [
           {
             "navn": "NRK",
@@ -42,149 +42,38 @@
         ],
         "antall_kilder": 1,
         "vekt": 4
-      }
-    ],
-    "Skandinavia": [
-      {
-        "tittel": "33 svenske energibolag krever politiske elprisgrep",
-        "tekst": "Vd:ne for 33 energiselskaper i sødra Sverige krever konkrete politiske tiltak på grunn av en ohållbar situasjon i elområde 4.",
-        "utdypning": "Lederne har gått sammen i et felles elprisopprop for å rette søkelyset mot de høye kostnadene for både bedrifter og privatpersoner i det sørlige Sverige. Situasjonen i elområde 4 beskrives som svært krevende. Samtidig viser andre rapporter til at regningen i Sverige til dels søkes lempet tilbake ved hjelp av flaskhalsinntekter, basert på et brev fra den danske EU-kommissæren Dan Jørgensen.",
-        "kilder": [
-          {
-            "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/lokalt/skane/33-energibolag-i-sodra-sverige-i-gemensamt-elprisupprop"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
       },
       {
-        "tittel": "Danmarks Nationalbank hever renten",
-        "tekst": "Danmarks Nationalbank følger Den europeiske sentralbanken (ECB) og skrur opp renten.",
-        "utdypning": "Hevingen kommer i kjølvannet av at ECB har hevet sine referanserenter for eurosonen for tredje gang i 2026. Årsaken oppgis å være et energipredget inflasjonstrykk som startet i mars i forbindelse med konflikten mellom Iran og USA. Danmarks pengepolitikk følger tradisjonelt ECB tett for å fastholde fastkurskutsen mot euroen.",
+        "tittel": "Gransking av sjøfolk etter oljekatastrofe",
+        "tekst": "Sjøfartsdirektoratets gransking viser at halvparten av norske sjøfolk ikke fikk vite om helserisikoen under Deepwater Horizon-katastrofen.",
+        "utdypning": "En av fem sjøfolk forteller at de manglet vernemasker da de jobbet midt i oljesølet under opprydningsarbeidet etter katastrofen i 2010. Undersøkelsen kaster lys over arbeidsforholdene til de norske bidragsyterne.",
         "kilder": [
           {
-            "navn": "DR",
-            "lenke": "https://www.dr.dk/nyheder/seneste/nationalbanken-foelger-ecb-og-haever-renten-3"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      }
-    ],
-    "Norden": [
-      {
-        "tittel": "Islandske inflasjonsprognoser peker mot 3,5 prosent",
-        "tekst": "Landsbankinns sjeføkonom anslår at betingelsene ligger til rette for at inflasjonen faller til 3,5 prosent innen utgangen av 2027.",
-        "utdypning": "Optimismen møtes likevel med bekymring fra reiselivsnæringen, som advarer mot foreslåtte statlige avgiftsøkninger. Samtidig henger vedtaket om juleferie i Alþingi sammen med uenigheter rundt den foreslåtte natur- og infrastrukturoppkrevingen.",
-        "kilder": [
-          {
-            "navn": "RÚV English",
-            "lenke": "https://www.ruv.is/english/2026-12-17-inflation-forecast-to-fall-to-35-by-end-of-2027-496226/"
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/dokumentar/granskingen-klar_-halvparten-av-sjofolkene-sier-de-ikke-fikk-vite-om-helserisiko-1.18095596"
           }
         ],
         "antall_kilder": 1,
         "vekt": 3
       },
       {
-        "tittel": "Dansk etterretning advarer om økt spenning i Østersjøen",
-        "tekst": "En ny dansk rapport slår fast at Russland vil fortsette å utgjøre en trussel selv om krigen i Ukraina tar slutt.",
-        "utdypning": "Rapporten advarer mot varige spenningsnivåer i Østersjøregionen. Den danske vurderingen legger til grunn at sikkerhetssituasjonen i nordområdene og nærområdene krever permanent årvåkenhet fra de nordiske landene og NATO.",
+        "tittel": "Vil ha i gang gruvedrift i Sør-Varanger",
+        "tekst": "Regjeringen vil gi tilskudd til gruvedrift i Sør-Varanger, men avviser å gå inn på eiersiden.",
+        "utdypning": "Ordføreren kaller det en gledens dag og forventer handling for å få Sydvaranger Gruve i gang igjen etter at regjeringen åpnet for økonomisk støtte til driften.",
         "kilder": [
           {
-            "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20263003?origin=rss"
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/artikkel/regjeringen-vil-gi-tilskudd-til-gruvedrift-i-sor-varanger-en-gledens-dag-sier-ordforeren-1536409"
           }
         ],
         "antall_kilder": 1,
         "vekt": 3
       }
     ],
-    "Europa": [
-      {
-        "tittel": "ECB hever renten på nytt grunnet energiuro",
-        "tekst": "Den europeiske sentralbanken hever styringsrentene for eurosonen for tredje gang i 2026.",
-        "utdypning": "Beslutningen begrunnes med et alvorlig energisjokk som startet i mars i forbindelse med utbruddet av konflikten mellom Iran og USA. Prisøkningene på energi har gitt ny fart i inflasjonen i hele eurosonen. Dette presser opp rentene og har direkte ringvirkninger for den europeiske og nordiske økonomien.",
-        "kilder": [
-          {
-            "navn": "DW",
-            "lenke": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-eu-2092-rdf"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 5
-      },
-      {
-        "tittel": "Zelenskyj møter EU-topper i Brussel etter Trump-utspill",
-        "tekst": "Ukrainas president Volodymyr Zelenskyj krever fred i 2027 under møter med EU- og NATO-partnere i Brussel.",
-        "utdypning": "Besøket skjer etter et hardt ordskifte der Zelenskyj anklaget USAs president Donald Trump for å 'ta Russlands side' i krigen. Trump uttalte under G20-møtem i Miami at han mente Vladimir Putin ønsket en fredsavtale, men ikke Zelenskyj. Uttalelsen har vakt reaksjoner, og Frankrikes president Emmanuel Macron har rykket ut og støttet Ukraina med ord om at det er Ukraina, ikke Russland, som arbeider for fred.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261217-live-russian-strikes-batter-zaporizhzhia-target-southeastern-ukraine"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russia-s-side/live-80254829?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 4
-      },
-      {
-        "tittel": "EU og India signerer omfattende handelsavtale",
-        "tekst": "EU og India har inngått en stor handelsavtale som regulerer frihandel for rundt 2 milliarder mennesker.",
-        "utdypning": "Avtalen dekker om lag 25 prosent av verdens samlede BNP og åpner markeder på tvers av grensene. Avtalen omtales som historisk og kommer i en tid der globale handelssystemer endres som følge av tollkonflikter og nye politiske realiteter i USA.",
-        "kilder": [
-          {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 3
-      }
-    ],
-    "Verden": [
-      {
-        "tittel": "Kongressen overstyrer Trumps veto mot Epstein-filer",
-        "tekst": "Både Senatet og Representantenes hus har stemt ned Donald Trumps veto mot lovforslaget om å frigi flere dokumenter.",
-        "utdypning": "Avstemningen viser et bredt tverrpolitisk flertall i Kongressen mot presidenten, noe som blir sett på som et tydelig tegn på svekket innflytelse for Donald Trump i Washington. Loven krever offentliggjøring av ytterligere dokumenter knyttet til Jeffrey Epstein-saken.",
-        "kilder": [
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 3
-      },
-      {
-        "tittel": "Filippinenes visepresident stilt for riksrett og avsatt",
-        "tekst": "Senatets riksrettsdomstol i Filippinene har kjent Sara Duterte skyldig i uforklarlig formuesoppbygging.",
-        "utdypning": "Den 48 år gamle visepresidenten er dermed avsatt fra embetet med umiddelbar virkning. Kjennelsen innebærer også at hun er utelukket fra å stille som kandidat i det kommende presidentvalget.",
-        "kilder": [
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 3
-      }
-    ]
+    "Skandinavia": [],
+    "Norden": [],
+    "Europa": [],
+    "Verden": []
   },
   "folg_med": [],
   "senere": [],

@@ -1,7 +1,16 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "EU advarer om at nasjonale særløsninger på jernbanen kan bremse militær mobilitet i Europa.",
+      "tekst": "Amerikanske Blackstone ønsker å bygge et gigantisk datasenter i Norge, men strømkøen på Østlandet stopper prosjektet til etter 2040.",
+      "kilder": [
+        {
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/artikkel/onsker-a-bygge-giga-datasenter-far-ikke-strom-for-etter-2040-1536026"
+        }
+      ]
+    },
+    {
+      "tekst": "EU advarer om at nasjonale særløsninger og kostnadssprekker for jernbanens signalsystem kan bremse den militære mobiliteten i Europa.",
       "kilder": [
         {
           "navn": "NRK",
@@ -10,20 +19,11 @@
       ]
     },
     {
-      "tekst": "Politiet advarer mot svært glatte veier på Sør- og Østlandet og ber folk beregne ekstra tid.",
+      "tekst": "Senterpartiets Bjørn Arild Gram åpner opp for å ta over som partileder dersom valgkomiteen og partiet ønsker det.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/artikkel/politiet-svart-glatt-pa-veiene-1536550"
-        }
-      ]
-    },
-    {
-      "tekst": "Romania anklager Russland for å ha angrepet tre lasteskip i landets territorialfarvann.",
-      "kilder": [
-        {
-          "navn": "BBC",
-          "lenke": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+          "lenke": "https://www.nrk.no/nyheter/bjorn-arild-gram_-apen-for-a-ta-over-som-partileder-1.18097735"
         }
       ]
     }
@@ -31,9 +31,9 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "EU advarer om jernbaneløsninger",
-        "tekst": "I et ferskt notat advarer EU-kommisjonen om at kostnadssprekker og nasjonale særløsninger for det nye signalsystemet kan bremse militær mobilitet i Europa.",
-        "utdypning": "I et ferskt notat advarer EU-kommisjonen om at kostnadssprekker og nasjonale særløsninger for det nye signalsystemet kan bremse militær mobilitet i Europa. I Norge er flere viktige grensebaner forsinket.",
+        "tittel": "EU advarer om norske jernbaneløsninger",
+        "tekst": "EU-kommisjonen advarer om at kostnadssprekker og nasjonale særløsninger for jernbanens signalsystem kan bremse militær mobilitet i Europa.",
+        "utdypning": "I et ferskt notat retter EU-kommisjonen kritikk mot nasjonale særløsninger og kostnadssprekker for det nye signalsystemet. Dette kan ifølge notatet bremse den militære mobiliteten i Europa. I Norge er flere viktige grensebaner nå forsinket som følge av utfordringene.",
         "kilder": [
           {
             "navn": "NRK",
@@ -42,14 +42,40 @@
         ],
         "antall_kilder": 1,
         "vekt": 4
+      },
+      {
+        "tittel": "Vil bygge giga-datasenter – får ikke strøm før 2040",
+        "tekst": "Det amerikanske selskapet Blackstone vil bygge et av Norges største datasentre, men strømkøen på Østlandet setter stopper for planene i mange år.",
+        "utdypning": "Det amerikanske selskapet Blackstone har planer om å bygge et enormt datasenter i Norge. Den langvarige strømkøen på Østlandet gjør imidlertid at de ikke får tilgang på strøm før etter 2040. Dette rammer både dem og annen industri i regionen.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/artikkel/onsker-a-bygge-giga-datasenter-far-ikke-strom-for-etter-2040-1536026"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      },
+      {
+        "tittel": "Gram åpen for å ta over som Sp-leder",
+        "tekst": "Bjørn Arild Gram sier til valgkomiteen at han ønsker gjenvalg til sentralstyret og er åpen for å bli ny partileder.",
+        "utdypning": "Bjørn Arild Gram bekrefter at han har spilt inn til valgkomiteen at han ønsker gjenvalg til sentralstyret. På spørsmål om han kan tenke seg å ta over som partileder, svarer han at han er åpen for det hvis partiet og komiteen ønsker det. Han understreker at det er viktig med en grundig prosess for å finne det beste teamet.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/nyheter/bjorn-arild-gram_-apen-for-a-ta-over-som-partileder-1.18097735"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
       }
     ],
     "Skandinavia": [],
     "Norden": [
       {
-        "tittel": "Finlands bank om gjeld og vekst",
-        "tekst": "Finlands økonomi vil vokse raskere i årene som kommer, men gjeldsraten kan overstige 100 prosent, ifølge Finlands Bank.",
-        "utdypning": "Finlands økonomi vil vokse raskere i årene som kommer, men gjeldsraten kan overstige 100 prosent, ifølge Finlands Bank. Finlands offentlige finanser er fremdeles langt fra balanserte.",
+        "tittel": "Finlands bank: Økonomisk vekst, men gjeldsratio kan nå 100 prosent",
+        "tekst": "Finlands bank spår raskere økonomisk vekst de kommende årene, men advarer om at landets gjeldsratio kan overstige 100 prosent.",
+        "utdypning": "Ifølge Finlands bank vil den økonomiske veksten ta seg opp framover. Samtidig peker sentralbanken på at offentlige finanser fremdeles er langt fra balansert, og at gjeldsratioen i landet kan toppe 100 prosent.",
         "kilder": [
           {
             "navn": "Yle News",
@@ -62,20 +88,64 @@
     ],
     "Europa": [
       {
-        "tittel": "Romania anklager Russland for angrep på lasteskip",
-        "tekst": "Romania anklager Russland for å ha angrepet tre lasteskip i et Natolands farvann, noe som øker bekymringen for russiske hybridangrep.",
-        "utdypning": "Romania anklager Russland for å ha angrepet tre lasteskip i et Natolands farvann, noe som øker bekymringen for russiske hybridangrep. Bekymringen har vokst over hele Europa knyttet til russiske hybridangrep mot land som støtter Ukraina.",
+        "tittel": "EU-sjef og Romania anklager Russland for droneangrep",
+        "tekst": "Europeisk råds president Antonio Costa og rumenske myndigheter fordømmer russiske droneangrep mot tre handelsskip i rumensk svartehavsfarvann.",
+        "utdypning": "Europeisk råds president Antonio Costa har på lørdag fordømt droneangrepene mot tre handelsskip i Svartehavet utenfor kysten av Romania. Angrepene betegnes som hensynsløse og som en alvorlig trussel mot maritime sikkerhet. Romanias president Nicusor Dan uttalte tidligere at Russland uten tvil sto bak angrepene fredag.",
         "kilder": [
           {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
           }
         ],
         "antall_kilder": 1,
+        "vekt": 5
+      },
+      {
+        "tittel": "Meldinger om ukrainsk angrep på Krim-brua",
+        "tekst": "Ukraina skal ha utført et angrep mot Kertsj-brua som forbinder Russland med den annekterte Krim-halvøya, ifølge Moskva-innsatt offisiell.",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261218-ukraine-strikes-russia-s-bridge-to-crimea-moscow-installed-official-says"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 2,
         "vekt": 4
       }
     ],
-    "Verden": []
+    "Verden": [
+      {
+        "tittel": "Japan gjennomfører sin største militære oppbygging siden krigen",
+        "tekst": "Japan legger om sin sikkerhetsstrategi og øker forsvarsbudsjettet kraftig på grunn av en sterk kriseforståelse i regionen.",
+        "utdypning": "Japan har revidert sin sikkerhetsstrategi og gjennomfører nå sin største militære oppbygging i etterkrigstiden. Den økte pengebruken og strategiendringen begrunnes med en sterk følelse av krise, og endringene vil gjøre landet i stand til å delta i en langvarig regional konflikt.",
+        "kilder": [
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      },
+      {
+        "tittel": "Advarer om at Sudan-krigen er verdens største humanitære krise",
+        "tekst": "Konflikten i Sudan beveger seg ikke nærmere en fredsavtale, og den humanitære situasjonen fortsetter å forverre seg.",
+        "utdypning": "Krigen i Sudan er fremdeles verdens største humanitære krise, uten at noen fredsavtale virker å være innen rekkevidde. Den humanitære situasjonen forringes ytterligere ved at eksterne aktører forlenger sine ødeleggende roller ved å støtte ulike parter i konflikten.",
+        "kilder": [
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      }
+    ]
   },
   "folg_med": [],
   "senere": [],

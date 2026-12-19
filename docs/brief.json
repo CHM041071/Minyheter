@@ -1,29 +1,29 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "EU ilegger TikTok en milliardbot på nesten 20 milliarder kroner for brudd på forordningen om digitale tjenester.",
+      "tekst": "EU advarer om at nasjonale særløsninger og kostnadssprekker for jernbanens signalsystem kan true den militære mobiliteten.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/nyheter/tiktok-ilagt-milliardbot-av-eu-1.18097376"
+          "lenke": "https://www.nrk.no/artikkel/eu-slakter-dyre-sarlosninger-pa-jernbanen-na-vurderes-enklere-anlegg-i-norge-1535382"
         }
       ]
     },
     {
-      "tekst": "Ukraina har gjennomført et angrep mot Krim-bruken, ifølge russisk-innsatte tjenestepersoner.",
+      "tekst": "Sjøfartsdirektoratets gransking viser at halvparten av de norske sjøfolkene i Deepwater Horizon-katastrofen ikke fikk informasjon om helserisiko.",
       "kilder": [
         {
-          "navn": "France 24",
-          "lenke": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/dokumentar/granskingen-klar_-halvparten-av-sjofolkene-sier-de-ikke-fikk-vite-om-helserisiko-1.18095596"
         }
       ]
     },
     {
-      "tekst": "Regjeringen vil gi statlig tilskudd for å få igang gruvedriften i Sydvaranger igjen, men går ikke inn som eier.",
+      "tekst": "Senterpartiet-veteran Bjørn Arild Gram åpner opp for å ta over som partileder dersom valgkomiteen og partiet ønsker det.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/artikkel/regjeringen-vil-gi-tilskudd-til-gruvedrift-i-sor-varanger-en-gledens-dag-sier-ordforeren-1536409"
+          "lenke": "https://www.nrk.no/nyheter/bjorn-arild-gram_-apen-for-a-ta-over-som-partileder-1.18097735"
         }
       ]
     }
@@ -31,56 +31,39 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "EU ilegger TikTok milliardbot",
-        "tekst": "EU-kommisjonen gir TikTok en bot på 1,91 milliarder euro for avhengighetsskapende design som rammer mindreårige.",
-        "utdypning": "EU-kommisjonen ilegger TikTok en bot på 1,91 milliarder euro, om lag 20 milliarder kroner, for brudd på forordningen om digitale tjenester (DSA). Boten begrunnes med at selskapet ikke har tatt hensyn til de skadelige virkningene av plattformens avhengighetsskapende design på brukernes fysiske og psykiske helse, spesielt mindreårige og sårbare voksne. TikTok er pålagt å endre utformingen av plattformen og fjerne skadelige funksjoner.",
+        "tittel": "Advarer mot norske jernbaneløsninger",
+        "tekst": "EU-kommisjonen advarer om at kostnadssprekker og nasjonale særløsninger for jernbanens signalsystem kan bremse militær mobilitet.",
+        "utdypning": "I et ferskt notat advarer EU-kommisjonen om at kostnadssprekker og nasjonale særløsninger for det nye signalsystemet kan bremse militær mobilitet i Europa. I Norge er flere viktige grensebaner forsinket.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/tiktok-ilagt-milliardbot-av-eu-1.18097376"
+            "lenke": "https://www.nrk.no/artikkel/eu-slakter-dyre-sarlosninger-pa-jernbanen-na-vurderes-enklere-anlegg-i-norge-1535382"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
       },
       {
-        "tittel": "Vil bidra til gruvedrift i Sør-Varanger",
-        "tekst": "Regjeringen vil gi tilskudd til gruvedrift i Sør-Varanger for å få i gang driften igjen, men uten å gå inn som eier.",
-        "utdypning": "Regjeringen vil bidra til at gruvedriften i Sydvaranger Gruve kan komme i gang igjen, men ønsker ikke å gå inn som eier i selskapet. Ordføreren i Sør-Varanger betegner det som en gledens dag og forventer nå handling for å få på plass den nødvendige driften.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/regjeringen-vil-gi-tilskudd-til-gruvedrift-i-sor-varanger-en-gledens-dag-sier-ordforeren-1536409"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "USA vedtar forbud mot kinesiske biler",
-        "tekst": "Kongressen i USA har vedtatt et importforbud mot biler fra Kina som varer til minst 2042.",
-        "utdypning": "Både den amerikanske kongressen og Representantenes hus har stemt for et omfattende forbud mot import av kinesiske biler. Vedtaket blokkerer importen frem til minst 2042.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/kongressen-i-usa-har-vedtatt-forbud-mot-kinesiske-biler-1536371"
-          },
-          {
-            "navn": "DR",
-            "lenke": "https://www.dr.dk/nyheder/seneste/repraesentanternes-hus-stemmer-forbud-mod-kinesiske-biler"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 3
-      },
-      {
-        "tittel": "Kritikk etter Deepwater Horizon-gransking",
-        "tekst": "Sjøfartsdirektoratets gransking viser at halvparten av norske sjøfolk ikke fikk vite om helserisikoen under oljesølet.",
-        "utdypning": "En av fem sjøfolk forteller at de manglet vernemasker da de jobbet midt i oljesølet under Deepwater Horizon-katastrofen i 2010. Det viser Sjøfartsdirektoratets ferske gransking av arbeidsforholdene til de norske sjøfolkene som deltok.",
+        "tittel": "Kritisk gransking av Deepwater Horizon",
+        "tekst": "En ny gransking viser at halvparten av norske sjøfolk ikke fikk vite om helserisikoen under oljekatastrofen i 2010.",
+        "utdypning": "En av fem sjøfolk forteller at de manglet vernemasker da de jobbet midt i oljesølet. Det viser Sjøfartsdirektoratets gransking av arbeidsforholdene til norske sjøfolk som bidro under Deepwater Horizon-katastrofen i 2010.",
         "kilder": [
           {
             "navn": "NRK",
             "lenke": "https://www.nrk.no/dokumentar/granskingen-klar_-halvparten-av-sjofolkene-sier-de-ikke-fikk-vite-om-helserisiko-1.18095596"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      },
+      {
+        "tittel": "Gram åpen for lederverv",
+        "tekst": "Bjørn Arild Gram sier han er åpen for å ta over som partileder hvis partiet ønsker det.",
+        "utdypning": "Gram sier at valgkomiteen har en viktig jobb foran seg. – Jeg har sagt til valgkomiteen at jeg ønsker gjenvalg til sentralstyret, og at jeg er åpen for å ta de posisjonene som komiteen og partiet ønsker at jeg skal ta, sier han til NRK.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/nyheter/bjorn-arild-gram_-apen-for-a-ta-over-som-partileder-1.18097735"
           }
         ],
         "antall_kilder": 1,
@@ -89,26 +72,13 @@
     ],
     "Skandinavia": [
       {
-        "tittel": "Danmarks Nationalbank hever renten",
-        "tekst": "Danmarks Nationalbank følger Den europeiske sentralbanken og skrur opp renten.",
-        "utdypning": "Danmarks Nationalbank har besluttet å heve renten i tråd med Den europeiske sentralbankens beslutning om å øke styringsrentene i eurosonen.",
-        "kilder": [
-          {
-            "navn": "DR",
-            "lenke": "https://www.dr.dk/nyheder/seneste/nationalbanken-foelger-ecb-og-haever-renten-3"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 5
-      },
-      {
-        "tittel": "Sverige bruker EU-brev om flaskhalsintäkter",
-        "tekst": "Et brev fra EU-kommissær Dan Jørgensen gir den svenske regjeringen handlingsrom til å tilbakeføre flaskhalsinttekter.",
-        "utdypning": "Ett brev fra den danske EU-kommissären Dan Jørgensen gjør at den svenske regjeringen anser seg ha det nødvendige tolkningsutrymmet til å føre deler av flaskhalsintäkterna tilbake til svenske husholdninger og bedrifter. SVT Nyheter har fått tilgang til brevet i sin helhet.",
+        "tittel": "Värmland krever tiltak mot elpriser",
+        "tekst": "Region Värmland krever at energiministeren griper inn mot de kraftig stigende elprisene.",
+        "utdypning": "Elpriserna har stigit kraftigt och oron växer i Värmland – både bland hushåll och i den elintensiva industrin. Nu skriver styret i Region Värmland till energiminister Carl-Oskar Bohlin (M) och kräver besked om stöd och åtgärder.",
         "kilder": [
           {
             "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/inrikes/brevet-fran-danska-eu-kommissionaren-som-regeringen-lutar-sig-emot"
+            "lenke": "https://www.svt.se/nyheter/lokalt/varmland/styret-i-varmland-pressar-regeringen-om-hoga-elpriser"
           }
         ],
         "antall_kilder": 1,
@@ -117,24 +87,24 @@
     ],
     "Norden": [
       {
-        "tittel": "Dansk rapport: Russland forblir en trussel",
-        "tekst": "Dansk etterretning advarer om at Russland vil fortsette å utgjøre en sikkerhetstrussel selv om krigen i Ukraina tar slutt.",
-        "utdypning": "En ny dansk rapport slår fast at Russland vil forbli en sikkerhetsmessig trussel mot nærområdene og Østersjøen, uavhengig av utfallet av krigen i Ukraina. Rapporten advarer om økte spenninger i Østersjøregionen.",
+        "tittel": "Finland kjøper israelske våpen",
+        "tekst": "Finland kjøper kystartillerisystem fra Israel til tross for at statsministeren uttrykte skepsis.",
+        "utdypning": "Finland purchasing Israeli coastal artillery system, despite PM's opinion. Prime Minister Petteri Orpo (NCP) says he would prefer that Finland not acquire weapons from Israel.",
         "kilder": [
           {
             "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20263003?origin=rss"
+            "lenke": "https://yle.fi/a/74-20263065?origin=rss"
           }
         ],
         "antall_kilder": 1,
-        "vekt": 4
+        "vekt": 3
       }
     ],
     "Europa": [
       {
-        "tittel": "Ukraina angrep Krim-broen",
-        "tekst": "Ukraina har gjennomført et angrep mot den strategiske broen som forbinder Russland med den annekterte Krim-halvøya.",
-        "utdypning": "Ukraina angrep tidlig fredag morgenen broen til den annekterte Krim-halvøya, opplyser en russisk-innsatt tjenesteperson. Trafikken over broen ble midlertidig stanset som følge av angrepet, og redningstjenester er på stedet. Broen er en sentral militær forsyningsåre for Russland og har vært mål for flere tidligere angrep.",
+        "tittel": "Angrep på Krim-brua",
+        "tekst": "Ukraina skal ha angrepet Krim-brua, noe som førte til midlertidig stans i trafikken.",
+        "utdypning": "Ukraine attacked Russia’s bridge to the annexed peninsula of Crimea early on Friday, a Moscow-installed official said. Traffic was temporarily suspended. The bridge is a key military target for Ukraine and a crucial supply road between Russia and the peninsula, which was illegally annexed in 2014.",
         "kilder": [
           {
             "navn": "France 24",
@@ -153,58 +123,58 @@
         "vekt": 5
       },
       {
-        "tittel": "ECB hever renten igjen",
-        "tekst": "Den europeiske sentralbanken hever styringsrentene for tredje gang i 2026 grunnet energisjokk.",
-        "utdypning": "Den europeiske sentralbanken (ECB) har hevet sine referanserenter for eurosonen for tredje gang i løpet av 2026. Banken viser til det pågående energisjokket som startet i mars i forbindelse med utbruddet av konflikten mellom Iran og USA.",
+        "tittel": "Tyske delstater vil vurdere AfD-forbud",
+        "tekst": "Flertallet av Tysklands delstater støtter en kommisjon som skal vurdere om partiet AfD kan forbys.",
+        "utdypning": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution. Germany's Bundesrat has voted to set up a working group to assess legal grounds for banning the far-right Alternative for Germany party (AfD) or cutting off its public funding.",
         "kilder": [
           {
-            "navn": "DW",
-            "lenke": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-eu-2092-rdf"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 5
-      },
-      {
-        "tittel": "Zelenskyj anklager Trump for å støtte Russland",
-        "tekst": "Ukrainas president anklager USA for å ta Russlands side etter uenigheter med Donald Trump.",
-        "utdypning": "Under et besøk i Brussel uttrykte Ukrainas president Volodymyr Zelenskyj håp om å avslutte krigen neste år, samtidig som europeiske ledere samlet seg om støtte til Kyiv. Det skjedde etter et offentlig sammenstøt med USAs president Donald Trump, som stilte spørsmål ved Ukrainas vilje til å inngå en avtale. Zelenskyj anklaget i etterkant Washington for å ta Moskvas side.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs"
+            "navn": "BBC",
+            "lenke": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
           },
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russia-s-side/live-80254829?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 2,
-        "vekt": 4
+        "vekt": 3
+      },
+      {
+        "tittel": "Framdrift i EU-prosessen",
+        "tekst": "Ukraina og Moldova har nådd nye milepæler i sine forhandlinger om EU-medlemskap.",
+        "utdypning": "The European Union opened the remaining areas of accession negotiations with Ukraine and Moldova, marking progress in their bids to join the bloc. The move brings Kyiv closer to its goal despite delays linked to Hungary and wartime challenges.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
       }
     ],
     "Verden": [
       {
-        "tittel": "Japan hever renten igjen",
-        "tekst": "Japans sentralbank har hevet renten for tredje gang i år for å få kontroll over inflasjonen.",
-        "utdypning": "Bank of Japan har gjennomført sin tredje renteheving i løpet av året for å dempe prisveksten. Det er det høyeste antallet renteøkninger i landet siden 1989.",
-        "kilder": [
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Japan gjennomfører historisk militæroppbygging",
-        "tekst": "Japan legger om sin sikkerhetsstrategi og øker forsvarsbudsjettet kraftig i møte med økt regional uro.",
-        "utdypning": "Japan har revidert sin sikkerhetsstrategi og gjennomfører sin største militære oppbygging i etterkrigstiden. Myndighetene begrunner det med en sterk følelse av krise i regionen, og endringen vil gjøre landet rustet til å delta i en langvarig regional konflikt.",
+        "tittel": "Historisk militæroppbygging i Japan",
+        "tekst": "Japan øker forsvarsbudsjettet og endrer sikkerhetsstrategien i møte med økende regional uro.",
+        "utdypning": "Japan has revamped its security strategy and hiked its defense budget with the government citing 'a strong sense of crisis' as prompting the move. The shift will allow Japan to fight in a prolonged regional conflict.",
         "kilder": [
           {
             "navn": "DW World",
             "lenke": "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      },
+      {
+        "tittel": "Nye rentehopp i Japan",
+        "tekst": "Japans sentralbank hever renten for tredje gang i år for å kontrollere inflasjonen.",
+        "utdypning": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation, ending the year with the most hikes since 1989.",
+        "kilder": [
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "antall_kilder": 1,

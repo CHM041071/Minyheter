@@ -1,7 +1,7 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "EU advarer om at nasjonale særløsninger og kostnadssprekker for jernbanens signalsystem kan true den militære mobiliteten.",
+      "tekst": "EU advarer om at nasjonale særløsninger på jernbanen kan bremse militær mobilitet i Europa.",
       "kilder": [
         {
           "navn": "NRK",
@@ -10,20 +10,20 @@
       ]
     },
     {
-      "tekst": "Sjøfartsdirektoratets gransking viser at halvparten av de norske sjøfolkene i Deepwater Horizon-katastrofen ikke fikk informasjon om helserisiko.",
+      "tekst": "Politiet advarer mot svært glatte veier på Sør- og Østlandet og ber folk beregne ekstra tid.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/dokumentar/granskingen-klar_-halvparten-av-sjofolkene-sier-de-ikke-fikk-vite-om-helserisiko-1.18095596"
+          "lenke": "https://www.nrk.no/artikkel/politiet-svart-glatt-pa-veiene-1536550"
         }
       ]
     },
     {
-      "tekst": "Senterpartiet-veteran Bjørn Arild Gram åpner opp for å ta over som partileder dersom valgkomiteen og partiet ønsker det.",
+      "tekst": "Romania anklager Russland for å ha angrepet tre lasteskip i landets territorialfarvann.",
       "kilder": [
         {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/nyheter/bjorn-arild-gram_-apen-for-a-ta-over-som-partileder-1.18097735"
+          "navn": "BBC",
+          "lenke": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
@@ -31,8 +31,8 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Advarer mot norske jernbaneløsninger",
-        "tekst": "EU-kommisjonen advarer om at kostnadssprekker og nasjonale særløsninger for jernbanens signalsystem kan bremse militær mobilitet.",
+        "tittel": "EU advarer om jernbaneløsninger",
+        "tekst": "I et ferskt notat advarer EU-kommisjonen om at kostnadssprekker og nasjonale særløsninger for det nye signalsystemet kan bremse militær mobilitet i Europa.",
         "utdypning": "I et ferskt notat advarer EU-kommisjonen om at kostnadssprekker og nasjonale særløsninger for det nye signalsystemet kan bremse militær mobilitet i Europa. I Norge er flere viktige grensebaner forsinket.",
         "kilder": [
           {
@@ -42,58 +42,18 @@
         ],
         "antall_kilder": 1,
         "vekt": 4
-      },
-      {
-        "tittel": "Kritisk gransking av Deepwater Horizon",
-        "tekst": "En ny gransking viser at halvparten av norske sjøfolk ikke fikk vite om helserisikoen under oljekatastrofen i 2010.",
-        "utdypning": "En av fem sjøfolk forteller at de manglet vernemasker da de jobbet midt i oljesølet. Det viser Sjøfartsdirektoratets gransking av arbeidsforholdene til norske sjøfolk som bidro under Deepwater Horizon-katastrofen i 2010.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/dokumentar/granskingen-klar_-halvparten-av-sjofolkene-sier-de-ikke-fikk-vite-om-helserisiko-1.18095596"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Gram åpen for lederverv",
-        "tekst": "Bjørn Arild Gram sier han er åpen for å ta over som partileder hvis partiet ønsker det.",
-        "utdypning": "Gram sier at valgkomiteen har en viktig jobb foran seg. – Jeg har sagt til valgkomiteen at jeg ønsker gjenvalg til sentralstyret, og at jeg er åpen for å ta de posisjonene som komiteen og partiet ønsker at jeg skal ta, sier han til NRK.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/bjorn-arild-gram_-apen-for-a-ta-over-som-partileder-1.18097735"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
       }
     ],
-    "Skandinavia": [
-      {
-        "tittel": "Värmland krever tiltak mot elpriser",
-        "tekst": "Region Värmland krever at energiministeren griper inn mot de kraftig stigende elprisene.",
-        "utdypning": "Elpriserna har stigit kraftigt och oron växer i Värmland – både bland hushåll och i den elintensiva industrin. Nu skriver styret i Region Värmland till energiminister Carl-Oskar Bohlin (M) och kräver besked om stöd och åtgärder.",
-        "kilder": [
-          {
-            "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/lokalt/varmland/styret-i-varmland-pressar-regeringen-om-hoga-elpriser"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      }
-    ],
+    "Skandinavia": [],
     "Norden": [
       {
-        "tittel": "Finland kjøper israelske våpen",
-        "tekst": "Finland kjøper kystartillerisystem fra Israel til tross for at statsministeren uttrykte skepsis.",
-        "utdypning": "Finland purchasing Israeli coastal artillery system, despite PM's opinion. Prime Minister Petteri Orpo (NCP) says he would prefer that Finland not acquire weapons from Israel.",
+        "tittel": "Finlands bank om gjeld og vekst",
+        "tekst": "Finlands økonomi vil vokse raskere i årene som kommer, men gjeldsraten kan overstige 100 prosent, ifølge Finlands Bank.",
+        "utdypning": "Finlands økonomi vil vokse raskere i årene som kommer, men gjeldsraten kan overstige 100 prosent, ifølge Finlands Bank. Finlands offentlige finanser er fremdeles langt fra balanserte.",
         "kilder": [
           {
             "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20263065?origin=rss"
+            "lenke": "https://yle.fi/a/74-20263187?origin=rss"
           }
         ],
         "antall_kilder": 1,
@@ -102,85 +62,20 @@
     ],
     "Europa": [
       {
-        "tittel": "Angrep på Krim-brua",
-        "tekst": "Ukraina skal ha angrepet Krim-brua, noe som førte til midlertidig stans i trafikken.",
-        "utdypning": "Ukraine attacked Russia’s bridge to the annexed peninsula of Crimea early on Friday, a Moscow-installed official said. Traffic was temporarily suspended. The bridge is a key military target for Ukraine and a crucial supply road between Russia and the peninsula, which was illegally annexed in 2014.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
-          },
-          {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 3,
-        "vekt": 5
-      },
-      {
-        "tittel": "Tyske delstater vil vurdere AfD-forbud",
-        "tekst": "Flertallet av Tysklands delstater støtter en kommisjon som skal vurdere om partiet AfD kan forbys.",
-        "utdypning": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution. Germany's Bundesrat has voted to set up a working group to assess legal grounds for banning the far-right Alternative for Germany party (AfD) or cutting off its public funding.",
+        "tittel": "Romania anklager Russland for angrep på lasteskip",
+        "tekst": "Romania anklager Russland for å ha angrepet tre lasteskip i et Natolands farvann, noe som øker bekymringen for russiske hybridangrep.",
+        "utdypning": "Romania anklager Russland for å ha angrepet tre lasteskip i et Natolands farvann, noe som øker bekymringen for russiske hybridangrep. Bekymringen har vokst over hele Europa knyttet til russiske hybridangrep mot land som støtter Ukraina.",
         "kilder": [
           {
             "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 3
-      },
-      {
-        "tittel": "Framdrift i EU-prosessen",
-        "tekst": "Ukraina og Moldova har nådd nye milepæler i sine forhandlinger om EU-medlemskap.",
-        "utdypning": "The European Union opened the remaining areas of accession negotiations with Ukraine and Moldova, marking progress in their bids to join the bloc. The move brings Kyiv closer to its goal despite delays linked to Hungary and wartime challenges.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids"
+            "lenke": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "antall_kilder": 1,
-        "vekt": 3
+        "vekt": 4
       }
     ],
-    "Verden": [
-      {
-        "tittel": "Historisk militæroppbygging i Japan",
-        "tekst": "Japan øker forsvarsbudsjettet og endrer sikkerhetsstrategien i møte med økende regional uro.",
-        "utdypning": "Japan has revamped its security strategy and hiked its defense budget with the government citing 'a strong sense of crisis' as prompting the move. The shift will allow Japan to fight in a prolonged regional conflict.",
-        "kilder": [
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      },
-      {
-        "tittel": "Nye rentehopp i Japan",
-        "tekst": "Japans sentralbank hever renten for tredje gang i år for å kontrollere inflasjonen.",
-        "utdypning": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation, ending the year with the most hikes since 1989.",
-        "kilder": [
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      }
-    ]
+    "Verden": []
   },
   "folg_med": [],
   "senere": [],

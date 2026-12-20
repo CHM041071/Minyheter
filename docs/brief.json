@@ -1,86 +1,59 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Mangel på strømkapasitet gjør at et planlagt gigantdatasenter på Østlandet ikke får strøm før etter 2040.",
+      "tekst": "Romania anklager Russland for droneangrep mot handelsskip i Svartehavet etter at en drone ble skutt ned i rumensk luftrom.",
       "kilder": [
         {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/artikkel/onsker-a-bygge-giga-datasenter-far-ikke-strom-for-etter-2040-1536026"
+          "navn": "France 24",
+          "lenke": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea"
         }
       ]
     },
     {
-      "tekst": "Romania anklager Russland for droneangrep mot tre handelsskip i rumensk farvann, noe EU fordømmer som en alvorlig trussel.",
+      "tekst": "Russiske angrep mot Zaporizjzja har krevd fire liv, mens togtrafikken over Krim-brua er stanset etter ukrainske angrep.",
       "kilder": [
         {
           "navn": "France 24",
-          "lenke": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
+          "lenke": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says"
         }
       ]
     },
     {
-      "tekst": "Amerikansk etterretning mistenker at russiske spioner sto bak en dødelig eksplosjon ved en fabrikk i Serbia.",
+      "tekst": "I Israel nekter statsminister Gadi Eisenkot å bøye av etter voldelige opptøyer og massedemonstrasjoner i Tel Aviv.",
       "kilder": [
         {
-          "navn": "France 24",
-          "lenke": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports"
+          "navn": "BBC World",
+          "lenke": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
   ],
   "saker": {
-    "Norge": [
-      {
-        "tittel": "Må vente til etter 2040 på strøm til datasenter",
-        "tekst": "Det amerikanske selskapet Blackstone ønsker å bygge et av Norges største datasentre. På grunn av strømkøen på Østlandet vil de imidlertid ikke få strøm før etter 2040.",
-        "utdypning": "Kapasitetsmangelen i strømnettet på Østlandet skaper store forsinkelser. Den lange strømkøen rammer ikke bare Blackstones gigantprosjekt, men rammer også annen industri i regionen i mange år fremover.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/onsker-a-bygge-giga-datasenter-far-ikke-strom-for-etter-2040-1536026"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      }
-    ],
+    "Norge": [],
     "Skandinavia": [],
     "Norden": [],
     "Europa": [
       {
-        "tittel": "Romania anklager Russland for droneangrep på skip",
-        "tekst": "Romania anklager Russland for å ha angrepet tre handelsskip i landets farvann. EUs rådspresident fordømmer angrepene som hensynsløse.",
-        "utdypning": "EUs rådspresident António Costa slo fast at droneangrepene mot tre handelsskip i Svartehavet utgjør en alvorlig trussel mot sjøsikkerheten. Romanias president Nicusor Dan uttalte at Russland utvilsomt sto bak angrepene fredag. Hendelsen i NATO-landets farvann føyer seg inn i en voksende europeisk bekymring for russiske hybridangrep mot land som støtter Ukraina.",
+        "tittel": "Russiske droneangrep mot handelsskip i Svartehavet",
+        "tekst": "Romanias president anklager Russland for droneangrep mot tre handelsskip i Svartehavet, der ett skip tok fyr. Et rumensk F-16-jagerfly skjøt samtidig ned en drone i landets luftrom.",
+        "utdypning": "President Nicusor Dan opplyser at angrepene rammet kommersielle fartøyer i Svartehavet. Det er økende frykt for at Moskva søker en eskalering med europeiske land for å undergrave støtten til Ukraina. Hendelsene skaper ytterligere spenning i regionen etter at militære styrker måtte gripe inn mot dronen over rumensk territorium.",
         "kilder": [
           {
             "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Mistenker russiske spioner etter dødelig fabrikk-eksplosjon",
-        "tekst": "Amerikansk etterretning mistenker at russiske militærspioner sto bak en fabrikk-eksplosjon nær Beograd i Serbia. Eksplosjonen krevde minst 16 menneskeliv.",
-        "utdypning": "Eksplosjonen rammet fabrikken Prva Iskra 12. desember og førte til over 1800 skadde i tillegg til de omkomne, ifølge The New York Times. Serbia, som tradisjonelt har vært en alliert av Moskva, har foreløpig ikke fastslått årsaken. Landets myndigheter utelukker ingen muligheter og ber om internasjonal bistand i etterforskningen.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports"
+            "lenke": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea"
           },
           {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 2,
-        "vekt": 3
+        "vekt": 4
       },
       {
-        "tittel": "Russiske angrep rammer infrastruktur i Zaporizjzja",
-        "tekst": "Russiske angrep mot den ukrainske byen Zaporizjzja har krevd minst fire menneskeliv og såret 65 personer det siste døgnet. Også jernbane og energinett ble truffet.",
-        "utdypning": "Ukrainas president Volodymyr Zelenskyj opplyste søndag at både mobilnett, strømnett og jernbane ble rammet i løpet av natten. Samtidig meldte russiske myndigheter at et ukrainsk drone- og rakettangrep mot Krim-broen førte til stans i togtrafikken.",
+        "tittel": "Angrep mot Zaporizjzja og stans på Krim-brua",
+        "tekst": "Russiske angrep har krevd minst fire menneskeliv og såret 65 personer i Zaporizjzja det siste døgnet. Samtidig førte et ukrainsk angrep til stans i togtrafikken over Krim-brua.",
+        "utdypning": "President Volodymyr Zelenskyj melder at de russiske angrepene rammet både jernbanenettet, strømforsyningen og mobilnettet i den sørøstlige ukrainske byen. Ifølge russiske kilder ble togtrafikken over broen stanset etter et ukrainsk drone- og rakettangrep. Tjenestepersoner undersøker nå brokonstruksjonen for eventuelle skader.",
         "kilder": [
           {
             "navn": "France 24",
@@ -93,9 +66,9 @@
     ],
     "Verden": [
       {
-        "tittel": "Voldelige demonstrasjoner mot regjeringen i Israel",
-        "tekst": "Tusenvis av demonstranter har fylt gatene i Tel Aviv med krav om at statsminister Gadi Eisenkot går av. Protestene har utviklet seg til voldelige opptøyer.",
-        "utdypning": "Demonstrasjonene tiltok etter oppfordringer fra tidligere statsminister Benjamin Netanyahu, som krever Eisenkots avgang og oppfordrer til kamp mot regjeringen. Tilhengerne hans har barket sammen i gatene. Statsminister Eisenkot fastholder på sin side at regjeringen overhodet ikke vil overgi seg for presset.",
+        "tittel": "Voldelige demonstrasjoner mot Israels regjering",
+        "tekst": "Tusenvis av demonstranter har samlet seg til opptøyer i Tel Aviv med krav om statsminister Gadi Eisenkots avgang. Eisenkot slår fast at regjeringen ikke vil overgi seg til vold.",
+        "utdypning": "Protestene ble utløst etter oppfordringer fra tidligere statsminister Benjamin Netanyahu, og tusenvis av hans støttespillere fylte gatene. Markeringene på ytre høyrefløy utviklet seg raskt til voldelige sammenstøt med krav om å fjerne den sittende regjeringen. Den nye statsministeren avviser demonstrantenes krav og nekter å bøye av.",
         "kilder": [
           {
             "navn": "BBC World",
@@ -103,23 +76,10 @@
           },
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 2,
-        "vekt": 3
-      },
-      {
-        "tittel": "Sudan forblir verdens største humanitære krise",
-        "tekst": "Krigen i Sudan er fremdeles verdens største humanitære krise. Situasjonen forverres stadig uten tegn til noen snarlig fredsavtale.",
-        "utdypning": "Den humanitære krisen blir stadig dypere samtidig som utenlandske aktører opprettholder og forsterker sine roller i konflikten. Ulike eksterne parter støtter hver sin side, og det foreligger ingen utsikter til en fredsløsning.",
-        "kilder": [
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 1,
         "vekt": 3
       }
     ]

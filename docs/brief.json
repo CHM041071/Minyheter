@@ -1,7 +1,7 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Statsministeren har utnevnt Rune Støstad til ny landbruksminister etter Nils Kristen Sandtrøen.",
+      "tekst": "Statsministeren har utnevnt Rune Støstad til ny landbruksminister i Norge.",
       "kilder": [
         {
           "navn": "NRK",
@@ -10,7 +10,7 @@
       ]
     },
     {
-      "tekst": "Petter Stordalen og Strawberry har vunnet en langvarig skattesak mot Skatteetaten i Høyesterett.",
+      "tekst": "Petter Stordalen og Strawberry fikk medhold i en skattesak mot Skatteetaten i Høyesterett.",
       "kilder": [
         {
           "navn": "NRK",
@@ -19,11 +19,11 @@
       ]
     },
     {
-      "tekst": "Trondheim Spektrum må permittere 33 ansatte etter at deler av anleggene brann ned.",
+      "tekst": "Frostating lagmannsrett har dømt Jørn Andersen til 21 års forvaring for drapet på Marita Løfshus Haugen.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/artikkel/permitterer-tilsette-etter-brannen-i-trondheim-spektrum-1536673"
+          "lenke": "https://www.nrk.no/artikkel/domt-til-21-ars-forvaring-for-drapet-pa-marita-lofshus-haugen-1536622"
         }
       ]
     }
@@ -31,9 +31,22 @@
   "saker": {
     "Norge": [
       {
+        "tittel": "Rune Støstad er ny landbruksminister",
+        "tekst": "Statsministeren har utnevnt Rune Støstad til ny landbruksminister etter Nils Kristen Sandtrøen.",
+        "utdypning": "Mandag varslet statsministeren at Rune Støstad erstatter landbruksminister Nils Kristen Sandtrøen. Utnevnelsen innebærer en endring i regjeringens sammensetning på en sentral ministerpost.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/artikkel/rune-stostad-er-ny-landbruksminister-1536621"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 5
+      },
+      {
         "tittel": "Stordalen vant over Skatteetaten i Høyesterett",
-        "tekst": "Petter Stordalen og Strawberry har fått medhold i en skattesak som har pågått siden 2015.",
-        "utdypning": "Høyesterett har gitt Petter Stordalen og Strawberry medhold i en skattesak som har pågått siden 2015. Retten har i tillegg dømt Skatteetaten til å betale Strawberrys sakskostnader på 460 000 kroner.",
+        "tekst": "Petter Stordalen og Strawberry har vunnet en langvarig skattesak mot Skatteetaten i Høyesterett.",
+        "utdypning": "Petter Stordalen og Strawberry fikk i Høyesterett medhold i en skattesak som har pågått siden 2015, skriver E24. Retten har også dømt Skatteetaten til å betale Strawberrys sakskostnader på 460.000 kroner.",
         "kilder": [
           {
             "navn": "NRK",
@@ -44,26 +57,39 @@
         "vekt": 5
       },
       {
-        "tittel": "Rune Støstad er ny landbruksminister",
-        "tekst": "Statsministeren varsler at Rune Støstad erstatter Nils Kristen Sandtrøen som landbruksminister.",
-        "utdypning": "Mandag ble det kjent gjennom en varsling fra statsministeren at Rune Støstad tar over rollen som landbruksminister. Han erstatter dermed avgåtte Nils Kristen Sandtrøen i regjeringen.",
+        "tittel": "Dømt til 21 års forvaring for drap",
+        "tekst": "Frostating lagmannsrett har opprettholdt dommen på 21 års forvaring for drapet på Marita Løfshus Haugen.",
+        "utdypning": "Frostating lagmannsrett gjer ikkje om på Jørn Andersen sin dom frå tingretten. Dermed står dommen på 21 års forvaring fast for drapet på Marita Løfshus Haugen.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/rune-stostad-er-ny-landbruksminister-1536621"
+            "lenke": "https://www.nrk.no/artikkel/domt-til-21-ars-forvaring-for-drapet-pa-marita-lofshus-haugen-1536622"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 5
+      },
+      {
+        "tittel": "Permitteringer etter brann i Trondheim Spektrum",
+        "tekst": "Brannen i Trondheim Spektrum fører til at 33 ansatte blir permitterte.",
+        "utdypning": "Permitterer tilsette etter brannen i Trondheim Spektrum. 33 tilsette blir permittert etter at delar av Spektrum brann ned.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/artikkel/permitterer-tilsette-etter-brannen-i-trondheim-spektrum-1536673"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
       },
       {
-        "tittel": "Permitteringer etter brann i Trondheim Spektrum",
-        "tekst": "Totalt 33 ansatte blir permittert etter brannen som la deler av Trondheim Spektrum i aske.",
-        "utdypning": "Etter at deler av Trondheim Spektrum brann ned, har ledelsen sett seg nødt til å permittere 33 ansatte. Brannen har ført til store materielle skader og midlertidig stans i driften for de berørte medarbeiderne.",
+        "tittel": "Dobbeltdrapet i Halden: Vil trolig be om tvungent psykisk helsevern",
+        "tekst": "Politiet er ferdig med vitneavhør i dobbeltdrapssaken i Halden, men mangler fortsatt et klart motiv.",
+        "utdypning": "Politiet er ferdig med å avhøre samtlige vitner, men står fortsatt uten et klart motiv. Det vil trolig bli bedt om tvungent psykisk helsevern for siktede.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/permitterer-tilsette-etter-brannen-i-trondheim-spektrum-1536673"
+            "lenke": "https://www.nrk.no/artikkel/dobbeltdrapet-i-halden-vil-trolig-be-om-tvungent-psykisk-helsevern-1535530"
           }
         ],
         "antall_kilder": 1,
@@ -72,9 +98,9 @@
     ],
     "Skandinavia": [
       {
-        "tittel": "Kristersson avventer situasjonen rundt kriserammet stålbolag",
-        "tekst": "Sveriges statsminister Ulf Kristersson vil ikke konkludere om staten vil redde det kriserammede stålbolaget Stegra.",
-        "utdypning": "Statsminister Ulf Kristersson (M) uttalte mandag at det er for tidlig å gi noe svar på om den svenske staten kan gå inn som eier i det kriserammede stålbolaget Stegra. Selskapet opplever store utfordringer, og regjeringen avventer situasjonen før eventuelle beslutninger tas.",
+        "tittel": "Kristersson om kriserammede Stegra: For tidig å si om staten går inn",
+        "tekst": "Sveriges statsminister Ulf Kristersson vil ikke avklare om staten kan bli eier i det kriserammede stålbolaget Stegra.",
+        "utdypning": "Statsminister Ulf Kristersson (M) vil ikke gi besked om staten kan gå in som ägare i det krisdrabbade stålbolaget Stegra. – Det är alldeles för tidigt att säga någonting om den saken, säger han.",
         "kilder": [
           {
             "navn": "SVT",
@@ -85,25 +111,52 @@
         "vekt": 4
       },
       {
-        "tittel": "Åkesson forklarer u-sving om ministerposter",
-        "tekst": "Jimmie Åkesson forklarer i en SVT-dokumentar hvorfor Sverigedemokraterna droppet kravet om ministerposter.",
-        "utdypning": "At Sverigedemokraterna slapp sitt krav om ministerposter var avgjørende for regeringsbildningen i Sverige. I SVT-dokumentaren 'Jakten på makten' forklarer Jimmie Åkesson beslutet. Han opplevde i valgkampen at partiet mistet sin uavhengige identitet i samarbeidets navn.",
+        "tittel": "Ekspert om mulen amerikansk intervensjon på Cuba",
+        "tekst": "Latinamerikakjenner vurderer sjansen for at USA kan gå inn i Cuba som en på fire.",
+        "utdypning": "Donald Trump har sagt at han vil se Kuba \"avklarat\" innan han lämnar Vita huset, mens Kuba hotar med \"ett rent helvete\" om USA går in. – Det är en déjà vu-känsla från hur det gick till inför interventionen i Venezuela, säger Latinamerikakännaren Fredrik Uggla.",
         "kilder": [
           {
             "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/inrikes/akesson-darfor-svangde-sd-om-kravet-pa-ministerposter"
+            "lenke": "https://www.svt.se/nyheter/utrikes/experten-om-uppgifter-om-att-usa-kan-ga-in-i-kuba-en-pa-fyra"
           }
         ],
         "antall_kilder": 1,
         "vekt": 3
       }
     ],
-    "Norden": [],
+    "Norden": [
+      {
+        "tittel": "Finland bevilger 48 millioner euro til energiteknologi",
+        "tekst": "Seks nye energiteknologiprosjekter i Finland får millionstøtte til blant annet biogass og energilagring.",
+        "utdypning": "Government grants €48m to six new energy tech projects. A new biogas plant and five energy storage facilities are among the projects receiving funding.",
+        "kilder": [
+          {
+            "navn": "Yle News",
+            "lenke": "https://yle.fi/a/74-20263548?origin=rss"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      },
+      {
+        "tittel": "170 omkom i veitrafikken i Finland i fjor",
+        "tekst": "Fjorårets statistikk viser at 170 personer mistede livet på finske veier, med økning for fotgjengere og syklister.",
+        "utdypning": "170 people died in road accidents in Finland last year. Pedestrian and cyclist fatalities also increased according to the reported figures.",
+        "kilder": [
+          {
+            "navn": "Yle News",
+            "lenke": "https://yle.fi/a/74-20263675?origin=rss"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      }
+    ],
     "Europa": [
       {
-        "tittel": "Polske myndigheter pågripet fire for russisk sabotasje",
-        "tekst": "Fire polske statsborgere er pågrepet for å ha utført og planlagt sabotasjeaksjoner på vegne av Russland.",
-        "utdypning": "Polske myndigheter pågripet mandag fire polske statsborgere siktet for sabotasje på vegne av Russland. To av dem anklages for å ha utført et branntilløp mot en fasilitet for ukrainske flyktninger i Rigas hovedstad i Latvia, mens de to andre skal ha planlagt å sette fyr på et lager i den polske havnebyen Gdansk.",
+        "tittel": "Polen arresterer fire for påstått russisk sabotasje",
+        "tekst": "Polske myndigheter har pågrepet fire personer mistenkt for sabotasje og planlegging av angrep på vegne av Russland.",
+        "utdypning": "Polish authorities on Monday arrested four Polish nationals suspected of carrying out and plotting sabotage attacks on behalf of Russia. Two of them are accused of carrying out an arson attack against a facility supporting Ukrainian refugees in Latvia's capital Riga, while the other two were allegedly preparing to set fire to a warehouse in the Polish port city of Gdansk.",
         "kilder": [
           {
             "navn": "France 24",
@@ -114,9 +167,9 @@
         "vekt": 5
       },
       {
-        "tittel": "Ukraina angrep Krim-broen på nytt",
-        "tekst": "Togtrafikken på Krim-broen står stille etter et større ukrainsk drone- og missilangrep.",
-        "utdypning": "Togtjenestene på den symbolske broen som binder sammen det annekterte Krim med Russland forblir innstilt etter et ukrainsk angrep. Russland hevder Ukraina avfyrte over 200 droner og missiler mot broen, som allerede var skadet fra før. Russiske jernbanemyndigheter opplyser at togene stanses inntil en fullstendig inspeksjon er gjennomført.",
+        "tittel": "Nytt angrep mot Krim-brua rammer togtrafikken",
+        "tekst": "Togtrafikken over Krim-brua er stanset etter et nytt angrep som ifølge Moskva omfattet over 200 droner og missiler.",
+        "utdypning": "Train services on the symbolic bridge linking annexed Crimea to Russia remain suspended, a day after what Moscow describes as a Ukrainian attack, amid preparations for a possible Christmas ceasefire between the two countries. Russia says Ukraine launched more than 200 drones and missiles in the latest assault on the already-damaged bridge. Road traffic has been suspended for weeks following previous attacks, while Russian railway services say trains will remain halted until a full inspection has been completed.",
         "kilder": [
           {
             "navn": "France 24",
@@ -127,32 +180,58 @@
         "vekt": 5
       },
       {
-        "tittel": "Britisk ektemann dømt til livstid for voldtekt",
-        "tekst": "En britisk mann er dømt til livstid i fengsel for å ha dopet ned og voldtatt sin kone over 13 år.",
-        "utdypning": "En britisk mann som dopet ned sin ubevisste kone og inviterte fremmede til å misbruke henne, ble mandag dømt til livsvarig fengsel med en minstetid på 24 år. Philip Young, en tidligere konservativ lokalpolitiker, innrømmet 56 anklager om overgrep begått over en periode på 13 år. Saken har blitt sammenlignet med den kjente Gisèle Pelicot-saken i Frankrike.",
+        "tittel": "Macron besøker fredsbevarende styrker i Libanon",
+        "tekst": "Frankrikes president Emmanuel Macron har besøkt franske soldater i Libanon og tatt til orde for en ny multinasjonal misjon.",
+        "utdypning": "French President Emmanuel Macron arrived in Lebanon on Monday to celebrate an early Christmas with French troops deployed as part of a United Nations peacekeeping mission, whose mandate is set to expire at the end of this year. Earlier, France's top diplomat Jean-Noël Barrot briefly entered Gaza on Monday to deliver aid, in the first such visit by a foreign minister since the war.",
         "kilder": [
           {
             "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise"
           }
         ],
-        "antall_kilder": 2,
-        "vekt": 3
+        "antall_kilder": 1,
+        "vekt": 4
       }
     ],
     "Verden": [
       {
-        "tittel": "FN advarer om økt hungersnød i Sør-Sudan",
+        "tittel": "USAs Kongres vedtar eksportrestriksjoner på KI-brikker",
+        "tekst": "USAs Kongress har godkjent nye restriksjoner på eksport av kunstig intelligens-brikker for å hindre Kina i å få tilgang til kritisk teknologi.",
+        "utdypning": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology. The measures aim to keep China from acquiring chips vital to the artificial intelligence industry. Beijing called the US measures 'egregious,' and leaders in the EU and the Netherlands were also critical of the decision.",
+        "kilder": [
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 2,
+        "vekt": 4
+      },
+      {
+        "tittel": "FN-organisasjon advarer om fare for hungersnød i Sør-Sudan",
         "tekst": "FN-støttede eksperter advarer om at deler av Sør-Sudan kan rammes av hungersnød innen utgangen av mars.",
-        "utdypning": "FN-støttede eksperter på mattrygghet advarer om at hungersnød kan ramme deler av Sør-Sudan innen slutten av mars. Fornyede kamper, begrensninger i nødhjelpstilgangen og kutt i finansiering har forverret landets alvorlige sultkrise.",
+        "utdypning": "UN-backed food security experts have warned that famine could strike parts of South Sudan by the end of March. Renewed fighting, access to aid restrictions and funding cuts have deepened the country’s hunger crisis, prompting the UN food agency to scale up efforts.",
         "kilder": [
           {
             "navn": "DW World",
             "lenke": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      },
+      {
+        "tittel": "Iran lover hevn etter angrep i Irak",
+        "tekst": "Irans øverste sikkerhetstjenestemann lover hevn etter droneangrep i Irak som drepte iranske personer.",
+        "utdypning": "Iran's top security official vowed revenge on those responsible for strikes in Iraq that killed Iranian figures. The US was reportedly behind the latest drone strike in a southern Iraqi governorate.",
+        "kilder": [
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 1,

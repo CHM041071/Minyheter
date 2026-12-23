@@ -1,29 +1,29 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Torskekvotene i Norge økes for første gang på seks år, mens seikvoten kuttes med 22 prosent.",
-      "kilder": [
-        {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/artikkel/aukar-torskekvotene-for-forste-gong-pa-seks-ar-1536773"
-        }
-      ]
-    },
-    {
-      "tekst": "Polske myndigheter har pågrepet fire personer mistenkt for russisk sabotasje i Polen og Latvia.",
-      "kilder": [
-        {
-          "navn": "France 24",
-          "lenke": "https://www.france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia"
-        }
-      ]
-    },
-    {
-      "tekst": "Ukraina og Russland intensiverer angrep mot broer i forkant av en mulig julevåpenhvile.",
+      "tekst": "Russiske angrep rammer Ukraina hardt like før en planlagt julevåpenhvile trer i kraft.",
       "kilder": [
         {
           "navn": "BBC",
-          "lenke": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+          "lenke": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "tekst": "USAs president Donald Trump har møtt Israels nye statsminister Gadi Eisenkot for samtaler.",
+      "kilder": [
+        {
+          "navn": "BBC World",
+          "lenke": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "tekst": "IMF godkjenner nye lån til Ukraina samtidig som landets statsgjeld og økonomiske utfordringer vokser.",
+      "kilder": [
+        {
+          "navn": "DW World",
+          "lenke": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf"
         }
       ]
     }
@@ -31,26 +31,26 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Første økning i torskekvotene på seks år",
-        "tekst": "Torskekvotene økes for første gang på seks år. Samtidig reduseres seikvoten med 22 prosent, noe som skaper uro for bestanden.",
-        "utdypning": "",
+        "tittel": "Trump møtte Israels nye statsminister",
+        "tekst": "USAs president Donald Trump har møtt Israels nye statsminister Gadi Eisenkot for første gang.",
+        "utdypning": "USAs president Donald Trump møtte nylig Israels nye statsminister Gadi Eisenkot. Møtet tok for seg situasjonen i Midtøsten og mulige grep videre i regionen.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/aukar-torskekvotene-for-forste-gong-pa-seks-ar-1536773"
+            "lenke": "https://www.nrk.no/artikkel/trump-motte-israels-nye-statsminister-varsler-stotte-til-ny-gaza-offensiv-1536818"
           }
         ],
         "antall_kilder": 1,
-        "vekt": 4
+        "vekt": 5
       },
       {
-        "tittel": "Krav om innstramming i etterlønn for kommunedirektører",
-        "tekst": "Flere kommunedirektører har gått rett over i nye toppjobber med full etterlønn. Både Høyre og SV krever nå strengere regler.",
-        "utdypning": "Statsråden ønsker på sin side at kommunene selv skal få avgjøre praksisen rundt etterlønn. Partiene reagerer på at offentlige ledere kan heve dobbel lønn ved overgang til nye stillinger.",
+        "tittel": "Usikker framtid for Israels statsminister",
+        "tekst": "Gadi Eisenkots møte med Donald Trump kan styrke hans politiske posisjon på hjemmebane.",
+        "utdypning": "Samtidig som politiske motstandere i Israel forsøker å styrte den ferske statsministeren Gadi Eisenkot, kan det diplomatiske møtet med USAs president Donald Trump hjelpe ham politisk.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/reagerer-pa-dobbeltlonn-statsraden-vil-la-kommunene-bestemme-selv-1536800"
+            "lenke": "https://www.nrk.no/artikkel/hvor-trygt-sitter-eisenkot-1536645"
           }
         ],
         "antall_kilder": 1,
@@ -61,39 +61,34 @@
     "Norden": [],
     "Europa": [
       {
-        "tittel": "Pågrepet for russisk sabotasje i Polen og Latvia",
-        "tekst": "Polske myndigheter har pågrepet fire polske statsborgere, mistenkt for å utføre og planlegge sabotasjeangrep på vegne av Russland.",
-        "utdypning": "To av personene anklages for å ha satt fyr på et støttesenter for ukrainske flyktninger i Latvias hovedstad Riga. De to andre skal ifølge politiet ha forberedt et brannangrep mot et lagerbygg i den polske havnebyen Gdansk. Pågripelsene skjedde mandag.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Angrep mot broer før mulig våpenhvile",
-        "tekst": "Både Russland og Ukraina trapper opp angrepene mot broer like før en varslet julevåpenhvile.",
-        "utdypning": "Våpenhvilen er tiltenkt å gi tre korte pauser i kampene over jul, nyttår og ortodoks jul. Eksperter påpeker at begge parter har et sterkt behov for en pause nå, og det diskuteres om dette kan bane vei for en mer langvarig stans. Opptrappingen skjer samtidig som Ukraina melder om vellykket oppskyting av et nytt ballistisk missil.",
+        "tittel": "Russiske angrep i Ukraina før våpenhvile",
+        "tekst": "Russiske angrep har drept minst ti personer i Ukraina timer før en planlagt julevåpenhvile.",
+        "utdypning": "Blant de drepte i Zaporizjzja er en mor og hennes to døtre, mens omfattende angrep mot Kyiv har kuttet strømmen til tusenvis av innbyggere. Angrepene kommer like før den første av tre avtalte julevåpenhviler etter planen skal tre i kraft onsdag kveld. Samtidig melder Ukraina å ha brukt en egenprodusert ballistisk missil mot et russisk militært mål.",
         "kilder": [
           {
             "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+            "lenke": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire"
           },
           {
             "navn": "DW",
             "lenke": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-eu-2092-rdf"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 2,
-        "vekt": 3
+        "antall_kilder": 4,
+        "vekt": 5
       },
       {
-        "tittel": "Ukraina melder om vellykket test av nytt ballistisk missil",
-        "tekst": "Ukraina opplyser at landets nye egenutviklede ballistiske missil, FP-7, for første gang har truffet et russisk militærmål.",
-        "utdypning": "President Volodymyr Zelenskyj bekrefter angrepet mot målet i Russland. Samtidig er myndighetene i Kyiv og Washington i samtaler om fremtidige luftvernleveranser og de kommende våpenhvilene i høytiden.",
+        "tittel": "Ukraina hevder vellykket bruk av eget ballistisk missil",
+        "tekst": "Ukrainske myndigheter opplyser at de har brukt et egenutviklet ballistisk missil mot et russisk mål.",
+        "utdypning": "President Volodymyr Zelensky bekrefter at det nasjonalt utviklede missilet FP-7 har truffet et russisk mål for første gang. Utviklingen skjer samtidig som Kyiv og Washington diskuterer kommende høytidsvåpenhviler og forsyninger av luftvern.",
         "kilder": [
           {
             "navn": "BBC",
@@ -105,35 +100,48 @@
           }
         ],
         "antall_kilder": 2,
-        "vekt": 3
+        "vekt": 4
+      },
+      {
+        "tittel": "Zelensky reagerer sterkt på russiske rakettangrep",
+        "tekst": "Ukrainas president kaller de nyeste russiske angrepene for ondskap.",
+        "utdypning": "Ukrainas president Volodymyr Zelensky kritiserer Russland hardt etter at landet avfyrte nesten 30 ballistiske missiler i løpet av et massivt angrep. Angrepene fant sted bare dager før en serie planlagte julevåpenhviler, som både Moskva og Kyiv har lovet å overholde.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
       }
     ],
     "Verden": [
       {
-        "tittel": "Droneangrep i Irak skaper spenninger",
-        "tekst": "Fire personer er drept i et droneangrep mot en bil i Sør-Irak. Iran anklager USA for å stå bak angrepet.",
-        "utdypning": "Lokale medier melder at fire forkullede lik ble funnet i bilen, og at en kommandant i Kataib Hizbollah skal være blant de drepte. Ifølge iranske opplysninger mistet tre iranere og én iraker livet. USA har foreløpig ikke kommentert anklagene om angrepet.",
+        "tittel": "Ingen umiddelbare planer om nye angrep mot Iran",
+        "tekst": "Donald Trump avviser umiddelbare planer om nye militære aksjoner mot Iran etter møte med Israels statsminister.",
+        "utdypning": "Etter sitt første møte med Israels nye statsminister Gadi Eisenkot, tonede USAs president Donald Trump ned sannsynligheten for nye militære angrep mot Iran. De to lederne diskuterte også situasjonen i Gaza og Syria, der Eisenkot omtalte Trump som Israels beste venn.",
         "kilder": [
           {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf"
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 2,
         "vekt": 3
       },
       {
-        "tittel": "Trumps våpenhvileplan for Gaza møter motstand",
-        "tekst": "Gjennomføringen av Donald Trumps 20-punkts våpenhvileplan for Gaza står fast på grunn av politisk vranglås.",
-        "utdypning": "Planen skisserer en vei fremover for Gazastripen, men gjennomføringen hindres av betydelige utfordringer knyttet til sikkerhet og styresett. Uenighetene fører til full stans i prosessen.",
+        "tittel": "IMF godkjenner milliardlån til Ukraina",
+        "tekst": "Det internasjonale pengefondet innvilger 1,6 milliarder dollar til Ukraina, men advarer om svært høy statsgjeld.",
+        "utdypning": "IMF har godkjent utbetalingen av 1,6 milliarder dollar til Kyiv, men advarer samtidig om at landets offentlige gjeld kan overstige 130 prosent av BNP innen 2028. Den globale långiveren forventer at Russlands krigføring vil fortsette gjennom hele neste år.",
         "kilder": [
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 1,
@@ -144,5 +152,5 @@
   "folg_med": [],
   "senere": [],
   "modus": "ai",
-  "modell": "gemini-3.8-flash"
+  "modell": "gemini-3.5-flash-lite"
 }

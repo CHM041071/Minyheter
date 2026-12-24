@@ -1,7 +1,7 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Finland har skutt ned en mistenkt drøner nær Pihtipudas, og forsvarskomiteen kaller situasjonen alvorlig og eksepsjonell.",
+      "tekst": "Finland har skutt ned et mistenkt flyvende mål over finsk luftrom, noe som betegnes som en alvorlig situasjon i nærområdet.",
       "kilder": [
         {
           "navn": "NRK",
@@ -10,20 +10,20 @@
       ]
     },
     {
-      "tekst": "Russiske angrep rammet Kyiv og Zaporizjzja like før en planlagt julevåpenhvile, og flere sivile ble drepes.",
+      "tekst": "En 48-timers julevåpenhvile har trådt i kraft mellom Russland og Ukraina etter omfattende angrep mot flere ukrainske byer.",
       "kilder": [
         {
-          "navn": "BBC",
-          "lenke": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+          "navn": "France 24",
+          "lenke": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
         }
       ]
     },
     {
-      "tekst": "Emilie Enger Mehl har landet i Norge og uttaler at hun trenger betenkningstid før hun avgjør om hun stiller som Sp-leder.",
+      "tekst": "USA og Kina er blitt enige om å forlenge sin midlertidige handelsavtale med ytterligere seks måneder.",
       "kilder": [
         {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/nyheter/mehl-sier-hun-har-behov-for-betenkningstid-1.18098224"
+          "navn": "BBC World",
+          "lenke": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
@@ -31,9 +31,9 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Finland skjøt ned mistenkt flyvende mål",
-        "tekst": "Finland har for første gang siden andre verdenskrig åpnet ild mot et fiendtlig mål etter at en drøner krysset grensen.",
-        "utdypning": "Finland åpnet ild mot et fiendtlig mål for første gang siden andre verdenskrig, etter at en mistenkt drøner krysset landets østlige grense. Enheten ble intercepted av Hornet-jagerfly nær byen Pihtipudas. Lederen for den finske forsvarskomiteen kaller hendelsen en alvorlig og eksepsjonell situasjon.",
+        "tittel": "Finland skjøt ned mistenkt mål",
+        "tekst": "Finland har åpnet ild mot et fiendtlig mål for første gang siden andre verdenskrig etter at en enhet krysset østgrensen.",
+        "utdypning": "Enheten ble avskjært og skutt ned av Hornet jagerfly nær byen Pihtipudas etter å ha krenket finsk luftrom. Lederen for den finske forsvarskomiteen kaller hendelsen en alvorlig og eksepsjonell situasjon. Det finske flyvåpenet opplyser at søket etter vrakdelene pågår, og president Alexander Stubb peker på at krigen i nabolaget merkes i Finland.",
         "kilder": [
           {
             "navn": "NRK",
@@ -48,9 +48,9 @@
         "vekt": 5
       },
       {
-        "tittel": "Odd Rune Berg dømt til fengsel i Russland",
-        "tekst": "Kirkenes-mannen Odd Rune Berg er dømt til fire års fengsel i Russland etter å ha hatt 12 gjenglemte patroner i bilen.",
-        "utdypning": "Forsvareren til Odd Rune Berg mener de 12 gjenglemte patronene i bilen burde være en bagatell, og ber norske myndigheter hjelpe den syke mannen før det ender katastrofalt i fengselet. Saken har vakt reaksjoner på norsk hold.",
+        "tittel": "Nordmann dømt til fengsel i Russland",
+        "tekst": "Kirkenes-mannen Odd Rune Berg er dømt til fire års fengsel i Russland etter å ha blitt gjenfunnet med 12 patroner i bilen.",
+        "utdypning": "Forsvareren mener patronene burde være en bagatell og ber norske myndigheter om hjelp for den syke mannen. Advokaten frykter at fengselsoppholdet kan ende katastrofalt for Berg.",
         "kilder": [
           {
             "navn": "NRK",
@@ -61,9 +61,9 @@
         "vekt": 5
       },
       {
-        "tittel": "Mehl tar betenkningstid om Sp-lederverv",
-        "tekst": "Emilie Enger Mehl har landet i Norge og vil tenke mer på om hun skal ta over etter Trygve Slagsvold Vedum.",
-        "utdypning": "Emilie Enger Mehl landet på Gardermoen etter fullførte studier i Asia og ble møtt av pressen med spørsmål om Senterparti-ledervervet. Hun har sagt at hun stiller seg til disposisjon for valgkomiteen, men understreker at hun har lyst til å tenke mer på det store spørsmålet.",
+        "tittel": "Mehl tar betenkningstid om SP-lederverv",
+        "tekst": "Emilie Enger Mehl har landet i Norge og åpner opp om en mulighet til å overta ledervervet i Senterpartiet.",
+        "utdypning": "Mehl ble mød av pressen på flyplassen og bekreftet at hun stiller seg til disposisjon for valgkomiteen etter at Trygve Slagsvold Vedum har gått av. Hun understreker at hun trenger betenkningstid på det store spørsmålet før hun konkluderer.",
         "kilder": [
           {
             "navn": "NRK",
@@ -74,38 +74,87 @@
         "vekt": 4
       }
     ],
-    "Skandinavia": [],
-    "Norden": [],
+    "Skandinavia": [
+      {
+        "tittel": "Svensk oppmerksomhet om nedskutt drøner i Finland",
+        "tekst": "Svenske medier dekker bredt at Finland har skutt ned en mistenkt drøner over sentrale deler av landet.",
+        "utdypning": "Det finske flyvåpenet har ennå ikke villet uttale seg om hvilken stat farkosten kom fra, mens søket etter vrakrester fortsetter. President Alexander Stubb uttaler at konsekvensene av krigen i nærområdet nå merkes direkte i Finland.",
+        "kilder": [
+          {
+            "navn": "SVT",
+            "lenke": "https://www.svt.se/nyheter/utrikes/finland-har-skjutit-ned-misstankt-dronare"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      }
+    ],
+    "Norden": [
+      {
+        "tittel": "Finske myndigheter etterforsker nedskutt objekt",
+        "tekst": "Finske myndigheter har startet etterforskning etter at luftforsvaret skjøt ned et objekt over det sentrale Finland onsdag.",
+        "utdypning": "Objektet ble skutt ned av jagerfly, men myndighetene har frem til torsdag ikke kunnet bekrefte nøyaktig hva enheten er eller hvor den kom fra. Det pågår nå tekniske undersøkelser for å fastslå farkostens opprinnelse.",
+        "kilder": [
+          {
+            "navn": "Yle News",
+            "lenke": "https://yle.fi/a/74-20263965?origin=rss"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      }
+    ],
     "Europa": [
       {
-        "tittel": "Russiske angrep rammer Ukraina før våpenhvile",
-        "tekst": "Russiske missilangrep har drept minst ti personer i Ukraina like før en fremforhandlet julevåpenhvile skulle tre i kraft.",
-        "utdypning": "Tensions er høye i Ukraina idet den første av tre planlagte julevåpenhviler står for tur. Russiske angrep mot Kyiv og Zaporizjzja har drept flere sivile, deriblant en mor og hennes to døtre, og kuttet strømmen til tusenvis. Samtidig melder Ukraina om vellykket bruk av sitt første egenproduserte ballistiske missil.",
+        "tittel": "Våpenhvile i Ukraina etter dødelige angrep",
+        "tekst": "En skjør 48-timers julevåpenhvile trådte i kraft sent onsdag kveld etter en rekke russiske rakett- og droneangrep.",
+        "utdypning": "Angrepene krevde minst tolv menneskeliv på tvers av Ukraina, inkludert en mor og hennes to døtre i Zaporizhzhia, og kuttet strømmen til tusenvis i Kyiv. Både Moskva og Kyiv har truet med umiddelbar gjengjeldelse dersom pausen brytes, mens ukrainske myndigheter melder om Røde Kors-kontorer rammet like før avtalen startet.",
         "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
+          },
           {
             "navn": "BBC",
             "lenke": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire"
-          },
-          {
-            "navn": "DW",
-            "lenke": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-eu-2092-rdf"
-          },
-          {
             "navn": "DW World",
             "lenke": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "antall_kilder": 4,
         "vekt": 5
       },
       {
-        "tittel": "Dødelig fabrikkeksplosjon i Serbia",
-        "tekst": "En eksplosjon på en serbisk ammunisjonsfabrikk som krevde 20 liv, setter søkelyset på forholdet til Russland.",
-        "utdypning": "Allegations om russisk involvering i eksplosjonen ved en serbisk eksplosivfabrikk har skapt spenninger. Russland hevder serbiske selskaper i hemmelighet har levert ammunisjon til Ukraina via NATO-land, noe som har anstrengt relasjonene mellom de tradisjonelle allierte.",
+        "tittel": "Europa krever forlenging av Ukraina-våpenhvile",
+        "tekst": "Fem europeiske stormakter og EU oppfordrer til at julevåpenhvilen i Ukraina forlenges til en periode på to uker.",
+        "utdypning": "Uttalelsen kommer i tråd med oppfordringer fra Ukrainas president Volodymyr Zelenskyj, som håper partene kan unngå å returnere til full krig. Planen innebærer at nye våpenhviler skal samordnes med det nye året og den ortodokse feiringen.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "antall_kilder": 3,
+        "vekt": 4
+      },
+      {
+        "tittel": "Dødelig fabrikkeksplosjon setter søkelys på Serbia og Russland",
+        "tekst": "En eksplosjon ved en serbisk eksplosivfabrikk som krevde 20 liv, skaper spenning i relasjonen mellom Serbia og Russland.",
+        "utdypning": "Hendingen har løftet frem påstander om russisk involvering og anklager om at serbiske selskaper i hemmelighet har levert ammunisjon til Ukraina via NATO-land. Dette har bidratt til å kjøle ned de tradisjonelt tette båndene mellom de to allierte.",
         "kilder": [
           {
             "navn": "France 24",
@@ -118,9 +167,26 @@
     ],
     "Verden": [
       {
-        "tittel": "Trump og Eisenkot om Iran og Gaza",
-        "tekst": "USAs president Donald Trump sier det ikke er noen umiddelbare planer om militære aksjoner mot Iran etter møte med Israels statsminister.",
-        "utdypning": "I sitt første møte med USAs president omtalte Israels nye statsminister Gadi Eisenkot Trump som 'den beste venner av Israel'. Under samtalen ble også situasjonen i Gaza og Syria diskutert, og Trump avviste rykter om umiddelbare angrep mot Iran.",
+        "tittel": "USA og Kina forlenger handelstruse",
+        "tekst": "USA og Kina er blitt enige om å forlenge sin midlertidige handelsavtale med seks måneder.",
+        "utdypning": "USAs president Donald Trump har uttrykt støtte til forlengelsen, som skjer samtidig som Washington vurderer nye og strengere restriksjoner på kinesisk tilgang til avanserte KI-brikker. Beijing har kritisert de foreslåtte tiltakene, og avtalen henger fremdeles i en tynn tråd.",
+        "kilder": [
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 2,
+        "vekt": 4
+      },
+      {
+        "tittel": "Trump og Israels statsminister diskuterte Iran",
+        "tekst": "USAs president Donald Trump utelukker umiddelbare nye militære aksjoner mot Iran etter møte med Israels nye statsminister.",
+        "utdypning": "Under sitt første møte med Gadi Eisenkot diskuterte de to lederne også situasjonen i Gaza og Syria. Den nye israelske statsministeren omtalte i forkant Trump som «Israels beste venn».",
         "kilder": [
           {
             "navn": "BBC World",
@@ -136,8 +202,8 @@
       },
       {
         "tittel": "IMF utbetaler nye milliarder til Ukraina",
-        "tekst": "IMF har godkjent 1,6 milliarder dollar til Ukraina, men advarer om at landets offentlige gjeld kan passere 130 prosent.",
-        "utdypning": "Det internasjonale pengefondet (IMF) har godkjent nye midler til Kyiv, men advarer samtidig om at statsgjelden kan bli svært høy mot 2028. Långiveren forventer at krigen vil fortsette gjennom hele neste år.",
+        "tekst": "Det internasjonale pengefondet (IMF) har godkjent et nytt lån på 1,6 milliarder dollar til Ukraina, men advarer om høy gjeld.",
+        "utdypning": "IMF anslår at landets offentlige gjeld kan passere 130 prosent av BNP innen 2028. Pengefondet legger til grunn at krigen mot Russland vil fortsette gjennom hele neste år.",
         "kilder": [
           {
             "navn": "DW World",

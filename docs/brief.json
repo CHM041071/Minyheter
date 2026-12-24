@@ -1,25 +1,25 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Finland har skutt ned et mistenkt flyvende mål over finsk luftrom, noe som betegnes som en alvorlig situasjon i nærområdet.",
-      "kilder": [
-        {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/artikkel/drone-eller-missil-skutt-ned-over-finland-1536858"
-        }
-      ]
-    },
-    {
-      "tekst": "En 48-timers julevåpenhvile har trådt i kraft mellom Russland og Ukraina etter omfattende angrep mot flere ukrainske byer.",
+      "tekst": "Ukraina og Russland observerer en midlertidig julevåpenhvile trass i meldinger om brudd fra begge sider.",
       "kilder": [
         {
           "navn": "France 24",
-          "lenke": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
+          "lenke": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
         }
       ]
     },
     {
-      "tekst": "USA og Kina er blitt enige om å forlenge sin midlertidige handelsavtale med ytterligere seks måneder.",
+      "tekst": "Ukrainske myndigheter og europeiske allierte ber om at den midlertidige våpenhvilen blir forlenget til januar.",
+      "kilder": [
+        {
+          "navn": "France 24",
+          "lenke": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors"
+        }
+      ]
+    },
+    {
+      "tekst": "USA og Kina er blitt enige om å forlenge sin handelsvåpenhvile med seks måneder.",
       "kilder": [
         {
           "navn": "BBC World",
@@ -31,109 +31,39 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Finland skjøt ned mistenkt mål",
-        "tekst": "Finland har åpnet ild mot et fiendtlig mål for første gang siden andre verdenskrig etter at en enhet krysset østgrensen.",
-        "utdypning": "Enheten ble avskjært og skutt ned av Hornet jagerfly nær byen Pihtipudas etter å ha krenket finsk luftrom. Lederen for den finske forsvarskomiteen kaller hendelsen en alvorlig og eksepsjonell situasjon. Det finske flyvåpenet opplyser at søket etter vrakdelene pågår, og president Alexander Stubb peker på at krigen i nabolaget merkes i Finland.",
+        "tittel": "Trump forventer at våpenhviler holder",
+        "tekst": "Etter dramatiske timer i Kyiv la Russland og Ukraina ned våpnene lille julaften, og USAs president forventer at våpenhvilen holdes.",
+        "utdypning": "Etter dramatiske timer i Kyiv la Russland og Ukraina ned våpnene lille julaften. Nå forventer USAs president Donald Trump at julevåpenhvilen overholdes av partene.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/drone-eller-missil-skutt-ned-over-finland-1536858"
-          },
-          {
-            "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20263893?origin=rss"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 5
-      },
-      {
-        "tittel": "Nordmann dømt til fengsel i Russland",
-        "tekst": "Kirkenes-mannen Odd Rune Berg er dømt til fire års fengsel i Russland etter å ha blitt gjenfunnet med 12 patroner i bilen.",
-        "utdypning": "Forsvareren mener patronene burde være en bagatell og ber norske myndigheter om hjelp for den syke mannen. Advokaten frykter at fengselsoppholdet kan ende katastrofalt for Berg.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/odd-rune-berg-domt-til-fire-ars-fengsel-i-russland-1536835"
+            "lenke": "https://www.nrk.no/artikkel/trump-forventer-at-vapenhviler-holder-1536826"
           }
         ],
         "antall_kilder": 1,
         "vekt": 5
       },
       {
-        "tittel": "Mehl tar betenkningstid om SP-lederverv",
-        "tekst": "Emilie Enger Mehl har landet i Norge og åpner opp om en mulighet til å overta ledervervet i Senterpartiet.",
-        "utdypning": "Mehl ble mød av pressen på flyplassen og bekreftet at hun stiller seg til disposisjon for valgkomiteen etter at Trygve Slagsvold Vedum har gått av. Hun understreker at hun trenger betenkningstid på det store spørsmålet før hun konkluderer.",
+        "tittel": "Vil ha forlenga julefred i Ukraina",
+        "tekst": "Ukraina og europeiske allierte ber om å få på plass ein samanhengande julevåpenkvile i krigen.",
+        "utdypning": "Ukraina og europeiske allierte ber om en sammenhengende julevåpenhvile for å skape en midlertidig stopp i kampene.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/mehl-sier-hun-har-behov-for-betenkningstid-1.18098224"
+            "lenke": "https://www.nrk.no/artikkel/vil-ha-forlenga-julefred-i-blodig-krig-1536913"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
       }
     ],
-    "Skandinavia": [
-      {
-        "tittel": "Svensk oppmerksomhet om nedskutt drøner i Finland",
-        "tekst": "Svenske medier dekker bredt at Finland har skutt ned en mistenkt drøner over sentrale deler av landet.",
-        "utdypning": "Det finske flyvåpenet har ennå ikke villet uttale seg om hvilken stat farkosten kom fra, mens søket etter vrakrester fortsetter. President Alexander Stubb uttaler at konsekvensene av krigen i nærområdet nå merkes direkte i Finland.",
-        "kilder": [
-          {
-            "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/utrikes/finland-har-skjutit-ned-misstankt-dronare"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      }
-    ],
-    "Norden": [
-      {
-        "tittel": "Finske myndigheter etterforsker nedskutt objekt",
-        "tekst": "Finske myndigheter har startet etterforskning etter at luftforsvaret skjøt ned et objekt over det sentrale Finland onsdag.",
-        "utdypning": "Objektet ble skutt ned av jagerfly, men myndighetene har frem til torsdag ikke kunnet bekrefte nøyaktig hva enheten er eller hvor den kom fra. Det pågår nå tekniske undersøkelser for å fastslå farkostens opprinnelse.",
-        "kilder": [
-          {
-            "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20263965?origin=rss"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      }
-    ],
+    "Skandinavia": [],
+    "Norden": [],
     "Europa": [
       {
-        "tittel": "Våpenhvile i Ukraina etter dødelige angrep",
-        "tekst": "En skjør 48-timers julevåpenhvile trådte i kraft sent onsdag kveld etter en rekke russiske rakett- og droneangrep.",
-        "utdypning": "Angrepene krevde minst tolv menneskeliv på tvers av Ukraina, inkludert en mor og hennes to døtre i Zaporizhzhia, og kuttet strømmen til tusenvis i Kyiv. Både Moskva og Kyiv har truet med umiddelbar gjengjeldelse dersom pausen brytes, mens ukrainske myndigheter melder om Røde Kors-kontorer rammet like før avtalen startet.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
-          },
-          {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "antall_kilder": 4,
-        "vekt": 5
-      },
-      {
-        "tittel": "Europa krever forlenging av Ukraina-våpenhvile",
-        "tekst": "Fem europeiske stormakter og EU oppfordrer til at julevåpenhvilen i Ukraina forlenges til en periode på to uker.",
-        "utdypning": "Uttalelsen kommer i tråd med oppfordringer fra Ukrainas president Volodymyr Zelenskyj, som håper partene kan unngå å returnere til full krig. Planen innebærer at nye våpenhviler skal samordnes med det nye året og den ortodokse feiringen.",
+        "tittel": "Europeiske ledere krever forlenget våpenhvile i Ukraina",
+        "tekst": "Fem europeiske stormakter og EU kaller julevåpenhvilen en unik mulighet og ber om at den forlenges til to uker.",
+        "utdypning": "Fem europeiske stormakter og EU uttalte torsdag at julevåpenhvilen i Ukraina er en unik mulighet til å nå en permanent fred. De ber derfor om at hvilen forlenges i en full periode på to uker. Utspillet kommer i tråd med et tidligere fredsrop fra Ukrainas president Volodymyr Zelenskyj, som uttalte at det ville være best å slippe å vende tilbake til krigen.",
         "kilder": [
           {
             "navn": "France 24",
@@ -152,13 +82,30 @@
         "vekt": 4
       },
       {
-        "tittel": "Dødelig fabrikkeksplosjon setter søkelys på Serbia og Russland",
-        "tekst": "En eksplosjon ved en serbisk eksplosivfabrikk som krevde 20 liv, skaper spenning i relasjonen mellom Serbia og Russland.",
-        "utdypning": "Hendingen har løftet frem påstander om russisk involvering og anklager om at serbiske selskaper i hemmelighet har levert ammunisjon til Ukraina via NATO-land. Dette har bidratt til å kjøle ned de tradisjonelt tette båndene mellom de to allierte.",
+        "tittel": "Julevåpenhvile holdes til tross for anklager om brudd",
+        "tekst": "Den midlertidige, USA-meglede julevåpenhvilen blir stort sett overholdt til tross for gjensidige anklager om brudd.",
+        "utdypning": "En midlertidig, USA-meglet julevåpenhvile ble torsdag opprettholdt mellom Kyiv og Moskva, til tross for at begge sider beskyldte hverandre for brudd langs frontlinjen. 48-timershvilen er den første av tre planlagde rundt høytiden, men forhandlingene for å få en slutt på krigen forblir fastlåste. Russlands Vladimir Putin og Ukrainas Volodymyr Zelenskyj bekreftet begge at det var en viss ro på fronten.",
         "kilder": [
           {
             "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia"
+            "lenke": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 2,
+        "vekt": 4
+      },
+      {
+        "tittel": "EU-produsenter slakter ny amerikansk matlov",
+        "tekst": "Europeiske matprodusenter reagerer kraftig på at amerikanske produsenter kan selge mat under navn som Camembert.",
+        "utdypning": "Europeiske matprodusenter denuncieert torsdag en bestemmelse i en ny amerikansk landbrukslov som ble signert av president Donald Trump. Loven åpner for at amerikanske produsenter kan selge varer i utlandet under tradisjonelle navn som «Camembert» og «prosciutto». Produsentene argumenterer for at dette vil undergrave beskyttede europeiske spesialiteter.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names"
           }
         ],
         "antall_kilder": 1,
@@ -167,9 +114,9 @@
     ],
     "Verden": [
       {
-        "tittel": "USA og Kina forlenger handelstruse",
-        "tekst": "USA og Kina er blitt enige om å forlenge sin midlertidige handelsavtale med seks måneder.",
-        "utdypning": "USAs president Donald Trump har uttrykt støtte til forlengelsen, som skjer samtidig som Washington vurderer nye og strengere restriksjoner på kinesisk tilgang til avanserte KI-brikker. Beijing har kritisert de foreslåtte tiltakene, og avtalen henger fremdeles i en tynn tråd.",
+        "tittel": "USA og Kina forlenger handelsvåpenhvile",
+        "tekst": "USA og Kina er enige om å forlenge handelsvåpenhvilen med seks måneder midt under spenninger rundt kunstig intelligens.",
+        "utdypning": "USA og Kina har blitt enige om å forlenge sin bilaterale handelsvåpenhvile med seks måneder. Beslutningen kommer samtidig som president Trump vurderer strammere amerikanske restriksjoner på halvledere, noe Beijing har kritisert. Trump har ønsket forlengelsen velkommen, selv om situasjonen henger i en tynn tråd.",
         "kilder": [
           {
             "navn": "BBC World",
@@ -181,36 +128,6 @@
           }
         ],
         "antall_kilder": 2,
-        "vekt": 4
-      },
-      {
-        "tittel": "Trump og Israels statsminister diskuterte Iran",
-        "tekst": "USAs president Donald Trump utelukker umiddelbare nye militære aksjoner mot Iran etter møte med Israels nye statsminister.",
-        "utdypning": "Under sitt første møte med Gadi Eisenkot diskuterte de to lederne også situasjonen i Gaza og Syria. Den nye israelske statsministeren omtalte i forkant Trump som «Israels beste venn».",
-        "kilder": [
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 3
-      },
-      {
-        "tittel": "IMF utbetaler nye milliarder til Ukraina",
-        "tekst": "Det internasjonale pengefondet (IMF) har godkjent et nytt lån på 1,6 milliarder dollar til Ukraina, men advarer om høy gjeld.",
-        "utdypning": "IMF anslår at landets offentlige gjeld kan passere 130 prosent av BNP innen 2028. Pengefondet legger til grunn at krigen mot Russland vil fortsette gjennom hele neste år.",
-        "kilder": [
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 1,
         "vekt": 3
       }
     ]

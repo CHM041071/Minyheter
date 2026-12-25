@@ -1,7 +1,7 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Ukraina og Russland observerer en midlertidig julevåpenhvile trass i meldinger om brudd fra begge sider.",
+      "tekst": "Ukraina og Russland held fram ein mellombels julevåpenkvile trass brot frå begge sider.",
       "kilder": [
         {
           "navn": "France 24",
@@ -10,20 +10,20 @@
       ]
     },
     {
-      "tekst": "Ukrainske myndigheter og europeiske allierte ber om at den midlertidige våpenhvilen blir forlenget til januar.",
+      "tekst": "Finland sin president peikar på Russland etter nedskyting av eit flygande objekt.",
       "kilder": [
         {
-          "navn": "France 24",
-          "lenke": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors"
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/artikkel/stubb-flygande-objekt-var-truleg-russisk-1536934"
         }
       ]
     },
     {
-      "tekst": "USA og Kina er blitt enige om å forlenge sin handelsvåpenhvile med seks måneder.",
+      "tekst": "Nødetatane rykte ut til ein bygningsbrann på Nesodden der åtte personar blei evakuerte.",
       "kilder": [
         {
-          "navn": "BBC World",
-          "lenke": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/nyheter/melding-om-brann-i-flermannsbolig-pa-nesodden-1.18098306"
         }
       ]
     }
@@ -31,22 +31,22 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Trump forventer at våpenhviler holder",
-        "tekst": "Etter dramatiske timer i Kyiv la Russland og Ukraina ned våpnene lille julaften, og USAs president forventer at våpenhvilen holdes.",
-        "utdypning": "Etter dramatiske timer i Kyiv la Russland og Ukraina ned våpnene lille julaften. Nå forventer USAs president Donald Trump at julevåpenhvilen overholdes av partene.",
+        "tittel": "Stubb: Flygande objekt var truleg russisk",
+        "tekst": "Det flygande objektet som blei skote ned i Finland vesle julaftan, var truleg russisk, seier president Alexander Stubb.",
+        "utdypning": "Det flygande objektet som blei skote ned i Finland vesle julaftan, var truleg russisk, seier den finske presidenten Alexander Stubb.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/trump-forventer-at-vapenhviler-holder-1536826"
+            "lenke": "https://www.nrk.no/artikkel/stubb-flygande-objekt-var-truleg-russisk-1536934"
           }
         ],
         "antall_kilder": 1,
         "vekt": 5
       },
       {
-        "tittel": "Vil ha forlenga julefred i Ukraina",
-        "tekst": "Ukraina og europeiske allierte ber om å få på plass ein samanhengande julevåpenkvile i krigen.",
-        "utdypning": "Ukraina og europeiske allierte ber om en sammenhengende julevåpenhvile for å skape en midlertidig stopp i kampene.",
+        "tittel": "Vil ha forlenga julefred",
+        "tekst": "Ukraina og europeiske allierte ber om ein samanhengande julevåpenkvile i krigen.",
+        "utdypning": "Ukraina og europeiske allierte ber om ein samanhengande julevåpenkvile for å stanse krigshandlingane mellombels.",
         "kilder": [
           {
             "navn": "NRK",
@@ -54,77 +54,103 @@
           }
         ],
         "antall_kilder": 1,
-        "vekt": 4
-      }
-    ],
-    "Skandinavia": [],
-    "Norden": [],
-    "Europa": [
-      {
-        "tittel": "Europeiske ledere krever forlenget våpenhvile i Ukraina",
-        "tekst": "Fem europeiske stormakter og EU kaller julevåpenhvilen en unik mulighet og ber om at den forlenges til to uker.",
-        "utdypning": "Fem europeiske stormakter og EU uttalte torsdag at julevåpenhvilen i Ukraina er en unik mulighet til å nå en permanent fred. De ber derfor om at hvilen forlenges i en full periode på to uker. Utspillet kommer i tråd med et tidligere fredsrop fra Ukrainas president Volodymyr Zelenskyj, som uttalte at det ville være best å slippe å vende tilbake til krigen.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "antall_kilder": 3,
-        "vekt": 4
+        "vekt": 5
       },
       {
-        "tittel": "Julevåpenhvile holdes til tross for anklager om brudd",
-        "tekst": "Den midlertidige, USA-meglede julevåpenhvilen blir stort sett overholdt til tross for gjensidige anklager om brudd.",
-        "utdypning": "En midlertidig, USA-meglet julevåpenhvile ble torsdag opprettholdt mellom Kyiv og Moskva, til tross for at begge sider beskyldte hverandre for brudd langs frontlinjen. 48-timershvilen er den første av tre planlagde rundt høytiden, men forhandlingene for å få en slutt på krigen forblir fastlåste. Russlands Vladimir Putin og Ukrainas Volodymyr Zelenskyj bekreftet begge at det var en viss ro på fronten.",
+        "tittel": "Brann i flermannsbolig på Nesodden",
+        "tekst": "Nødetatane rykket ut til brann på Nesodden der åtte personar blei evakuerte.",
+        "utdypning": "Nødetatane rykket ut til Nesodden i Akershus etter melding om brann i ein flermannsbolig natt til første juledag. Åtte personer blei evakuerte, og fire av desse fekk i seg røyk og blei undersøkte på staden av helsepersonell. Det var kraftig røykutvikling, men brannvesenet fekk kontroll etter om lag ein time.",
         "kilder": [
           {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf"
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/nyheter/melding-om-brann-i-flermannsbolig-pa-nesodden-1.18098306"
           }
         ],
-        "antall_kilder": 2,
-        "vekt": 4
+        "antall_kilder": 1,
+        "vekt": 3
       },
       {
-        "tittel": "EU-produsenter slakter ny amerikansk matlov",
-        "tekst": "Europeiske matprodusenter reagerer kraftig på at amerikanske produsenter kan selge mat under navn som Camembert.",
-        "utdypning": "Europeiske matprodusenter denuncieert torsdag en bestemmelse i en ny amerikansk landbrukslov som ble signert av president Donald Trump. Loven åpner for at amerikanske produsenter kan selge varer i utlandet under tradisjonelle navn som «Camembert» og «prosciutto». Produsentene argumenterer for at dette vil undergrave beskyttede europeiske spesialiteter.",
+        "tittel": "Bilist kjørte mot kjøreretningen på E18",
+        "tekst": "Politiet fekk melding om bil som kjørte i feil retning på E18 ved Sande før føraren blei stansa.",
+        "utdypning": "Politiet mottok fleire nødtelefonar om ein bil som kjørte sørgående i nordgående kjørefelt på E18 ved Sande i Holmestrand natt til første juledag. Veitrafikksentralen sette ned hastigheten og stengte ei bom, noko føraren ignorerte. Politiet fekk til slutt stanset bilføreren nord for Hanekleivtunnelen.",
         "kilder": [
           {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names"
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/nyheter/bilist-kjorte-mot-kjoreretningen-pa-e18-1.18098308"
           }
         ],
         "antall_kilder": 1,
         "vekt": 3
       }
     ],
-    "Verden": [
+    "Skandinavia": [],
+    "Norden": [],
+    "Europa": [
       {
-        "tittel": "USA og Kina forlenger handelsvåpenhvile",
-        "tekst": "USA og Kina er enige om å forlenge handelsvåpenhvilen med seks måneder midt under spenninger rundt kunstig intelligens.",
-        "utdypning": "USA og Kina har blitt enige om å forlenge sin bilaterale handelsvåpenhvile med seks måneder. Beslutningen kommer samtidig som president Trump vurderer strammere amerikanske restriksjoner på halvledere, noe Beijing har kritisert. Trump har ønsket forlengelsen velkommen, selv om situasjonen henger i en tynn tråd.",
+        "tittel": "Julevåpenkvile held fram mellombels",
+        "tekst": "Ein mellombels julevåpenkvile haldt hovudsakleg fram mellom Ukraina og Russland trass brot.",
+        "utdypning": "Ein mellombels US-megla julevåpenkvile torsdag haldt hovudsakleg fram mellom Kyiv og Moskva, sjølv om begge partar skulda kvarandre for brot langs frontlinja. Den 48 timar lange våpenkvilen er den første av tre planlagde rundt høgtiden, men forhandlingane om å avslutte krigen står framleis fast. Paveen bad om fred i samband med at våpenkvilen held fram.",
         "kilder": [
           {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
+          },
+          {
             "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+            "lenke": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
           },
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 3,
+        "vekt": 5
+      },
+      {
+        "tittel": "Russiske angrep i Zaporizhzhia",
+        "tekst": "Fire personar blei såra i russiske angrep mot Zaporizhzhia trass i at våpenkvilen gjeld.",
+        "utdypning": "Russland avviste ei oppmoding frå Ukraina om å utvide julevåpenkvilen, som etter planen skulle avsluttast fredag, medan begge sider meldde om brot. I Ukrainas sørlege Zaporizhzhia-region blei fire personar såra i angrep i løpet av 24 timar, ifølgje ein regional offisiell.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      },
+      {
+        "tittel": "Sal av Meta-briller stoppa i Nederland",
+        "tekst": "Ein nederlandsk domstol har pålagt Meta å stoppe salet av smartbriller grunna personvern.",
+        "utdypning": "Ein nederlandsk domstol har avgjort at dei AI-drevne, kamerautstyrte brillene frå Meta trugar med å bryte folks personvern. Meta opplyser at dei vil anke avgjerda, som dei meiner er basert på ei feilaktig vurdering av produkta og personvernvernet.",
+        "kilder": [
+          {
+            "navn": "BBC",
+            "lenke": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 2,
+        "vekt": 3
+      }
+    ],
+    "Verden": [
+      {
+        "tittel": "Sjølvmordsbombing mot gravferd i Pakistan",
+        "tekst": "Minst 19 til 27 menneske blei drepne i ein sjølvmordsbombing under ei gravferd i Pakistan.",
+        "utdypning": "Ein sjølvmordsbombar sprengde seg sjølv blant sørgande som deltok i ei gravferd i den urolege provinsen Khyber Pakhtunkhwa nordvest i Pakistan. Dette er eitt av dei dødeligaste åtaken i landet dei siste åra, og lokale mediegrupper melder at dødstalet kan stige ytterlegare.",
+        "kilder": [
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 2,

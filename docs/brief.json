@@ -1,25 +1,25 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Ukraina og Russland held fram ein mellombels julevåpenkvile trass brot frå begge sider.",
+      "tekst": "Et flygende objekt skutt ned i Finland var trolig en russisk kryssermissil, opplyser president Alexander Stubb.",
+      "kilder": [
+        {
+          "navn": "Yle News",
+          "lenke": "https://yle.fi/a/74-20264001?origin=rss"
+        }
+      ]
+    },
+    {
+      "tekst": "Pave Leo XIV ba for fred i Gaza, Sudan og Ukraina under sin tradisjonelle juletale.",
       "kilder": [
         {
           "navn": "France 24",
-          "lenke": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
+          "lenke": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas"
         }
       ]
     },
     {
-      "tekst": "Finland sin president peikar på Russland etter nedskyting av eit flygande objekt.",
-      "kilder": [
-        {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/artikkel/stubb-flygande-objekt-var-truleg-russisk-1536934"
-        }
-      ]
-    },
-    {
-      "tekst": "Nødetatane rykte ut til ein bygningsbrann på Nesodden der åtte personar blei evakuerte.",
+      "tekst": "Åtte personer ble evakuert etter en boligbrann på Nesodden natt til første juledag.",
       "kilder": [
         {
           "navn": "NRK",
@@ -31,9 +31,9 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Stubb: Flygande objekt var truleg russisk",
-        "tekst": "Det flygande objektet som blei skote ned i Finland vesle julaftan, var truleg russisk, seier president Alexander Stubb.",
-        "utdypning": "Det flygande objektet som blei skote ned i Finland vesle julaftan, var truleg russisk, seier den finske presidenten Alexander Stubb.",
+        "tittel": "Finland skjøt ned objekt: – Truleg russisk",
+        "tekst": "Det flygende objektet som ble skutt ned i Finland vesle julaftan, var trolig russisk, ifølge president Alexander Stubb.",
+        "utdypning": "Det flygende objektet som ble skutt ned i Finland vesle julaftan, var trolig russisk, seier presidenten Alexander Stubb. Presidenten betegner hendelsen som alvorlig og eksepsjonell.",
         "kilder": [
           {
             "navn": "NRK",
@@ -44,22 +44,22 @@
         "vekt": 5
       },
       {
-        "tittel": "Vil ha forlenga julefred",
-        "tekst": "Ukraina og europeiske allierte ber om ein samanhengande julevåpenkvile i krigen.",
-        "utdypning": "Ukraina og europeiske allierte ber om ein samanhengande julevåpenkvile for å stanse krigshandlingane mellombels.",
+        "tittel": "Trump varsler svar om Serbia-eksplosjon",
+        "tekst": "USAs president Donald Trump sier svar på årsaken til den dødelige eksplosjonen på en sprengstoffabrikk er nært forestående.",
+        "utdypning": "USAs president Trump trur svara på kva som forårsaka den dødelege eksplosjonen på ein sprengstoffabrikk er få timar unna.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/vil-ha-forlenga-julefred-i-blodig-krig-1536913"
+            "lenke": "https://www.nrk.no/artikkel/trump-varslar-svar-om-serbia-eksplosjonen-1536925"
           }
         ],
         "antall_kilder": 1,
-        "vekt": 5
+        "vekt": 4
       },
       {
-        "tittel": "Brann i flermannsbolig på Nesodden",
-        "tekst": "Nødetatane rykket ut til brann på Nesodden der åtte personar blei evakuerte.",
-        "utdypning": "Nødetatane rykket ut til Nesodden i Akershus etter melding om brann i ein flermannsbolig natt til første juledag. Åtte personer blei evakuerte, og fire av desse fekk i seg røyk og blei undersøkte på staden av helsepersonell. Det var kraftig røykutvikling, men brannvesenet fekk kontroll etter om lag ein time.",
+        "tittel": "Boligbrann på Nesodden",
+        "tekst": "Åtte personer ble evakuert etter en brann i en flermannsbolig på Nesodden natt til første juledag.",
+        "utdypning": "Nødetatene rykket ut til Nesodden i Akershus etter melding om brann i en flermannsbolig natt til første juledag. Åtte personer ble evakuert, hvorav fire fikk i seg røyk og ble undersøkt av helsepersonell på stedet. Brannvesenet fikk kontroll på brannen etter omtrent en time.",
         "kilder": [
           {
             "navn": "NRK",
@@ -71,8 +71,8 @@
       },
       {
         "tittel": "Bilist kjørte mot kjøreretningen på E18",
-        "tekst": "Politiet fekk melding om bil som kjørte i feil retning på E18 ved Sande før føraren blei stansa.",
-        "utdypning": "Politiet mottok fleire nødtelefonar om ein bil som kjørte sørgående i nordgående kjørefelt på E18 ved Sande i Holmestrand natt til første juledag. Veitrafikksentralen sette ned hastigheten og stengte ei bom, noko føraren ignorerte. Politiet fekk til slutt stanset bilføreren nord for Hanekleivtunnelen.",
+        "tekst": "Politiet stanset en bilist som kjørte mot kjøreretningen på E18 ved Sande i Holmestrand natt til første juledag.",
+        "utdypning": "Politiet mottok flere nødtelefoner om en bil som kjørte sørgående i nordgående kjørefelt på E18 ved Sande i Holmestrand natt til første juledag. Veitrafikksentralen satte ned hastigheten og stengte en bom ved Bjørgetunnelen, men denne ble ignorert av føreren. Politiet fikk til slutt stanset bilføreren nord for Hanekleivtunnelen.",
         "kilder": [
           {
             "navn": "NRK",
@@ -84,16 +84,34 @@
       }
     ],
     "Skandinavia": [],
-    "Norden": [],
+    "Norden": [
+      {
+        "tittel": "Stubb: Nedskutt objekt var trolig russisk missil",
+        "tekst": "Finlands president bekrefter at landet har skutt ned et mistenkt russisk kryssermissil i et alvorlig og eksepsjonelt luftromsbrudd.",
+        "utdypning": "Finland har summonsert Russlands ambassadør etter hendelsen. President Alexander Stubb uttalte at det trolig dreide seg om en eksplosjonsbærende Kh-101-kryssermissil. Stubb understreket samtidig at Finland ikke står overfor noen direkte militær trussel tross det alvorlige avbruddet.",
+        "kilder": [
+          {
+            "navn": "Yle News",
+            "lenke": "https://yle.fi/a/74-20264001?origin=rss"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 2,
+        "vekt": 5
+      }
+    ],
     "Europa": [
       {
-        "tittel": "Julevåpenkvile held fram mellombels",
-        "tekst": "Ein mellombels julevåpenkvile haldt hovudsakleg fram mellom Ukraina og Russland trass brot.",
-        "utdypning": "Ein mellombels US-megla julevåpenkvile torsdag haldt hovudsakleg fram mellom Kyiv og Moskva, sjølv om begge partar skulda kvarandre for brot langs frontlinja. Den 48 timar lange våpenkvilen er den første av tre planlagde rundt høgtiden, men forhandlingane om å avslutte krigen står framleis fast. Paveen bad om fred i samband med at våpenkvilen held fram.",
+        "tittel": "Paven ba for fred i juletale",
+        "tekst": "Pave Leo XIV holdt sin tradisjonelle «Urbi et Orbi»-velsignelse der han ba om en slutt på mørket i Gaza, Sudan og Ukraina.",
+        "utdypning": "Pave Leo XIV ba fredag om at «julefreden» må spre seg over hele verden. Paven advarte samtidig mot farene knyttet til kunstig intelligens. Uttalelsene kom samtidig som en 48-timers julevåpenhvile mellom Russland og Ukraina så ut til å holde stort sett.",
         "kilder": [
           {
             "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
+            "lenke": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas"
           },
           {
             "navn": "BBC World",
@@ -101,16 +119,16 @@
           },
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 3,
-        "vekt": 5
+        "vekt": 3
       },
       {
-        "tittel": "Russiske angrep i Zaporizhzhia",
-        "tekst": "Fire personar blei såra i russiske angrep mot Zaporizhzhia trass i at våpenkvilen gjeld.",
-        "utdypning": "Russland avviste ei oppmoding frå Ukraina om å utvide julevåpenkvilen, som etter planen skulle avsluttast fredag, medan begge sider meldde om brot. I Ukrainas sørlege Zaporizhzhia-region blei fire personar såra i angrep i løpet av 24 timar, ifølgje ein regional offisiell.",
+        "tittel": "Fire såret i Zaporizjzja tross våpenhvile",
+        "tekst": "Russiske angrep såret fire personer i Zaporizjzja-regionen i løpet av et døgn, mens Russland avviste en forlengelse av våpenhvilen.",
+        "utdypning": "Russland avviste en oppfordring fra Ukraina om å forlenge julevåpenhvilen, som etter planen skulle avsluttes fredag. Begge sider anklaget hverandre for brudd på avtalen. Ifølge en regional offisiell kilde ble fire personer såret i angrep mot Ukrainas sørlege Zaporizjzja-region i løpet av de siste 24 timene.",
         "kilder": [
           {
             "navn": "France 24",
@@ -118,39 +136,48 @@
           }
         ],
         "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Sal av Meta-briller stoppa i Nederland",
-        "tekst": "Ein nederlandsk domstol har pålagt Meta å stoppe salet av smartbriller grunna personvern.",
-        "utdypning": "Ein nederlandsk domstol har avgjort at dei AI-drevne, kamerautstyrte brillene frå Meta trugar med å bryte folks personvern. Meta opplyser at dei vil anke avgjerda, som dei meiner er basert på ei feilaktig vurdering av produkta og personvernvernet.",
-        "kilder": [
-          {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 2,
         "vekt": 3
       }
     ],
     "Verden": [
       {
-        "tittel": "Sjølvmordsbombing mot gravferd i Pakistan",
-        "tekst": "Minst 19 til 27 menneske blei drepne i ein sjølvmordsbombing under ei gravferd i Pakistan.",
-        "utdypning": "Ein sjølvmordsbombar sprengde seg sjølv blant sørgande som deltok i ei gravferd i den urolege provinsen Khyber Pakhtunkhwa nordvest i Pakistan. Dette er eitt av dei dødeligaste åtaken i landet dei siste åra, og lokale mediegrupper melder at dødstalet kan stige ytterlegare.",
+        "tittel": "Kina advarsel om amerikansk chiplov",
+        "tekst": "Kina advarer om global økonomisk kaos som følge av USAs nye lovgivning på halvlederfeltet.",
+        "utdypning": "USAs president Donald Trump har tidligere erkjent at lovgivningen sannsynligvis vil føre til en storskala handelskrig og potensielt verre konsekvenser. Beijing advarer nå sterkt mot konsekvensene for den globale økonomien.",
         "kilder": [
           {
             "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+            "lenke": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      },
+      {
+        "tittel": "Trump utelukker ikke militæraksjon mot Cuba",
+        "tekst": "USAs president Donald Trump utelukker ikke militære tiltak mot Cuba, noe som har utløst skarpe advarsler fra Havanna.",
+        "utdypning": "Cubas president Miguel Diaz-Canel advarer om en kraftig respons på et eventuelt angrep. Utspillet kommer etter at Trump har uttalt at han vurderer det slik at Cuba ikke kan tillates å besitte våpen som truer USAs sikkerhet.",
+        "kilder": [
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      },
+      {
+        "tittel": "Julevær skaper flykaos i USA",
+        "tekst": "Kraftige juleuvær har ført til tusenvis av forsinkede og innstilte flyginger i USA under en av årets travleste reiseperioder.",
+        "utdypning": "Utover store reiseforstyrrelser og flykaos er det utstedt flomvarsler for kystområder i USA og Canada, inkludert deler av Connecticut. Uværet rammer millioner av reisende på julaften og første juledag.",
+        "kilder": [
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
           },
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 2,

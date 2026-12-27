@@ -1,7 +1,16 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Den nye ettersjefen advarer om at Norge må være forberedt på et farligere Russland neste år.",
+      "tekst": "Russiske angrep rammer Ukraina igjen etter at julehvilen tok slutt, og president Zelenskyj advarer om nye massive angrep.",
+      "kilder": [
+        {
+          "navn": "DW",
+          "lenke": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-eu-2092-rdf"
+        }
+      ]
+    },
+    {
+      "tekst": "Den norske etterretningssjefen advarer om at Norge må være forberedt på et farligere Russland i året som kommer.",
       "kilder": [
         {
           "navn": "NRK",
@@ -10,20 +19,11 @@
       ]
     },
     {
-      "tekst": "Russiske missilangrep rammet Kyiv like etter at julehvilen utløpte, med flere drepte og sårede.",
-      "kilder": [
-        {
-          "navn": "France 24",
-          "lenke": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
-        }
-      ]
-    },
-    {
-      "tekst": "Finland anklager Russland for nye krenkelser av luftrommet og krever svar etter missilnedskytning.",
+      "tekst": "Israelske angrep i Libanon har drept en militær sjef i Hizbollah, noe som skjer midt i uro og demonstrasjoner.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/artikkel/vi-ser-teikn-pa-at-russland-har-rota-det-til-1536982"
+          "lenke": "https://www.nrk.no/nyheter/israel-hevder-a-ha-drept-hizbollah-topp-i-libanon-1.18098479"
         }
       ]
     }
@@ -31,9 +31,9 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "E-sjefen: – Russland blir farligere",
+        "tittel": "E-sjefen: Russland blir farligere",
         "tekst": "Norge må være forberedt på et farligere Russland neste år, sier den nye etterretningssjefen Lars S. Lervik.",
-        "utdypning": "Norge må være forberedt på et farligere Russland neste år, sier den nye etterretningssjefen Lars S. Lervik til NRK. Uttalelsen kommer i en tid med økt spenning i nærområdene etter flere hendelser i Finland og Ukraina.",
+        "utdypning": "Norges nye etterretningssjef Lars S. Lervik uttaler til NRK at landet må forberede seg på økt sikkerhetsrisiko fra naboen i øst. Utsagnet kommer i en tid preget av spenning i nærområdene og nylige russiske militærbevegelser som vekker bekymring i Norden.",
         "kilder": [
           {
             "navn": "NRK",
@@ -44,13 +44,30 @@
         "vekt": 5
       },
       {
-        "tittel": "Følger med på finske luftromskrenkelser",
-        "tekst": "Norge følger situasjonen i Finland etter at et russisk militærfly og et mistenkt missil har krenket finsk luftrom.",
-        "utdypning": "Finland mistenker at et russisk militærfly har krenket finsk luftrom fredag kveld. Ifølge forsvarsminister Antti Häkkänen ble det umiddelbart igangsatt en etterforskning. Tidligere har den finske presidenten Alexander Stubb opplyst at det trolig var et russisk missil som ble skutt ned over landet lille julaften.",
+        "tittel": "Israel melder om drap på Hizbollah-topp",
+        "tekst": "Den israelske hæren opplyser å ha drept Hizbollahs militære stabssjef Abu Issa i et angrep sør for Beirut.",
+        "utdypning": "Angrepet rammet et boligområde i Dohat al-Hoss i Libanon lørdag kveld. Hizbollah bekreftet dødsfallet til Abu Issa, som overtok som militær stabssjef i november 2025. Søndag morgen sendte det israelske militæret ut en evakueringsordre til landsbyen Nabi Chit i Bekaadalen lenger øst.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/et-russisk-militaerfly-mistenkes-for-a-ha-krenket-finsk-luftrom-fredag-kveld-1.18098351"
+            "lenke": "https://www.nrk.no/nyheter/israel-hevder-a-ha-drept-hizbollah-topp-i-libanon-1.18098479"
+          },
+          {
+            "navn": "SVT",
+            "lenke": "https://www.svt.se/nyheter/utrikes/israel-attack-mot-hizbollah-ledare-i-libanon"
+          }
+        ],
+        "antall_kilder": 2,
+        "vekt": 5
+      },
+      {
+        "tittel": "Datasenter vil bygge eget gasskraftverk",
+        "tekst": "Etter at strømforbruket fikk regjeringen til å bremse, åpner datasentre for å produsere egen strøm med CO2-fangst.",
+        "utdypning": "Utviklingen drives frem av at aktørene opplever å ha betalingsvillige kunder, til tross for de nasjonale strømpolitiske begrensningene som tidligere har blitt innført av myndighetene.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/artikkel/datasenter-vil-bygge-eget-gasskraftverk-vi-har-betalingsvillige-kunder-1536098"
           }
         ],
         "antall_kilder": 1,
@@ -59,45 +76,28 @@
     ],
     "Skandinavia": [
       {
-        "tittel": "Advarer om farligere Russland",
-        "tekst": "Norsk etterretningssjef advarer om at vi vil se et farligere Russland neste år.",
-        "utdypning": "Den norske etterretningssjefen advarer om at situasjonen med nabolandet vil bli mer krevende. Uttalelsen ble omtalt av danske medier i lys av den spente sikkerhetssituasjonen i Nord-Europa.",
+        "tittel": "To skutt og drept i Stockholm",
+        "tekst": "To personer ble skutt og drept i den svenske hovedstaden natt til søndag.",
+        "utdypning": "Hendelsen inntraff i løpet av natten og har utløst en større politimessig etterforskning i Stockholm. Saken føyer seg inn i rekken av alvorlige voldshendelser som berører svensk kriminalitetsbekjempelse.",
         "kilder": [
           {
-            "navn": "DR",
-            "lenke": "https://www.dr.dk/nyheder/seneste/norsk-efterretningschef-vi-vil-sandsynligvis-se-et-farligere-rusland-naeste-aar"
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/artikkel/to-skutt-og-drept-i-stockholm-1536996"
           }
         ],
         "antall_kilder": 1,
-        "vekt": 4
+        "vekt": 3
       }
     ],
     "Norden": [
       {
-        "tittel": "Stubb: Nedskutt objekt var sannsynligvis russisk missil",
-        "tekst": "Finland har summonsert den russiske ambassadøren etter å ha skutt ned det som trolig er et russisk kryssermissil.",
-        "utdypning": "Den finske presidenten Alexander Stubb beskrev hendelsen som alvorlig og ekstraordinær, men understreket at Finland ikke står overfor noen direkte militær trussel. Finland har summonsert Russlands ambassadør etter hendelsen, og forsvarsminister Antti Häkkänen krever svar fra Russland på hvorfor missilet endte opp i landet.",
+        "tittel": "Finland anklager Russland for luftromskrenkelse",
+        "tekst": "Finlands forsvarsminister tar en mistenkt territorialkrenkelse på alvor, og en etterforskning er i gang.",
+        "utdypning": "Hendelsen kommer bare dager etter at Finland skjøt ned en mistenkt russisk rakett. Den finske forsvarsledelsen understreker alvoret i situasjonen og har iverksatt formelle undersøkelser av hendelsen.",
         "kilder": [
           {
-            "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20264001?origin=rss"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 5
-      },
-      {
-        "tittel": "Ny mistenkt krenkelse av finsk luftrom",
-        "tekst": "Finland anklager Russland for å ha krenket sitt luftrom for andre gang på under en uke.",
-        "utdypning": "Det finske forsvarsdepartementet opplyste at et russisk militærfly ble oppdaget over Finskebukta nær den sørlige byen Porvoo. Hendelsen fant sted få timer etter at president Alexander Stubb bekreftet nedskytingen av et antatt russisk missil tidligere i uken.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/suspected-russian-plane-near-porvoo"
+            "navn": "BBC",
+            "lenke": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "antall_kilder": 1,
@@ -106,34 +106,26 @@
     ],
     "Europa": [
       {
-        "tittel": "Russiske angrep gjenopptatt etter våpenhvile",
-        "tekst": "Russiske missiler rammet Kyiv og andre byer like etter at julevåpenhvilen utløpte, med flere drepte og sårede.",
-        "utdypning": "Russiske ballistiske missiler slo ned i Kyiv om lag en time etter at den 48 timer lange julevåpenhvilen utløpte. Minst én person ble dødsrammet og 13 såret i den ukrainske hovedstaden, samtidig som angrep også ble rapportert i Zaporizjzja og Odessa. President Volodymyr Zelenskyj advarer om at nye massive angrep kan komme før nyttår.",
+        "tittel": "Russiske angrep gjenopptatt i Ukraina",
+        "tekst": "Ferske russiske angrep rammer Kyiv etter at en kort julevåpenhvile tok slutt, og minst én person er bekreftet drept.",
+        "utdypning": "Den 48 timer lange våpenhvilen ble avløst av nye angrep som blant annet kuttet varmeforsyningen til over 3 000 leilighetsbygg i hovedstaden. Ukrainske myndigheter melder om at 13 personer er såret i tillegg til dødsfallet. President Volodymyr Zelenskyj advarer om at Moskva forbereder enda større og massive angrep før nyttår.",
         "kilder": [
           {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
-          },
-          {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "navn": "DW",
-            "lenke": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-eu-2092-rdf"
+            "lenke": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-eu-2092-rdf"
           },
           {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf"
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine"
           }
         ],
-        "antall_kilder": 4,
+        "antall_kilder": 2,
         "vekt": 5
       },
       {
-        "tittel": "Presidentvalg i Serbia preget av ulykker og EU-debatt",
-        "tekst": "Over seks millioner serbere går til urnene til presidentvalg etter en valgkamp preget av en dødelig fabrikkeksplosjon.",
-        "utdypning": "Valget kommer like etter en dødelig eksplosjon ved en våpenfabrikk som krevde minst 20 liv. Reformkandidaten Radomir Saičić fra Students List er favoritt og driver valgkamp på tettere integrasjon med EU. Rundt 6,4 millioner velgere forventes å delta etter studentbevegelsens brakvalg i oktober.",
+        "tittel": "Presidentvalg i Serbia i skyggen av ulykke",
+        "tekst": "Over seks millioner serbere kalles til urnene for å velge ny president etter en dødelig fabrikkeksplosjon.",
+        "utdypning": "Valget står mellom et studentledet protestparti som ønsker EU-integrasjon, og et lengre styrende nasjonalistparti. Valgkampen har vært preget av lav aktivitet etter at en eksplosjon på en armeringsfabrikk i Baric krevde minst 20 menneskeliv tidligere i desember og skadet nesten 1 800.",
         "kilder": [
           {
             "navn": "France 24",
@@ -141,21 +133,42 @@
           }
         ],
         "antall_kilder": 1,
-        "vekt": 3
+        "vekt": 4
       }
     ],
     "Verden": [
       {
-        "tittel": "Kina advarer mot global økonomisk uro",
-        "tekst": "Kina advarer om at amerikanske lover knyttet til mikrochips kan føre til en storskala handelskrig.",
-        "utdypning": "Kina advarer om global økonomisk kaos som følge av USAs nye lovgivning på feltet. USAs administrasjon har selv erkjent at lovgivningen sannsynligvis vil føre til en storstilt handelskrig og vanskelige markedsforhold.",
+        "tittel": "Nye demonstrasjoner mot regjeringen i Libanon",
+        "tekst": "Hizbollah-støttede demonstranter blokkerer veier til flyplassen i Beirut i en opptrappet konflikt med myndighetene.",
+        "utdypning": "Aksjonen kommer etter ukesvis med demonstrasjoner mot regjeringens beslutninger om å forby den militære gruppen sine aktiviteter. Reisende har blitt tvunget til å gå til fots med bagasjen sin på grunn av veisperringene.",
         "kilder": [
           {
             "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+            "lenke": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 1,
+        "antall_kilder": 2,
+        "vekt": 3
+      },
+      {
+        "tittel": "Sammenstøt mellom politi og demonstranter i Tel Aviv",
+        "tekst": "Flere politifolk ble skadd da demonstranter mot den nye israelske regjeringenbrøt seg gjennom barrikader.",
+        "utdypning": "Riotpolitiet tok i bruk granater etter at hundrevis av demonstranter tok seg inn på Tel Avivs hovedvei. Tidligere statsminister Benjamin Netanyahu har oppfordret til videre samlinger, men samtidig bedt om at protestene holdes uten vold.",
+        "kilder": [
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 2,
         "vekt": 3
       }
     ]

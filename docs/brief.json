@@ -1,25 +1,25 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Russiske angrep rammer Ukraina igjen etter at julehvilen tok slutt, og president Zelenskyj advarer om nye massive angrep.",
-      "kilder": [
-        {
-          "navn": "DW",
-          "lenke": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-eu-2092-rdf"
-        }
-      ]
-    },
-    {
-      "tekst": "Den norske etterretningssjefen advarer om at Norge må være forberedt på et farligere Russland i året som kommer.",
+      "tekst": "Datasentre åpner for å bygge egne gasskraftverk med CO2-fangst for å sikre strømtilgang.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/artikkel/e-sjefen-russland-blir-farligere-1536834"
+          "lenke": "https://www.nrk.no/artikkel/datasenter-vil-bygge-eget-gasskraftverk-vi-har-betalingsvillige-kunder-1536098"
         }
       ]
     },
     {
-      "tekst": "Israelske angrep i Libanon har drept en militær sjef i Hizbollah, noe som skjer midt i uro og demonstrasjoner.",
+      "tekst": "En ny norsk studie viser at hver femte bilfører i alvorlige ulykker er ruspåvirket.",
+      "kilder": [
+        {
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/artikkel/ny-studie-kvar-femte-bilforar-i-alvorlege-ulykker-er-ruspaverka-1535479"
+        }
+      ]
+    },
+    {
+      "tekst": "Israel melder at de har drept en militær sjef for Hizbollah i et luftangrep i Libanon.",
       "kilder": [
         {
           "navn": "NRK",
@@ -31,22 +31,22 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "E-sjefen: Russland blir farligere",
-        "tekst": "Norge må være forberedt på et farligere Russland neste år, sier den nye etterretningssjefen Lars S. Lervik.",
-        "utdypning": "Norges nye etterretningssjef Lars S. Lervik uttaler til NRK at landet må forberede seg på økt sikkerhetsrisiko fra naboen i øst. Utsagnet kommer i en tid preget av spenning i nærområdene og nylige russiske militærbevegelser som vekker bekymring i Norden.",
+        "tittel": "Datasentre vil bygge egne gasskraftverk",
+        "tekst": "Høyt strømforbruk har fått regjeringen til å bremse utbyggingen, og nå åpner datasentre for å produsere egen strøm gjennom gasskraftverk med CO2-fangst.",
+        "utdypning": "Strømforbruket har ført til at regjeringa har satt på bremsene for nye etableringer. Nå åpner datasenterbransjen for å lage sin egen strøm på gasskraftverk med CO2-fangst fordi de har betalingsvillige kunder.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/e-sjefen-russland-blir-farligere-1536834"
+            "lenke": "https://www.nrk.no/artikkel/datasenter-vil-bygge-eget-gasskraftverk-vi-har-betalingsvillige-kunder-1536098"
           }
         ],
         "antall_kilder": 1,
         "vekt": 5
       },
       {
-        "tittel": "Israel melder om drap på Hizbollah-topp",
-        "tekst": "Den israelske hæren opplyser å ha drept Hizbollahs militære stabssjef Abu Issa i et angrep sør for Beirut.",
-        "utdypning": "Angrepet rammet et boligområde i Dohat al-Hoss i Libanon lørdag kveld. Hizbollah bekreftet dødsfallet til Abu Issa, som overtok som militær stabssjef i november 2025. Søndag morgen sendte det israelske militæret ut en evakueringsordre til landsbyen Nabi Chit i Bekaadalen lenger øst.",
+        "tittel": "Israel bekrefter drap på Hizbollah-topp",
+        "tekst": "Den israelske hæren opplyser å ha drept Hizbollahs militære stabssjef Abu Issa i et angrep i Libanon, noe gruppen selv har bekreftet.",
+        "utdypning": "Angrepet var rettet mot Dohat al-Hoss sørøst for Beirut. Hizbollah bekreftet at Abu Issa, som overtok som militær stabssjef i november 2025 etter forgjengeren Haytham Ali Tabatabai, ble drept. Søndag morgen ble det sendt ut en evakueringsordre fra det israelske militæret til landsbyen Nabi Chit i Bekaadalen.",
         "kilder": [
           {
             "navn": "NRK",
@@ -61,13 +61,13 @@
         "vekt": 5
       },
       {
-        "tittel": "Datasenter vil bygge eget gasskraftverk",
-        "tekst": "Etter at strømforbruket fikk regjeringen til å bremse, åpner datasentre for å produsere egen strøm med CO2-fangst.",
-        "utdypning": "Utviklingen drives frem av at aktørene opplever å ha betalingsvillige kunder, til tross for de nasjonale strømpolitiske begrensningene som tidligere har blitt innført av myndighetene.",
+        "tittel": "Ny studie: Mange rusutsatte i ulykker",
+        "tekst": "En ny norsk studie viser at hver femte bilfører som havner i alvorlige ulykker, har store mengder alkohol eller sløvende medisiner i blodet.",
+        "utdypning": "",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/datasenter-vil-bygge-eget-gasskraftverk-vi-har-betalingsvillige-kunder-1536098"
+            "lenke": "https://www.nrk.no/artikkel/ny-studie-kvar-femte-bilforar-i-alvorlege-ulykker-er-ruspaverka-1535479"
           }
         ],
         "antall_kilder": 1,
@@ -76,96 +76,65 @@
     ],
     "Skandinavia": [
       {
-        "tittel": "To skutt og drept i Stockholm",
-        "tekst": "To personer ble skutt og drept i den svenske hovedstaden natt til søndag.",
-        "utdypning": "Hendelsen inntraff i løpet av natten og har utløst en større politimessig etterforskning i Stockholm. Saken føyer seg inn i rekken av alvorlige voldshendelser som berører svensk kriminalitetsbekjempelse.",
+        "tittel": "To personer skutt og drept i Stockholm",
+        "tekst": "To personer ble skutt og drept ved en villa i Tallkrogen i Stockholm natten til søndag, hvorav den ene var civilanställd i politiet.",
+        "utdypning": "Statsminister Ulf Kristersson kommenterer hendelsen og sier at det er et vold som ikke har noen plass i samfunnet, og retter en spesiell tanke til de påhoerende og politiet som har mistet en kollega.",
         "kilder": [
           {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/to-skutt-og-drept-i-stockholm-1536996"
+            "navn": "SVT",
+            "lenke": "https://www.svt.se/nyheter/inrikes/strommer-vald-som-inte-har-nagon-plats-i-vart-samhalle"
           }
         ],
         "antall_kilder": 1,
         "vekt": 3
       }
     ],
-    "Norden": [
-      {
-        "tittel": "Finland anklager Russland for luftromskrenkelse",
-        "tekst": "Finlands forsvarsminister tar en mistenkt territorialkrenkelse på alvor, og en etterforskning er i gang.",
-        "utdypning": "Hendelsen kommer bare dager etter at Finland skjøt ned en mistenkt russisk rakett. Den finske forsvarsledelsen understreker alvoret i situasjonen og har iverksatt formelle undersøkelser av hendelsen.",
-        "kilder": [
-          {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      }
-    ],
+    "Norden": [],
     "Europa": [
       {
-        "tittel": "Russiske angrep gjenopptatt i Ukraina",
-        "tekst": "Ferske russiske angrep rammer Kyiv etter at en kort julevåpenhvile tok slutt, og minst én person er bekreftet drept.",
-        "utdypning": "Den 48 timer lange våpenhvilen ble avløst av nye angrep som blant annet kuttet varmeforsyningen til over 3 000 leilighetsbygg i hovedstaden. Ukrainske myndigheter melder om at 13 personer er såret i tillegg til dødsfallet. President Volodymyr Zelenskyj advarer om at Moskva forbereder enda større og massive angrep før nyttår.",
+        "tittel": "Studentbevegelse erklærer seier i Serbia",
+        "tekst": "Serbias studentbevegelse erklærer at deres presidentkandidat Radomir Saicic har vunnet valget, selv om offisielle resultater ikke foreligger.",
+        "utdypning": "Valget har vært preget av en eksplosjon på en ammunisjonsfabrikk tidligere i desember som drepte minst 20 mennesker. 65-årige kjemiprofessor Radomir Saicic stilte i et treveisvalg der den tidligere lederen Aleksandar Vučićs parti boikottet avstemningen.",
         "kilder": [
           {
-            "navn": "DW",
-            "lenke": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-eu-2092-rdf"
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
           },
           {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine"
+            "navn": "DW",
+            "lenke": "https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-eu-2092-rdf"
           }
         ],
         "antall_kilder": 2,
-        "vekt": 5
-      },
-      {
-        "tittel": "Presidentvalg i Serbia i skyggen av ulykke",
-        "tekst": "Over seks millioner serbere kalles til urnene for å velge ny president etter en dødelig fabrikkeksplosjon.",
-        "utdypning": "Valget står mellom et studentledet protestparti som ønsker EU-integrasjon, og et lengre styrende nasjonalistparti. Valgkampen har vært preget av lav aktivitet etter at en eksplosjon på en armeringsfabrikk i Baric krevde minst 20 menneskeliv tidligere i desember og skadet nesten 1 800.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/serbia-to-hold-presidential-election"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
+        "vekt": 3
       }
     ],
     "Verden": [
       {
-        "tittel": "Nye demonstrasjoner mot regjeringen i Libanon",
-        "tekst": "Hizbollah-støttede demonstranter blokkerer veier til flyplassen i Beirut i en opptrappet konflikt med myndighetene.",
-        "utdypning": "Aksjonen kommer etter ukesvis med demonstrasjoner mot regjeringens beslutninger om å forby den militære gruppen sine aktiviteter. Reisende har blitt tvunget til å gå til fots med bagasjen sin på grunn av veisperringene.",
+        "tittel": "Ukraina slår mot Russland med egne missiler",
+        "tekst": "Ukrainas president Volodymyr Zelenskyy opplyser at landet for første gang har angrepet Russland med utelukkende nasjonalt produserte ballistiske missiler.",
+        "utdypning": "",
         "kilder": [
           {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 2,
-        "vekt": 3
+        "antall_kilder": 1,
+        "vekt": 5
       },
       {
-        "tittel": "Sammenstøt mellom politi og demonstranter i Tel Aviv",
-        "tekst": "Flere politifolk ble skadd da demonstranter mot den nye israelske regjeringenbrøt seg gjennom barrikader.",
-        "utdypning": "Riotpolitiet tok i bruk granater etter at hundrevis av demonstranter tok seg inn på Tel Avivs hovedvei. Tidligere statsminister Benjamin Netanyahu har oppfordret til videre samlinger, men samtidig bedt om at protestene holdes uten vold.",
+        "tittel": "To kvinner drept av missilrester i Riyadh",
+        "tekst": "To kvinner mistet livet i Saudi-Arabias hovedstad Riyadh etter å ha blitt treffet av fallende splinter fra et avskåret Houthi-missil.",
+        "utdypning": "Dødsfallene er de første i den saudiarabiske hovedstaden som følge av kampene med den Iran-støttede opprørsgruppen siden oktober, samtidig som kampene i Jemen har intensivert seg og krevd flere sivile liv i Taiz.",
         "kilder": [
           {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf"
           },
           {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf"
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "antall_kilder": 2,

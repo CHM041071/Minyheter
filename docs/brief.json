@@ -1,29 +1,29 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Datasentre åpner for å bygge egne gasskraftverk med CO2-fangst for å sikre strømtilgang.",
+      "tekst": "USA har gjennomført et militært angrep mot Cuba, noe som har utløst sterke internasjonale reaksjoner og bekymring for eskalering.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/artikkel/datasenter-vil-bygge-eget-gasskraftverk-vi-har-betalingsvillige-kunder-1536098"
+          "lenke": "https://www.nrk.no/artikkel/usa-har-angrepet-cuba-1537042"
         }
       ]
     },
     {
-      "tekst": "En ny norsk studie viser at hver femte bilfører i alvorlige ulykker er ruspåvirket.",
+      "tekst": "Studentbevegelsens kandidat Radomir Saicic har vunnet presidentvalget i Serbia med over 84 prosent av stemmene.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/artikkel/ny-studie-kvar-femte-bilforar-i-alvorlege-ulykker-er-ruspaverka-1535479"
+          "lenke": "https://www.nrk.no/nyheter/studentlistas-kandidat-vant-serbias-presidentvalg-1.18098591"
         }
       ]
     },
     {
-      "tekst": "Israel melder at de har drept en militær sjef for Hizbollah i et luftangrep i Libanon.",
+      "tekst": "En boligblokk har raste sammen i tyske Leverkusen, og redningsmannskaper leter etter elleve savnede personer i ruinene.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/nyheter/israel-hevder-a-ha-drept-hizbollah-topp-i-libanon-1.18098479"
+          "lenke": "https://www.nrk.no/nyheter/elleve-savnet-etter-at-boligblokk-raste-i-tyskland-1.18098618"
         }
       ]
     }
@@ -31,54 +31,80 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Datasentre vil bygge egne gasskraftverk",
-        "tekst": "Høyt strømforbruk har fått regjeringen til å bremse utbyggingen, og nå åpner datasentre for å produsere egen strøm gjennom gasskraftverk med CO2-fangst.",
-        "utdypning": "Strømforbruket har ført til at regjeringa har satt på bremsene for nye etableringer. Nå åpner datasenterbransjen for å lage sin egen strøm på gasskraftverk med CO2-fangst fordi de har betalingsvillige kunder.",
+        "tittel": "Norge reagerer på USAs angrep mot Cuba",
+        "tekst": "Norge er blant flere land som reagerer sterkt på det amerikanske militære angrepet mot Cuba.",
+        "utdypning": "Utenriksminister Espen Barth Eide advarer mot ytterligere eskalering og slår fast at angrepet ikke er i tråd med folkeretten. Cubas president forsøker å hindre en ytterligere opptrapping av situasjonen etter angrepet, som har møtt bred internasjonal kritikk.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/datasenter-vil-bygge-eget-gasskraftverk-vi-har-betalingsvillige-kunder-1536098"
+            "lenke": "https://www.nrk.no/artikkel/usa-har-angrepet-cuba-1537042"
           }
         ],
         "antall_kilder": 1,
         "vekt": 5
       },
       {
-        "tittel": "Israel bekrefter drap på Hizbollah-topp",
-        "tekst": "Den israelske hæren opplyser å ha drept Hizbollahs militære stabssjef Abu Issa i et angrep i Libanon, noe gruppen selv har bekreftet.",
-        "utdypning": "Angrepet var rettet mot Dohat al-Hoss sørøst for Beirut. Hizbollah bekreftet at Abu Issa, som overtok som militær stabssjef i november 2025 etter forgjengeren Haytham Ali Tabatabai, ble drept. Søndag morgen ble det sendt ut en evakueringsordre fra det israelske militæret til landsbyen Nabi Chit i Bekaadalen.",
+        "tittel": "Russland fordømmer USAs Cuba-angrep",
+        "tekst": "Russland kaller det amerikanske angrepet mot Cuba en uprovosert aggresjonshandling som kan påvirke forholdet til USA.",
+        "utdypning": "Cuba fordømmer nattens amerikanske angrep og kaller det et kriminelt brudd på folkeretten og et brudd på cubansk suverenitet. Også Russland reagerer sterkt og betegner handlingen som en provokasjon. En talsperson for Kreml uttalte til statlig TV at hendelsen vil kunne påvirke forholdet mellom USA og Russland til en viss grad.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/israel-hevder-a-ha-drept-hizbollah-topp-i-libanon-1.18098479"
+            "lenke": "https://www.nrk.no/nyheter/cuba-fordommer-usas-angrep-1.18098622"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 5
+      },
+      {
+        "tittel": "Boligblokk kollapset i Tyskland – elleve savnet",
+        "tekst": "En fire etasjers boligblokk raste sammen i Leverkusen i Tyskland, og elleve personer er savnet.",
+        "utdypning": "Hendelsen fant sted natt til mandag, og redningsmannskaper leter etter savnede i ruinene. En person er funnet dødsom, og fire skadde personer er hentet ut. Innenriksministeren for Nordrhein-Westfalen, Herbert Reul, opplyser om situasjonen, mens lokalbefolkningen bes om å holde seg unna området slik at redningstjenesten kommer frem.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/nyheter/elleve-savnet-etter-at-boligblokk-raste-i-tyskland-1.18098618"
           },
           {
-            "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/utrikes/israel-attack-mot-hizbollah-ledare-i-libanon"
+            "navn": "DR",
+            "lenke": "https://www.dr.dk/nyheder/seneste/en-doed-og-flere-savnet-efter-bygningskollaps-i-tyskland"
           }
         ],
         "antall_kilder": 2,
         "vekt": 5
       },
       {
-        "tittel": "Ny studie: Mange rusutsatte i ulykker",
-        "tekst": "En ny norsk studie viser at hver femte bilfører som havner i alvorlige ulykker, har store mengder alkohol eller sløvende medisiner i blodet.",
-        "utdypning": "",
+        "tittel": "Politiet etterforsker terrorsiktet 15-åring",
+        "tekst": "Politiet etterforsker om en 15-årig gutt siktet for terror kan knyttes til ekstreme nettsamfunn.",
+        "utdypning": "Gutten ble pågrepet etter å ha kommet med bekymringsfulle uttalelser i sosiale medier. Politiet jobber nå med å avdekke hans digitale nettverk og eventuelle forbindelser til ekstremistmiljøer på nett.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/ny-studie-kvar-femte-bilforar-i-alvorlege-ulykker-er-ruspaverka-1535479"
+            "lenke": "https://www.nrk.no/artikkel/politiet-etterforsker-om-terrorsiktet-gutt-kan-knyttes-til-ekstreme-nettsamfunn-1537063"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
+      },
+      {
+        "tittel": "Omorganiserer brannvesenet i Vestfold",
+        "tekst": "Fra nyttår samles 230 brannfolk i Vestfold under én felles sjef for å bedre krisemestring.",
+        "utdypning": "Fylket er det første i landet som gjennomfører denne endringen. Regjeringen håper at den nye strukturen vil gjøre brannvesenet bedre rustet til å håndtere kriser, og at andre fylker vil la seg inspirere av ordningen.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/artikkel/farre-sjefer-skal-gjore-brannvesenet-bedre-til-a-takle-kriser-1534816"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
       }
     ],
     "Skandinavia": [
       {
-        "tittel": "To personer skutt og drept i Stockholm",
-        "tekst": "To personer ble skutt og drept ved en villa i Tallkrogen i Stockholm natten til søndag, hvorav den ene var civilanställd i politiet.",
-        "utdypning": "Statsminister Ulf Kristersson kommenterer hendelsen og sier at det er et vold som ikke har noen plass i samfunnet, og retter en spesiell tanke til de påhoerende og politiet som har mistet en kollega.",
+        "tittel": "To personer skutt og drepes i Stockholm",
+        "tekst": "To personer ble skutt og drepes ved en villa i Tallkrogen i Stockholm, der den ene var ansatt i politiet.",
+        "utdypning": "Drapene fant sted natt til søndag. Statsminister Ulf Kristersson kommenterer hendelsen og uttrykker medfølelse med de pårørende og etaten som har mistet en kollega, og kaller volden for noe som ikke har noen plass i samfunnet.",
         "kilder": [
           {
             "navn": "SVT",
@@ -86,58 +112,94 @@
           }
         ],
         "antall_kilder": 1,
+        "vekt": 4
+      },
+      {
+        "tittel": "USA har angrepet Cuba med presisjonsvåpen",
+        "tekst": "USA har gjennomført et militært angrep mot Kubas hovedstad Havanna for å slå ut offensive våpen.",
+        "utdypning": "Ifølge USAs president Donald Trump dreier det seg om en presisjonsattack med sikte på å ødelegge drønere og robotanlegg. Amerikanske myndigheter har samtidig truet med ytterligere militære tiltak dersom Cuba skulle velge å svare på angrepet.",
+        "kilder": [
+          {
+            "navn": "SVT",
+            "lenke": "https://www.svt.se/nyheter/utrikes/usa-har-attackerat-kuba-detta-har-hant"
+          }
+        ],
+        "antall_kilder": 1,
         "vekt": 3
       }
     ],
-    "Norden": [],
+    "Norden": [
+      {
+        "tittel": "Nato planlegger AWACS-overvåking i Norden",
+        "tekst": "Nato styrker luftovervåkingen over de nordiske landene etter nylige russiske rakettkrenkelser.",
+        "utdypning": "Tiltaket kommer etter at Finland opplevde at en russisk rakett krenket landets luftrom onsdagen i forrige uke. AWACS-flyene skal bidra til å øke sikkerheten og overvåkingskapasiteten i regionen.",
+        "kilder": [
+          {
+            "navn": "Yle News",
+            "lenke": "https://yle.fi/a/74-20264138?origin=rss"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      }
+    ],
     "Europa": [
       {
-        "tittel": "Studentbevegelse erklærer seier i Serbia",
-        "tekst": "Serbias studentbevegelse erklærer at deres presidentkandidat Radomir Saicic har vunnet valget, selv om offisielle resultater ikke foreligger.",
-        "utdypning": "Valget har vært preget av en eksplosjon på en ammunisjonsfabrikk tidligere i desember som drepte minst 20 mennesker. 65-årige kjemiprofessor Radomir Saicic stilte i et treveisvalg der den tidligere lederen Aleksandar Vučićs parti boikottet avstemningen.",
+        "tittel": "Studentbevegelsen erklærer seier i serbisk valg",
+        "tekst": "Radomir Saicic er utpekt til vinner av presidentvalget i Serbia av studentbevegelsen med stor oppslutning.",
+        "utdypning": "Valget sto mellom kjemiprofessor Radomir Saicic, tidligere statsminister Ivica Dacic og forretningsmann Bogoljub Karic. Valgkampen ble overskygget av en eksplosjon ved en ammunisjonsfabrikk tidligere i måneden som krevde 20 menneskeliv og skadet nesten 1.800. Offisielle endelige resultater foreligger ikke ennå.",
         "kilder": [
+          {
+            "navn": "DW",
+            "lenke": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-eu-2092-rdf"
+          },
           {
             "navn": "France 24",
             "lenke": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
-          },
-          {
-            "navn": "DW",
-            "lenke": "https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-eu-2092-rdf"
           }
         ],
         "antall_kilder": 2,
+        "vekt": 4
+      },
+      {
+        "tittel": "Russiske angrep krever menneskeliv i Ukraina",
+        "tekst": "Minst 12 personer ble urettmessig drept i russiske angrep mot Ukraina, og droner krasjet i naboland.",
+        "utdypning": "Angrepene rammet flere steder i Ukraina, mens både Moldova og Polen meldte om droner på sin territorium. Både Moskva og Kyiv har i økende grad stolt på langtrekkende luftangrep ettersom frontlinjene har stivnet til.",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      },
+      {
+        "tittel": "Ukraina slår til med egne ballistiske missiler",
+        "tekst": "Ukrainske styrker har for første gang brukt egenproduserte ballistiske og kryssermissiler mot Russland.",
+        "utdypning": "President Volodymyr Zelenskyj bekrefter at landet har nådd målet om å ta i bruk nasjonalt utviklet missilteknologi i operativ drift før årsskiftet. Søndagens angrep markerer en milepæl for ukrainsk forsvarsindustri.",
+        "kilder": [
+          {
+            "navn": "BBC",
+            "lenke": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "antall_kilder": 1,
         "vekt": 3
       }
     ],
     "Verden": [
       {
-        "tittel": "Ukraina slår mot Russland med egne missiler",
-        "tekst": "Ukrainas president Volodymyr Zelenskyy opplyser at landet for første gang har angrepet Russland med utelukkende nasjonalt produserte ballistiske missiler.",
-        "utdypning": "",
+        "tittel": "Indiske banker rammet av dataangrep",
+        "tekst": "Flere indiske banker opplever alvorlige cybertrusler og sikkerhetsbrudd i sine digitale systemer.",
+        "utdypning": "Saraswat Bank har vært nødt til å suspendere sine digitale tjenester som følge av en sikkerhetshendelse. Også Axis Bank har rapportert om brudd på sikkerheten, noe som øker bekymringen for sårbarheten i landets finanssektor.",
         "kilder": [
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-rdf"
           }
         ],
         "antall_kilder": 1,
-        "vekt": 5
-      },
-      {
-        "tittel": "To kvinner drept av missilrester i Riyadh",
-        "tekst": "To kvinner mistet livet i Saudi-Arabias hovedstad Riyadh etter å ha blitt treffet av fallende splinter fra et avskåret Houthi-missil.",
-        "utdypning": "Dødsfallene er de første i den saudiarabiske hovedstaden som følge av kampene med den Iran-støttede opprørsgruppen siden oktober, samtidig som kampene i Jemen har intensivert seg og krevd flere sivile liv i Taiz.",
-        "kilder": [
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "antall_kilder": 2,
         "vekt": 3
       }
     ]

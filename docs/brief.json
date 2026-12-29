@@ -1,7 +1,7 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Russlands president Vladimir Putin hevder et missil krenket finsk luftrom på grunn av teknisk svikt.",
+      "tekst": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
       "kilder": [
         {
           "navn": "France 24",
@@ -10,20 +10,20 @@
       ]
     },
     {
-      "tekst": "USA har gjennomført et militært angrep mot en navalyard på Cuba, noe som har vakt internasjonale reaksjoner.",
+      "tekst": "5 global economic risks in 2027",
       "kilder": [
         {
           "navn": "DW World",
-          "lenke": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf"
+          "lenke": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-all-1573-rdf"
         }
       ]
     },
     {
-      "tekst": "Kjemiprofessor Radomir Saicic vant presidentvalget i Serbia med stor oppslutning.",
+      "tekst": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
       "kilder": [
         {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/nyheter/studentlistas-kandidat-vant-serbias-presidentvalg-1.18098591"
+          "navn": "France 24",
+          "lenke": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
         }
       ]
     }
@@ -31,175 +31,45 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Putin forklarer finsk luftromskrenkelse med teknisk svikt",
-        "tekst": "Russlands president Vladimir Putin har bekreftet overfor Finland at det var et russisk missil som krenket grensen.",
-        "utdypning": "Finlands president Alexander Stubb snakket mandag med Russlands president Vladimir Putin på telefon, ifølge YLE. Temaet var det russiske missilet som krenket finsk luftrom og ble skutt ned vesle julaftan. Putin vedgjekk at missilet krysset grensen etter en teknisk svikt, melder Reuters.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/putin-seier-russisk-missil-kryssa-grensa-til-finland-ved-ein-feil-1.18098694"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 5
-      },
-      {
-        "tittel": "Cuba og Russland fordømmer USAs angrep",
-        "tekst": "Cuba kaller det amerikanske angrepet et kriminelt brudd på folkeretten, mens Russland betegner det som uprovosert aggresjon.",
-        "utdypning": "Cubas kommunikasjonsdepartement krever på X respekt for cubansk suverenitet og slår fast at angrepet bryter folkeretten. Russland kaller USAs angrep mot Cuba en «uprovosert aggresjonshandling», og en talsperson for Kreml uttaler at hendelsen kan påvirke forholdet mellom USA og Russland til en viss grad.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/cuba-fordommer-usas-angrep-1.18098622"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 5
-      },
-      {
-        "tittel": "Utenriksministeren advarer mot eskalering etter Cuba-angrep",
-        "tekst": "Utenriksminister Espen Barth Eide mener USAs angrep på Cuba ikke er i tråd med folkeretten.",
-        "utdypning": "Utenriksministeren advarer mot ytterligere eskalering etter at USA gjennomførte et militært angrep på Cuba. Flere demonstranter har også samlet seg i Oslo i forbindelse med angrepet.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/eide-ikke-i-trad-med-folkeretten-1537068"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Forsker betviler russisk uhell i Finland",
-        "tekst": "En forsker ved Forsvarets høgskole mener det er usannsynlig at det russiske missilet krysset finsk luftrom ved et uhell.",
-        "utdypning": "Ifølge forskeren oppnådde Russland trolig ikke det de ville med handlingen, men de gjorde det sannsynligvis med vilje. Saken har ført til politisk oppmerksomhet rundt sikkerhetssituasjonen i nordområdene.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/forsker-usannsynlig-at-russisk-missil-krysset-finsk-luftrom-ved-et-uhell-1537018"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Kjemiprofessor vant presidentvalget i Serbia",
-        "tekst": "Radomir Saicic fikk over 84 prosent av stemmetyene i det serbiske presidentvalget.",
-        "utdypning": "Radomir Saicic (65) vant presidentvalget i Serbia søndag, noe valgmyndigheten bekrefter etter at nesten 98 prosent av stemmene er talt opp. Saicic har uttalt at han vil ha Serbia inn i EU, men er motstander av sanksjoner mot Russland.",
+        "tittel": "Studentlistas kandidat vant Serbias presidentvalg",
+        "tekst": "Radomir Saicic (65) vant presidentvalget i Serbia søndag, det bekrefter valgmyndigheten i landet. – Jeg tror alle som har stemt ønsker å se et bedre Serbia, sa Saicic. Når nesten 98 prosent av stemmene er talt opp, har Saicic fått en oppslutning på …",
+        "utdypning": "",
         "kilder": [
           {
             "navn": "NRK",
             "lenke": "https://www.nrk.no/nyheter/studentlistas-kandidat-vant-serbias-presidentvalg-1.18098591"
           }
         ],
-        "antall_kilder": 1,
-        "vekt": 3
-      }
-    ],
-    "Skandinavia": [
-      {
-        "tittel": "Sverige oppmaner til nedtrapping etter USA-angrep",
-        "tekst": "Sveriges utrikesminister Ebba Busch oppmaner til en rask nedtrapping etter USAs angrep mot Cuba.",
-        "utdypning": "USA har attackerat Kuba, noe som har mötts av fördömanden og ifrågasättanden fra regimer världen över. Sverige ber om nedtrapping, mens andre land har reagert strengere på hendelsen.",
-        "kilder": [
-          {
-            "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/utrikes/internationella-fordomanden-mot-usas-attack"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
+        "antall_kilder": 1
       },
       {
-        "tittel": "Fagforbund frykterhøyere elpriser som følge av datasenter",
-        "tekst": "Det svenske pappersfacket er bekymret for at konkurransen om strømmen kan true arbeidsplasser.",
-        "utdypning": "Et planlagt datasenter på 100 megawatt kan forbruke mer enn sju ganger så mye el som Rottneros bruk i Sunne i løpet av et år. Facket frykter at dette vil drive opp strprisene og på sikt true jobbene.",
+        "tittel": "Forsker: Usannsynlig at russisk missil krysset finsk luftrom ved et uhell",
+        "tekst": "Russland oppnådde trolig ikke det de ville ved å sende et missil mot Finland, men de gjorde det sannsynligvis med vilje, mener forsker ved Forsvarets høgskole.",
+        "utdypning": "",
         "kilder": [
           {
-            "navn": "SVT",
-            "lenke": "https://www.svt.se/nyheter/lokalt/varmland/datacenter-kan-driva-upp-elpriserna-pappersfacket-i-rottneros-oroat"
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/artikkel/forsker-usannsynlig-at-russisk-missil-krysset-finsk-luftrom-ved-et-uhell-1537018"
           }
         ],
-        "antall_kilder": 1,
-        "vekt": 3
-      }
-    ],
-    "Norden": [
-      {
-        "tittel": "NATO planlegger AWACS-overvåking i Norden",
-        "tekst": "NATO vil styrke luftovervåkingen over Norden etter de siste ukenes missilhendelser.",
-        "utdypning": "Planen om AWACS-flygninger kommer som en direkte følge av at Finland nylig avskar en russisk missil i sitt luftrom. Saken understreker det økte spenningsnivået i regionen.",
-        "kilder": [
-          {
-            "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20264138?origin=rss"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
+        "antall_kilder": 1
       },
       {
-        "tittel": "Finske komiteer krever bedre orientering",
-        "tekst": "Finsk Parlaments forsvars- og utenrikskomiteer avholdt møte for å diskutere nedskytingen av det russiske missilet.",
-        "utdypning": "Medlemmene krever bedre informasjon fra myndighetene etter at et russisk missil ble skutt ned over Finland. Møtet samlet sentrale komiteer for å gjennomgå håndteringen av hendelsen.",
+        "tittel": "Putin seier russisk missil kryssa grensa til Finland ved ein feil",
+        "tekst": "Finlands president Alexander Stubb snakka måndag med Russlands president Vladimir Putin på telefon, melder YLE. Temaet for samtalen var det russiske missilet som krenka finsk luftrom, og blei skote ned vesle julaftan. Putin vedgjekk i samtalen at …",
+        "utdypning": "",
         "kilder": [
           {
-            "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20264215?origin=rss"
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/nyheter/putin-seier-russisk-missil-kryssa-grensa-til-finland-ved-ein-feil-1.18098694"
           }
         ],
-        "antall_kilder": 1,
-        "vekt": 3
+        "antall_kilder": 1
       },
       {
-        "tittel": "Finsk forbrukertillit stiger svakt i desember",
-        "tekst": "Statistikcentralen i Finland melder om en liten økning i forbrukertilliten, som likevel forblir svak.",
-        "utdypning": "Til tross for måned-til-måned-økningen er befolkningens tillit til sin egen økonomi og Finlands økonomi lavere enn på samme tid i fjor.",
-        "kilder": [
-          {
-            "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20264157?origin=rss"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
-      }
-    ],
-    "Europa": [
-      {
-        "tittel": "Putin tar på seg ansvaret for missilhendelse i Finland",
-        "tekst": "Russlands president Vladimir Putin opplyser at missilet som krenket finsk luftrom skyldtes en teknisk feil.",
-        "utdypning": "Putin opplyste dette i en telefonsamtale med Finlands president Alexander Stubb. Hendelsen utløste diplomatisk oppstandelse blant NATO- og EU-allierte, og Finland innkalte den russiske ambassadøren til anmerkninger.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 5
-      },
-      {
-        "tittel": "Russiske angrep rammer Ukraina før planlagt våpenhvile",
-        "tekst": "Angrep mot Kyiv og andre ukrainske områder har ført til tap av menneskeliv og strømbrudd.",
-        "utdypning": "Russiske luftangrep drepte minst fire personer og kuttet strømmen i Kyiv like før en planlagt høytidsvåpenhvile. Ukrainas president Volodymyr Zelenskyj advarer om at etterretning indikerer at Moskva forbereder et nytt massivt angrep.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Flere savnet etter bygningskollaps i Tyskland",
-        "tekst": "En fire etasjers boligblokk raste sammen i Leverkusen, og redningsmannskaper leter etter elleve savnede.",
-        "utdypning": "Hendelsen skjedde natt til mandag, og én person er funnet omkommet. Flere personer er reddet ut, hvorav fire er skadet ifølge innenriksministeren for Nordrhein-Westfalen, Herbert Reul.",
+        "tittel": "Elleve savnet etter at boligblokk raste i Tyskland",
+        "tekst": "En lavblokk på fire etasjer raste sammen i byen Leverkusen vest i Tyskland natt til mandag. Brannmannskaper leter etter elleve savnede i ruinene. En person er funnet død, medler Bild. Flere personer skal være reddet. Fire av dem er skadet, opplyser …",
+        "utdypning": "",
         "kilder": [
           {
             "navn": "NRK",
@@ -210,15 +80,164 @@
             "lenke": "https://www.dr.dk/nyheder/seneste/en-doed-og-flere-savnet-efter-bygningskollaps-i-tyskland"
           }
         ],
-        "antall_kilder": 2,
-        "vekt": 3
+        "antall_kilder": 2
+      },
+      {
+        "tittel": "Barnehagestreiken fortset",
+        "tekst": "Det blei ikkje einigheit mellom partane på dagens møte.",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/artikkel/barnehagestreiken-fortset-1537167"
+          }
+        ],
+        "antall_kilder": 1
+      }
+    ],
+    "Skandinavia": [
+      {
+        "tittel": "Livstids fängelse efter branden på studentboendet i Karlstad",
+        "tekst": "En man i 30-årsåldern döms till livstids fängelse för mord och grov mordbrand efter branden i studentboendet på Kronoparken i Karlstad, som bragde en person om livet i somras.",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "SVT",
+            "lenke": "https://www.svt.se/nyheter/lokalt/varmland/livstids-fangelse-efter-branden-pa-studentboendet-i-karlstad"
+          }
+        ],
+        "antall_kilder": 1
+      },
+      {
+        "tittel": "Internationella fördömanden mot USA:s attack",
+        "tekst": "USA:s attack mot Kuba har mötts av fördömanden och ifrågasättanden från regeringar världen över, i varierande grad. Sverige uppmanar till ”snabb nedtrappning”, enligt utrikesminister Ebba Busch (KD), medan andra länder är betydligt hårdare i sina …",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "SVT",
+            "lenke": "https://www.svt.se/nyheter/utrikes/internationella-fordomanden-mot-usas-attack"
+          }
+        ],
+        "antall_kilder": 1
+      },
+      {
+        "tittel": "DSB lukker billetautomater over nytår",
+        "tekst": "",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "DR",
+            "lenke": "https://www.dr.dk/nyheder/seneste/dsb-lukker-billetautomater-over-nytaar"
+          }
+        ],
+        "antall_kilder": 1
+      }
+    ],
+    "Norden": [
+      {
+        "tittel": "Nato plans AWACS air surveillance over Nordics following missile incursions",
+        "tekst": "Finland intercepted a Russian missile in its airspace last Wednesday.",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "Yle News",
+            "lenke": "https://yle.fi/a/74-20264138?origin=rss"
+          }
+        ],
+        "antall_kilder": 1
+      },
+      {
+        "tittel": "One person killed in crash on Þrengslavegur",
+        "tekst": "A car and a lorry collided near Mount Sandfell yesterday morning, leaving one person dead. The road was closed for around four hours.",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "RÚV English",
+            "lenke": "https://www.ruv.is/english/2026-12-29-one-person-killed-in-crash-on-threngslavegur-497181/"
+          },
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "antall_kilder": 2
+      },
+      {
+        "tittel": "Russia labels Finnish-Russian Society an 'undesirable organisation'",
+        "tekst": "The society says it intends to continue operating despite the designation, but warns that members with ties to Russia could face additional risks.",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "Yle News",
+            "lenke": "https://yle.fi/a/74-20264236?origin=rss"
+          }
+        ],
+        "antall_kilder": 1
+      }
+    ],
+    "Europa": [
+      {
+        "tittel": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+        "tekst": "Russian President Vladimir Putin told his Finnish counterpart Alexander Stubb that a Russian cruise missile shot down last week over central Finland had entered the Nordic country's airspace due to a \"technical malfunction\", Finland's presidency …",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 2
+      },
+      {
+        "tittel": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+        "tekst": "Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukrainian President Volodymyr Zelensky warned that intelligence reports …",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+          }
+        ],
+        "antall_kilder": 1
+      },
+      {
+        "tittel": "What Russia thinks of US strikes on Cuba",
+        "tekst": "BBC's Steve Rosenberg breaks down Moscow's response to US strikes on Cuba, which President Trump has described as a \"precision strike\".",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "BBC",
+            "lenke": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "navn": "BBC World",
+            "lenke": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "antall_kilder": 2
       }
     ],
     "Verden": [
       {
-        "tittel": "USA har gjennomført militært angrep mot Cuba",
-        "tekst": "USAs president bekrefter at det er utført et presisjonsangrep mot en sentral cubansk navalyard.",
-        "utdypning": "Donald Trump har advart om ytterligere militære aksjoner dersom Cuba velger å gjengjelde angrepet. Angrepet har utløst dyp internasjonal bekymring og fordømmelser fra en rekke land.",
+        "tittel": "5 global economic risks in 2027",
+        "tekst": "Major cracks in energy, trade, inflation, AI and government debt were exposed in 2026. Will the new year bring the turnaround the world needs, or will something finally give?",
+        "utdypning": "",
+        "kilder": [
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-all-1573-rdf"
+          }
+        ],
+        "antall_kilder": 1
+      },
+      {
+        "tittel": "Trump says US military launched strike on Cuba",
+        "tekst": "The US president said he had authorized a 'precision' strike on a key Cuban naval yard. He has threatened further military action if Cuba retaliates.",
+        "utdypning": "",
         "kilder": [
           {
             "navn": "DW World",
@@ -229,43 +248,37 @@
             "lenke": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss"
           }
         ],
-        "antall_kilder": 2,
-        "vekt": 5
+        "antall_kilder": 2
       },
       {
-        "tittel": "USA truer med nye reaksjoner mot Cuba",
-        "tekst": "Washington advarer Havana mot å svare militært på det nylige angrepet.",
-        "utdypning": "Donald Trump uttaler at ytterligere direkte militærhandling foreløpig er usannsynlig, men advarer sterkt mot gjengjeldelse. Cuba fastholder på sin side at landet ikke utgjør en trussel mot USA eller andre nasjoner.",
+        "tittel": "Berlin: Police locate illegal pyrotechnics warehouse",
+        "tekst": "More than 130 kilograms of explosives were found in a Berlin flat as Germany is getting ready for New Year's Eve. The majority of Germans would support banning private use of pyrotechnics, a new poll found.",
+        "utdypning": "",
         "kilder": [
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/berlin-police-locate-illegal-pyrotechnics-warehouse/a-80311876?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 1,
-        "vekt": 4
-      },
-      {
-        "tittel": "Tidligere statsminister stanset ved grensen til Bangladesh",
-        "tekst": "Ousted statsminister Sheikh Hasina ble avvist da hun forsøkte å returnere til landet fra eksil.",
-        "utdypning": "Til tross for en idømt dødsdom forsøkte den 79-årige lederen å krysse grensen, men ble stanset. Myndighetene i Dhaka understreker at hun vil bli pågrepet dersom hun tar seg inn i landet.",
-        "kilder": [
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 3
+        "antall_kilder": 1
       }
     ]
   },
-  "folg_med": [],
+  "folg_med": [
+    {
+      "tid": "",
+      "kategori": "Valg, fra nyhetene",
+      "hendelse": "Juletrafikken over fjellet – her er det heilt stengt",
+      "hvorfor": "Skal du over fjellet i Sør-Noreg i romjula, er dagen i dag det dårlegaste valet.",
+      "kilder": [
+        {
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/artikkel/juletrafikken-over-fjellet-her-er-det-heilt-stengt-1537052"
+        }
+      ]
+    }
+  ],
   "senere": [],
-  "modus": "ai",
-  "modell": "gemini-3.5-flash-lite"
+  "modus": "regler",
+  "modell": ""
 }

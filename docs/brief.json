@@ -1,29 +1,29 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Russiske luftangrep rammet Kyiv og andre ukrainske byer få timer før en planlagt 48-timers nyttårsvåpenhvile.",
-      "kilder": [
-        {
-          "navn": "France 24",
-          "lenke": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce"
-        }
-      ]
-    },
-    {
-      "tekst": "Russlands president Vladimir Putin har beklaget til Finland at et missil krysset finsk luftrom, og henviste til en teknisk feil.",
-      "kilder": [
-        {
-          "navn": "Yle News",
-          "lenke": "https://yle.fi/a/74-20264274?origin=rss"
-        }
-      ]
-    },
-    {
-      "tekst": "KS advarer om at staten strammer inn og skaper regelkaos for kommunene til tross for løfter om større frihet.",
+      "tekst": "Dovrebanen ble stengt mellom Lillehammer og Moelv onsdag kveld på grunn av en feil på sporet.",
       "kilder": [
         {
           "navn": "NRK",
-          "lenke": "https://www.nrk.no/artikkel/atvarar-om-regelkaos-staten-skvisar-kommunane-1535427"
+          "lenke": "https://www.nrk.no/nyheter/dovrebanen-stengt-ved-mjosa-_-800-passasjerer-rammet-1.18099095"
+        }
+      ]
+    },
+    {
+      "tekst": "Steinar Wangen er i svensk lagmannsrett dømt for fire tilfeller av oppfordring til selvmord.",
+      "kilder": [
+        {
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/nyheter/steinar-wangen-domt-i-sverige-1.18098981"
+        }
+      ]
+    },
+    {
+      "tekst": "En ny 48-timers våpenhvile mellom Russland og Ukraina har trådt i kraft i forbindelse med nyttår.",
+      "kilder": [
+        {
+          "navn": "BBC",
+          "lenke": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
@@ -31,22 +31,22 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Advarer om regelkaos og detaljstyring av kommunene",
-        "tekst": "Regjeringa lovet kommunene mindre detaljstyring og større frihet, men KS peker på at fasiten viser det motsatte.",
-        "utdypning": "Kommuneorganisasjonen KS retter kritikk mot regjeringens praksis overfor kommunesektoren. Til tross for løfter om å lette på detaljstyringen, opplever kommunene det stikk motsatte og risikerer økt regelkaos.",
+        "tittel": "Dovrebanen stengt ved Mjøsa",
+        "tekst": "Feil på sporet stanset all togtrafikk mellom Moelv og Lillehammer onsdag kveld og rammet rundt 800 passasjerer.",
+        "utdypning": "Feilen på sporet førte til full stopp mellom Moelv og Lillehammer, noe som rammet linje F6 mellom Oslo og Trondheim samt RE10 fra Drammen til Lillehammer. Om lag 800 passasjerer ble berørt av stengningen. Bane Nor meldte om feilen litt over halv ti onsdag kveld, og Vy satte inn alternativ transport med buss for de reisende.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/atvarar-om-regelkaos-staten-skvisar-kommunane-1535427"
+            "lenke": "https://www.nrk.no/nyheter/dovrebanen-stengt-ved-mjosa-_-800-passasjerer-rammet-1.18099095"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
       },
       {
-        "tittel": "Steinar Wangen dømt i Sverige for oppfordring til selvmord",
-        "tekst": "Steinar Wangen er i svensk lagmannsrett dømt for fire tilfeller av oppfordring til selvmord etter at en tidligere tingrettsdom ble omgjort.",
-        "utdypning": "55-åringen ble i sommer frikjent i en svensk tingrett, men dommen er nå omgjort i en høyere instans. Wangen ble i oktober også dømt i Agder lagmannsrett til 15 års forvaring for drap på en svensk kvinne i Trollhättan i 2024. Dommen er ikke rettskraftig, og han har anket til Høyesterett samtidig som han hele veien har nektet straffskyld for drap.",
+        "tittel": "Steinar Wangen dømt i Sverige",
+        "tekst": "Steinar Wangen er dømt for fire tilfeller av oppfordring til selvmord i svensk lagmannsrett.",
+        "utdypning": "I sommer ble 55-åringen frikjent i en svensk tingrett, men dommen er nå omgjort i en høyere domstol. I oktober ble Wangen også dømt i Agder lagmannsrett til 15 års forvaring for å ha drept en svensk kvinne i Trollhättan i 2024. Dommen er ikke rettskraftig, og han har anket til Høyesterett mens han hele veien har nektet straffskyld for drap.",
         "kilder": [
           {
             "navn": "NRK",
@@ -55,88 +55,32 @@
         ],
         "antall_kilder": 1,
         "vekt": 3
-      },
-      {
-        "tittel": "Hotel evakuert etter propanbrann i Øygarden",
-        "tekst": "Rundt 150 personer ble evakuert fra et hotell i Øygarden etter brann i en propantank like ved inngangen.",
-        "utdypning": "Politiet meldte om brannen i propantanken som sto utenfor hotellet. Det ble ikke meldt om personskader, og nødetatene opplyste raskt at det ikke var fare for spreiing.",
-        "kilder": [
-          {
-            "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/evakuerer-hotell-etter-brann-i-ein-propantank-1.18098931"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 3
       }
     ],
     "Skandinavia": [],
-    "Norden": [
+    "Norden": [],
+    "Europa": [
       {
-        "tittel": "Putin beklaget til Finland for missetilfelle",
-        "tekst": "Finlands president Alexander Stubb opplyser at Vladimir Putin har beklaget og forklart at et missil krysset finsk luftrom på grunn av en teknisk feil.",
-        "utdypning": "De to presidentene snakket sammen på telefon mandag. Ifølge den finske presidenten er det sjeldent at Russland åpent innrømmer slike hendelser og kommer med en beklagelse. Saken følges nøye i regionen med tanke på den spente sikkerhetssituasjonen.",
+        "tittel": "Nyttårsvåpenhvile i Ukraina",
+        "tekst": "En ny 48-timers våpenhvile mellom Russland og Ukraina har trådt i kraft etter forutgående angrep.",
+        "utdypning": "Den US-meglede våpenhvilen skal vare til kvelden 1. januar og er den andre av tre planlagte forbudshøytider. Før stansen i kampene ble det meldt om tunge russiske angrep som rammet vann- og strømforsyninger i blant annet Kyiv. Partene har også gjennomført en omfattende utveksling av krigsfanger der totalt 3 404 fanger har blitt sendt hjem i løpet av desember.",
         "kilder": [
           {
-            "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20264274?origin=rss"
+            "navn": "BBC",
+            "lenke": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
+            "navn": "France 24",
+            "lenke": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect"
           }
         ],
         "antall_kilder": 2,
-        "vekt": 4
-      }
-    ],
-    "Europa": [
-      {
-        "tittel": "Russiske angrep rammer Ukraina før planlagt våpenhvile",
-        "tekst": "Russiske nattangrep mot Kyiv og andre ukrainske byer har slått ut vann- og strømforsyninger like før en avtalt 48-timers nyttårsvåpenhvile.",
-        "utdypning": "Angrepene skjer i innspurten til en planlagt fangeutveksling der Russland og Ukraina skal veksle på å frigi hundrevis av krigsfanger. US-meglede samtaler ligger til grunn for den midlertidige stansen i kampene. Flere personer ble skadd i angrepene som rammet hovedstaden og omlandet.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce"
-          },
-          {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "antall_kilder": 4,
         "vekt": 5
       },
       {
-        "tittel": "Tyrkia fjerner russiske S-400-systemer i tilnærming til USA",
-        "tekst": "Tyrkia bekrefter at de har fjernet det russiskproduserte missilforsvaret S-400 fra landet for å bedre det diplomatiske forholdet til USA.",
-        "utdypning": "Ankara har lenge forsøkt å avhende systemet som ble innkjøpt i 2017 til stor frustrasjon i Washington. Flyttingen kan nå bane vei for at Tyrkia får kjøpe amerikanske F-35 kampfly, selv om landets myndigheter ikke har spesifisert hvor våpentypene er flyttet.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 4
-      },
-      {
-        "tittel": "Polsk statsminister advarer om russiske forsøk på å splitte NATO",
-        "tekst": "Polens statsminister Donald Tusk advarer om at Moskva forsøker å splitte NATO gjennom ulike diplomatiske strategier etter luftromskrenkelser.",
-        "utdypning": "Advarselen kommer etter at Russland har akseptert ansvar for en luftromskrenkelse i Finland, samtidig som landet fortsetter å nekte for å stå bak en drone som falt ned i Polen i julen. Tusk peker på at dette er ledd i et forsøk på å skape uenighet innad i forsvarsalliansen.",
+        "tittel": "Advarer mot russiske forsøk på NATO-splittelse",
+        "tekst": "Polens statsminister advarer mot at Moskva forsøker å splitte NATO etter luftromskrenkelser.",
+        "utdypning": "Polens statsminister Donald Tusk uttalte tirsdag at Russland forsøker å splitte NATO-allierte ved å forfølge ulike diplomatiske strategier etter brudd på EU-luftrommet. Mens Russlands president Vladimir Putin har tatt ansvar for en inntrengning i Finland, nekter Moskva fortsatt for å stå bak en drone som falt ned i Polen over jul.",
         "kilder": [
           {
             "navn": "France 24",
@@ -147,21 +91,7 @@
         "vekt": 4
       }
     ],
-    "Verden": [
-      {
-        "tittel": "USA-forsvarer Cuba-angrep i FN til tross for hard kritikk",
-        "tekst": "USA forsvare sitt angrep på Cuba under et krisemøte i FN, der både Kina og Russland rettet knallhard kritikk mot operasjonen.",
-        "utdypning": "FNs generalsekretær António Guterres anklaget USA for å ha brutt folkeretten med militærstreiken. Toppdemokrater i USA har også krevd mer informasjon og truet med å begrense militærfinansieringen, ettersom administrasjonens begrunnelse ikke har stilt de folkevalgte til tvers.",
-        "kilder": [
-          {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      }
-    ]
+    "Verden": []
   },
   "folg_med": [],
   "senere": [],

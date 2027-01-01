@@ -1,7 +1,7 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Norge overtar formelt lederskapet i Organisasjonen for sikkerhet og samarbeid i Europa (OSSE).",
+      "tekst": "Norge har overtatt lederskapet i Organisasjonen for sikkerhet og samarbeid i Europa (OSSE).",
       "kilder": [
         {
           "navn": "NRK",
@@ -10,20 +10,20 @@
       ]
     },
     {
-      "tekst": "En midlertidig og USA-meglet nyttårsvåpenhvile har trådt i kraft mellom Russland og Ukraina.",
+      "tekst": "Flere norske universiteter krever nå at rektorer skal kunne sikkerhetsklareres.",
       "kilder": [
         {
-          "navn": "France 24",
-          "lenke": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/artikkel/flere-universiteter-krever-at-rektor-kan-sikkerhetsklareres-1537324"
         }
       ]
     },
     {
-      "tekst": "Iranske myndigheter advarer USA mot nye militære angrep etter meldinger om at Donald Trump vurderer opptrapping.",
+      "tekst": "Russland og Ukraina har gjennomført en fangeutveksling med 350 personer på hver side.",
       "kilder": [
         {
-          "navn": "BBC World",
-          "lenke": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+          "navn": "France 24",
+          "lenke": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
         }
       ]
     }
@@ -32,8 +32,8 @@
     "Norge": [
       {
         "tittel": "Norge overtar lederskapet i OSSE",
-        "tekst": "Norge har offisielt overtatt ansvaret for å lede Organisasjonen for sikkerhet og samarbeid i Europa.",
-        "utdypning": "Norge tar over det viktige lederskapet i OSSE. Organisasjonen har en sentral rolle i europeisk sikkerhet, konfliktforebygging og samarbeid.",
+        "tekst": "Norge har overtatt det formelle lederskapet i Organisasjonen for sikkerhet og samarbeid i Europa.",
+        "utdypning": "Norge tar nå over ledelsen i Organisasjonen for sikkerhet og samarbeid i Europa (OSSE). Organisasjonen spiller en sentral rolle i europeisk sikkerhet, konfliktforebygging og samarbeid.",
         "kilder": [
           {
             "navn": "NRK",
@@ -41,50 +41,73 @@
           }
         ],
         "antall_kilder": 1,
-        "vekt": 4
+        "vekt": 5
       },
       {
-        "tittel": "Advarer USA mot krig",
-        "tekst": "Iranske myndigheter skjerper retorikken mot USA i lys av mulige amerikanske militærplaner.",
-        "utdypning": "Iransk retorikk mot USA er skjerpet som følge av ubekreftede meldinger om at president Donald Trump vurderer å gjenoppta krigshandlinger. Situasjonen skaper bekymring for økt spenning i Midtøsten med potensielle globale ringvirkninger.",
+        "tittel": "Krav om sikkerhetsklarering for universitetsrektorer",
+        "tekst": "Flere norske universiteter krever at rektor kan sikkerhetsklareres, noe som møter motstand.",
+        "utdypning": "Flere norske universiteter krever at rektor kan sikkerhetsklareres. Dette møter motstand fra rektorer som selv allerede er klarert på samme nivå.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/iran-advarer-usa-mer-klar-for-krig-enn-noensinne-1537298"
+            "lenke": "https://www.nrk.no/artikkel/flere-universiteter-krever-at-rektor-kan-sikkerhetsklareres-1537324"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 4
+      },
+      {
+        "tittel": "Trump: Fikk opplysninger om dronefare mot Mar-a-Lago",
+        "tekst": "Donald Trump opplyser at han fikk etterretning fra Israel om potensielle droner fra Cuba mot sin bolig.",
+        "utdypning": "Den amerikanske presidenten Donald Trump sier i et intervju med NBC News at han fikk opplysninger fra israelsk etterretning om at cubanske droner kunne bli sendt mot hans private residens Mar-a-Lago i Palm Beach i Florida. Nyhetsbyrået Reuters har tidligere meldt det samme fra anonyme kilder. Trump understreker at de hadde et utmerket forsvar og at situasjonen ikke var farlig ettersom de visste om det på forhånd.",
+        "kilder": [
+          {
+            "navn": "NRK",
+            "lenke": "https://www.nrk.no/nyheter/trump_-fikk-opplysninger-om-at-mar-a-lago-kunne-vaere-mal-for-droner-1.18099193"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
+      }
+    ],
+    "Skandinavia": [],
+    "Norden": [
+      {
+        "tittel": "Finsk politi viser vrakrester etter russisk missil",
+        "tekst": "Finsk politi har publisert nye bilder av vrakrestene etter det russiske missilet som ble skutt ned.",
+        "utdypning": "Etter å ha blitt skutt ned av det finske flyvåpenet, falt missilet og vrakrestene ned i et avsidesliggende område i Pyhäjärvi, sør i Nord-Österbotten. Saken har vakt oppmerksomhet etter at Russlands president Vladimir Putin innrømmet at et russisk missil krenket finsk luftrom som følge av en teknisk feil.",
+        "kilder": [
+          {
+            "navn": "Yle News",
+            "lenke": "https://yle.fi/a/74-20264669?origin=rss"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
       }
     ],
-    "Skandinavia": [],
-    "Norden": [],
     "Europa": [
       {
-        "tittel": "Nyttårsvåpenhvile og fangene utvekslet mellom Russland og Ukraina",
-        "tekst": "En midlertidig våpenhvile har startet samtidig som landene gjennomfører en omfattende fångutveksling meglet frem av USA.",
-        "utdypning": "En to dager lang våpenhvile knyttet til nyttår feiringen har tredd i kraft mellom Russland og Ukraina, og vil vare til 1. januar. Før pausen anklaget Russland Ukraina for over 420 brudd på en tidligere avtale, mens begge parter har utført tunge angrep. Samtidig gjennomfører de to landene et storstilt fangebytte hvor 350 krigsfanger fra hver side utveksles.",
+        "tittel": "Ny fangeutveksling mellom Russland og Ukraina",
+        "tekst": "Russland og Ukraina har utvekslet 350 krigsfanger hver under en midlertidig nyttårsvåpenhvile.",
+        "utdypning": "Russland og Ukraina fullførte en utveksling av 350 krigsfanger hver på torsdag. Dette er den siste fasen i den største utvekslingen siden krigen startet, og bringer det totale antallet frigjorte personer opp i 1,400 denne uken. Utvekslingen fant sted samtidig som en 48-timers nyttårsvåpenhvile trådte i kraft, selv om begge parter har beskyldt hverandre for brudd og rapportert om angrep.",
         "kilder": [
           {
             "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
-          },
-          {
-            "navn": "BBC",
-            "lenke": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
+            "lenke": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
           },
           {
             "navn": "DW World",
-            "lenke": "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins-after-pow-swap/live-80321708?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 3,
+        "antall_kilder": 2,
         "vekt": 5
       },
       {
-        "tittel": "Putin bekrefter russisk rakett i finsk luftrom",
-        "tekst": "Russlands president Vladimir Putin har innrømmet at en russisk kryssermilits tok seg inn over Finland.",
-        "utdypning": "Russlands president Vladimir Putin har for første gang innrømmet at en russisk kryssermissil krysset grensen og fløy inn i finsk luftrom. Til den finske presidenten Alexander Stubb forklarte Putin at hendelsen skyldtes en teknisk feil. Senere uttalelser til russiske journalister om at en slik rakett enkelt kan bære atomvåpen har vakt oppmerksomhet.",
+        "tittel": "Putin innrømmer at missil krysset finsk luftrom",
+        "tekst": "Vladimir Putin har innrømmet at et russisk kryssermissil krysset grensen til Finland.",
+        "utdypning": "Russlands president Vladimir Putin innrømmet for første gang denne uken at et russisk missil krysset inn på NATO-territorium da det tok seg inn i finsk luftrom. Til Finlands president Alexander Stubb forklarte han at hendelsen skyldtes en teknisk feil. Samtidig uttalte han senere til russiske journalister at et slikt missil enkelt kunne bære et atomstridshode, noe som har blitt oppfattet som et ledd i et mer komplisert spill.",
         "kilder": [
           {
             "navn": "France 24",
@@ -97,54 +120,33 @@
     ],
     "Verden": [
       {
-        "tittel": "Oljetidene hopper etter nye USA-trusler mot Iran",
-        "tekst": "Oljeprisene klatret markant etter meldinger om at USA vurderer større militære operasjoner mot Iran.",
-        "utdypning": "Oljetidene spratt opp med mer enn 6 prosent etter rapporter om at USAs president diskuterte å gjenoppta større kampoperasjoner under et møte. Irans utenriksminister Abbas Araghchi har svart med å advare USA mot nye angrep og uttalt at landet er fullt forberedt.",
+        "tittel": "USA øker tollen på canadiske kjøretøy",
+        "tekst": "USAs president Donald Trump har økt tollen på canadiske biler og bildeler, noe Canada kritiserer.",
+        "utdypning": "Canadas statsminister Mark Carney har kritisert USAs president Donald Trumps beslutning om å heve tollen på canadiske kjøretøy og bildeler, og uttaler at det er brudd på en handelsavtale. Eksperter advarer om at avgiftene kan forstyrre Nord-Amerikas bilindustri, som er verdens nest største bak Kina.",
         "kilder": [
           {
-            "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf"
           },
           {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 5
-      },
-      {
-        "tittel": "USA forbyr kinesiske biler frem til 2042",
-        "tekst": "USA har vedtatt en lov som stenger ute kinesiske biler fra det amerikanske markedet av hensyn til nasjonal sikkerhet.",
-        "utdypning": "President Donald Trump har signert loven som forbyr kinesiske biler på det amerikanske markedet fram til 2042. Tiltaket er en av de største inngrepene i bilindustrien på tiår og fikk bred støtte i Kongressen på grunn av bekymringer for nasjonal sikkerhet og arbeidsplasser. Kina har kritisert vedtaket og varslet at de vil forsvare egne interesser.",
-        "kilder": [
-          {
             "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "antall_kilder": 2,
         "vekt": 4
       },
       {
-        "tittel": "Dødsfall etter massiv lavin i Kashmir",
-        "tekst": "Minst 28 mennesker er bekreftet omkommet og titalls savnet etter et snøskred i Kashmir.",
-        "utdypning": "Et massivt snøskred har rammet en avsidesliggende dal i Kashmir-regionen og begravd en landsby. Over 60 personer fryktes omkommet, og kraftig snøfall skaper store vanskeligheter for redningsarbeidet i det utilgjengelige fjellområdet.",
+        "tittel": "Oljeprisene stiger etter meldinger om mulige USA-angrep mot Iran",
+        "tekst": "Oljeprisene hoppet med over seks prosent etter rapporter om at USA vurderer større angrep mot Iran.",
+        "utdypning": "Oljeprisene spratt opp mer enn seks prosent etter at det ble kjent at USAs president skal ha diskutert å gjenoppta større kampoperasjoner under et møte. Iran har i forkant advart om at de er «låst og lastet», mens president Trump senere har uttalt at ingenting umiddelbart er planlagt.",
         "kilder": [
           {
             "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf"
+            "lenke": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
           }
         ],
-        "antall_kilder": 2,
+        "antall_kilder": 1,
         "vekt": 3
       }
     ]

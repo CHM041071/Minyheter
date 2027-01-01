@@ -1,29 +1,29 @@
 {
   "kort_fortalt": [
     {
-      "tekst": "Norge har overtatt lederskapet i Organisasjonen for sikkerhet og samarbeid i Europa (OSSE).",
-      "kilder": [
-        {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/artikkel/norge-overtar-lederskapet-i-osse-1537337"
-        }
-      ]
-    },
-    {
-      "tekst": "Flere norske universiteter krever nå at rektorer skal kunne sikkerhetsklareres.",
-      "kilder": [
-        {
-          "navn": "NRK",
-          "lenke": "https://www.nrk.no/artikkel/flere-universiteter-krever-at-rektor-kan-sikkerhetsklareres-1537324"
-        }
-      ]
-    },
-    {
-      "tekst": "Russland og Ukraina har gjennomført en fangeutveksling med 350 personer på hver side.",
+      "tekst": "Russland og Ukraina har utvekslet 700 fanger, samtidig som begge parter anklager hverandre for brudd på nyttårsvåpenhvilen.",
       "kilder": [
         {
           "navn": "France 24",
           "lenke": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
+        }
+      ]
+    },
+    {
+      "tekst": "USA har økt biltollen mot Canada, noe som utløser protester og truer forsyningskjedene i den nordamerikanske bilindustrien.",
+      "kilder": [
+        {
+          "navn": "DW World",
+          "lenke": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "tekst": "Statsminister Jonas Gahr Støre viet nyttårstalen til helsevesenet og tok til orde for å erstatte «eldrebølgen» med «eldrekraften».",
+      "kilder": [
+        {
+          "navn": "NRK",
+          "lenke": "https://www.nrk.no/artikkel/store-skroter-eldrebolgen-jeg-vil-heller-kalle-det-eldrekraften-1537385"
         }
       ]
     }
@@ -31,22 +31,22 @@
   "saker": {
     "Norge": [
       {
-        "tittel": "Norge overtar lederskapet i OSSE",
-        "tekst": "Norge har overtatt det formelle lederskapet i Organisasjonen for sikkerhet og samarbeid i Europa.",
-        "utdypning": "Norge tar nå over ledelsen i Organisasjonen for sikkerhet og samarbeid i Europa (OSSE). Organisasjonen spiller en sentral rolle i europeisk sikkerhet, konfliktforebygging og samarbeid.",
+        "tittel": "Støre fokuserte på helsevesenet i nyttårstalen",
+        "tekst": "Statsminister Jonas Gahr Støre viet årets nyttårstale til utfordringene i helsesektoren og lanserte begrepet «eldrekraften».",
+        "utdypning": "I fjorårets tale la statsministeren hovedvekt på demokratiske verdier, men denne gangen rettet han oppmerksomheten mot det norske helsevesenet. Han tok til orde for å skrote begrepet «eldrebølgen» til fordel for «eldrekraften».",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/artikkel/norge-overtar-lederskapet-i-osse-1537337"
+            "lenke": "https://www.nrk.no/artikkel/store-skroter-eldrebolgen-jeg-vil-heller-kalle-det-eldrekraften-1537385"
           }
         ],
         "antall_kilder": 1,
-        "vekt": 5
+        "vekt": 3
       },
       {
         "tittel": "Krav om sikkerhetsklarering for universitetsrektorer",
-        "tekst": "Flere norske universiteter krever at rektor kan sikkerhetsklareres, noe som møter motstand.",
-        "utdypning": "Flere norske universiteter krever at rektor kan sikkerhetsklareres. Dette møter motstand fra rektorer som selv allerede er klarert på samme nivå.",
+        "tekst": "Flere norske universiteter krever nå at rektor må kunne sikkerhetsklareres, noe som vekker reaksjoner i sektoren.",
+        "utdypning": "Det nye kravet møter motstand fra sittende rektorer, til tross for at de selv allerede er sikkerhetsklarert på samme nivå.",
         "kilder": [
           {
             "navn": "NRK",
@@ -54,16 +54,16 @@
           }
         ],
         "antall_kilder": 1,
-        "vekt": 4
+        "vekt": 3
       },
       {
-        "tittel": "Trump: Fikk opplysninger om dronefare mot Mar-a-Lago",
-        "tekst": "Donald Trump opplyser at han fikk etterretning fra Israel om potensielle droner fra Cuba mot sin bolig.",
-        "utdypning": "Den amerikanske presidenten Donald Trump sier i et intervju med NBC News at han fikk opplysninger fra israelsk etterretning om at cubanske droner kunne bli sendt mot hans private residens Mar-a-Lago i Palm Beach i Florida. Nyhetsbyrået Reuters har tidligere meldt det samme fra anonyme kilder. Trump understreker at de hadde et utmerket forsvar og at situasjonen ikke var farlig ettersom de visste om det på forhånd.",
+        "tittel": "Ny EU-lov forbyr kasting av usolgte luksusvarer",
+        "tekst": "En ny lov fra EU setter en stopper for praksisen der selskaper destruerer usolgte klær og lærprodukter.",
+        "utdypning": "Bakgrunnen er blant annet at eieren av luksusmerket Gucci kasserte 157.000 vesker og andre lærvarer i 2025. Det nye regelverket forbyr destruksjonen og pålegger selskapene full åpenhet om hvor mye de kaster og hvorfor.",
         "kilder": [
           {
             "navn": "NRK",
-            "lenke": "https://www.nrk.no/nyheter/trump_-fikk-opplysninger-om-at-mar-a-lago-kunne-vaere-mal-for-droner-1.18099193"
+            "lenke": "https://www.nrk.no/artikkel/gucci-eier-kasserte-157000-vesker-og-andre-larprodukter-i-2025-1537354"
           }
         ],
         "antall_kilder": 1,
@@ -71,58 +71,40 @@
       }
     ],
     "Skandinavia": [],
-    "Norden": [
-      {
-        "tittel": "Finsk politi viser vrakrester etter russisk missil",
-        "tekst": "Finsk politi har publisert nye bilder av vrakrestene etter det russiske missilet som ble skutt ned.",
-        "utdypning": "Etter å ha blitt skutt ned av det finske flyvåpenet, falt missilet og vrakrestene ned i et avsidesliggende område i Pyhäjärvi, sør i Nord-Österbotten. Saken har vakt oppmerksomhet etter at Russlands president Vladimir Putin innrømmet at et russisk missil krenket finsk luftrom som følge av en teknisk feil.",
-        "kilder": [
-          {
-            "navn": "Yle News",
-            "lenke": "https://yle.fi/a/74-20264669?origin=rss"
-          }
-        ],
-        "antall_kilder": 1,
-        "vekt": 4
-      }
-    ],
+    "Norden": [],
     "Europa": [
       {
-        "tittel": "Ny fangeutveksling mellom Russland og Ukraina",
-        "tekst": "Russland og Ukraina har utvekslet 350 krigsfanger hver under en midlertidig nyttårsvåpenhvile.",
-        "utdypning": "Russland og Ukraina fullførte en utveksling av 350 krigsfanger hver på torsdag. Dette er den siste fasen i den største utvekslingen siden krigen startet, og bringer det totale antallet frigjorte personer opp i 1,400 denne uken. Utvekslingen fant sted samtidig som en 48-timers nyttårsvåpenhvile trådte i kraft, selv om begge parter har beskyldt hverandre for brudd og rapportert om angrep.",
+        "tittel": "Omfattende fangeutveksling under skjør ukrainsk våpenhvile",
+        "tekst": "Russland og Ukraina har utvekslet 350 krigsfanger hver, til tross for gjensidige anklager om brudd på en 48-timers nyttårsvåpenhvile.",
+        "utdypning": "Utvekslingen er en del av den største fangeutvekslingen mellom landene siden krigens start. Våpenhvilen har i hovedsak holdt stand, men partene anklager hverandre for brudd etter meldinger om et dødelig droneangrep i den ukrainske byen Kharkiv.",
         "kilder": [
           {
             "navn": "France 24",
             "lenke": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
-          },
-          {
-            "navn": "DW World",
-            "lenke": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf"
-          }
-        ],
-        "antall_kilder": 2,
-        "vekt": 5
-      },
-      {
-        "tittel": "Putin innrømmer at missil krysset finsk luftrom",
-        "tekst": "Vladimir Putin har innrømmet at et russisk kryssermissil krysset grensen til Finland.",
-        "utdypning": "Russlands president Vladimir Putin innrømmet for første gang denne uken at et russisk missil krysset inn på NATO-territorium da det tok seg inn i finsk luftrom. Til Finlands president Alexander Stubb forklarte han at hendelsen skyldtes en teknisk feil. Samtidig uttalte han senere til russiske journalister at et slikt missil enkelt kunne bære et atomstridshode, noe som har blitt oppfattet som et ledd i et mer komplisert spill.",
-        "kilder": [
-          {
-            "navn": "France 24",
-            "lenke": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory"
           }
         ],
         "antall_kilder": 1,
         "vekt": 4
+      },
+      {
+        "tittel": "Valgår i Europa kan gi framgang for ytre høyre",
+        "tekst": "Flere europeiske land holder valg i løpet av 2027, noe som kan få store konsekvenser for det politiske samarbeidet i EU.",
+        "utdypning": "Partier på ytre høyre fløy ligger an til å kunne gjøre store framganger i de kommende valgene. Utviklingen skaper usikkerhet rundt EUs framtidige kurs og politiske stabilitet.",
+        "kilder": [
+          {
+            "navn": "DW",
+            "lenke": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-eu-2092-rdf"
+          }
+        ],
+        "antall_kilder": 1,
+        "vekt": 3
       }
     ],
     "Verden": [
       {
-        "tittel": "USA øker tollen på canadiske kjøretøy",
-        "tekst": "USAs president Donald Trump har økt tollen på canadiske biler og bildeler, noe Canada kritiserer.",
-        "utdypning": "Canadas statsminister Mark Carney har kritisert USAs president Donald Trumps beslutning om å heve tollen på canadiske kjøretøy og bildeler, og uttaler at det er brudd på en handelsavtale. Eksperter advarer om at avgiftene kan forstyrre Nord-Amerikas bilindustri, som er verdens nest største bak Kina.",
+        "tittel": "USA skjerper biltollen mot Canada",
+        "tekst": "USAs president Donald Trump har hevet tollsatsene på canadiske biler og bildeler, noe som eskalerer handelskonflikten mellom nabolandene.",
+        "utdypning": "Canadas statsminister Mark Carney retter skarp kritikk mot vedtaket og slår fast at tolløkningen er et brudd på gjeldende handelsavtaler. Eksperter advarer om at tiltakene kan skape store forstyrrelser i den nordamerikanske bilsektoren, som er verdens nest største etter Kina.",
         "kilder": [
           {
             "navn": "DW World",
@@ -134,19 +116,23 @@
           }
         ],
         "antall_kilder": 2,
-        "vekt": 4
+        "vekt": 3
       },
       {
-        "tittel": "Oljeprisene stiger etter meldinger om mulige USA-angrep mot Iran",
-        "tekst": "Oljeprisene hoppet med over seks prosent etter rapporter om at USA vurderer større angrep mot Iran.",
-        "utdypning": "Oljeprisene spratt opp mer enn seks prosent etter at det ble kjent at USAs president skal ha diskutert å gjenoppta større kampoperasjoner under et møte. Iran har i forkant advart om at de er «låst og lastet», mens president Trump senere har uttalt at ingenting umiddelbart er planlagt.",
+        "tittel": "Nye israelske luftangrep på Gazastripen",
+        "tekst": "Minst 14 personer er drept i nye israelske angrep på Gazastripen, ifølge lokale helsemyndigheter.",
+        "utdypning": "Sju av de drepte tilhørte samme familie, og et fire år gammelt barn er blant ofrene. Angrepene har pågått nesten daglig etter at statsminister Gadi Eisenkot tiltrådte med løfte om å fjerne Hamas fra makten. I Istanbul samlet titusenvis av demonstranter seg i protest mot krigføringen.",
         "kilder": [
           {
             "navn": "BBC World",
-            "lenke": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+            "lenke": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "navn": "DW World",
+            "lenke": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf"
           }
         ],
-        "antall_kilder": 1,
+        "antall_kilder": 2,
         "vekt": 3
       }
     ]
@@ -154,5 +140,5 @@
   "folg_med": [],
   "senere": [],
   "modus": "ai",
-  "modell": "gemini-3.5-flash-lite"
+  "modell": "gemini-3.8-flash"
 }
